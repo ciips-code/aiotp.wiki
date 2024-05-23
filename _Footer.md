@@ -1,3 +1,27 @@
+
+
+
+
+
+
+
+
+
+**Tabla de contenodos:**
+
+- [Introducción](#Introducción)
+- [Beneficios de código abierto(#Beneficios de código abierto)
+- [Soluciones Elegidas(#Soluciones Elegidas)
+- [Images](#images)
+  - [`.images` directory](#images-directory)
+  - [`pre-commit` hook](#pre-commit-hook)
+- [markdownlint](#markdownlint)
+- [VS Code](#vs-code)
+  - [VS Code internal settings](#vs-code-internal-settings)
+  - ["Paste Image" extenstion](#paste-image-extenstion)
+  - ["Markdown All in One" extension](#markdown-all-in-one-extension)
+  - ["markdownlint" extension](#markdownlint-extension)
+
 ## **Introducción**
 
 &quot;**All In One Telehealth Platform**&quot; es una plataforma desarrollada por la Organización Panamericana de la Salud (OPS) para implementar un bien público digital en América Latina y el Caribe. Se enfoca en registro clínico electrónico y telesalud, con el objetivo de facilitar el acceso a la atención médica. La plataforma utiliza código abierto y busca mejorar la atención y seguimiento de pacientes con enfermedades no transmisibles. Además, permite a profesionales de salud en áreas remotas realizar evaluaciones avanzadas y derivar pacientes a centros adecuados. Financiada por el Gobierno de los Estados Unidos, está en fase de prueba en varios países de la región.
