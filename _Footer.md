@@ -1,8 +1,10 @@
 
 
 
-**Tabla de contenodos:**
+**Tabla de contenidos:**
 
+- [Introducción](#Introducción)
+- [Introducción](#Introducción)
 - [Introducción](#Introducción)
 - [Beneficios_de_código_abierto](#Beneficios de código abierto)
 - [Soluciones Elegidas](#Soluciones Elegidas)
