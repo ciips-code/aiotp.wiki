@@ -4,7 +4,7 @@
 **Tabla de contenidos:**
 
 - [Introducción](#Introducción)
-- [Beneficios de código abierto](#Beneficios de código abierto)
+- [Beneficios de código abierto](#Beneficios-de-código-abierto)
 - [Introducción](#Introducción)
 - [Beneficios_de_código_abierto](#Beneficios de código abierto)
 - [Soluciones Elegidas](#Soluciones Elegidas)
