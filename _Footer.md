@@ -1,17 +1,11 @@
 
 
 
-
-
-
-
-
-
 **Tabla de contenodos:**
 
 - [Introducción](#Introducción)
-- [Beneficios de código abierto(#Beneficios de código abierto)
-- [Soluciones Elegidas(#Soluciones Elegidas)
+- [Beneficios de código abierto](#Beneficios de código abierto)
+- [Soluciones Elegidas](#Soluciones Elegidas)
 - [Images](#images)
   - [`.images` directory](#images-directory)
   - [`pre-commit` hook](#pre-commit-hook)
