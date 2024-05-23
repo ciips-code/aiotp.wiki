@@ -29,9 +29,9 @@ Los componentes de código abierto son programas cuyo código fuente está dispo
 
 ## **Soluciones Elegidas**
 
-La plataforma “All In One Telehealth Platform For The Americas” se basa en OpenEMR y Jitsi Meet como soluciones de código abierto.
+La plataforma **“All In One Telehealth Platform”** se basa en OpenEMR y Jitsi Meet como soluciones de código abierto.
 
-* OpenEMR es ampliamente utilizado para el registro clínico electrónico, ofreciendo una solución integral para la gestión de registros médicos y programación de citas. Además, permite la personalización según los requisitos específicos de cada país.
-* Jitsi Meet es relevante para la telesalud, permitiendo consultas médicas en línea, conferencias médicas y colaboración remota entre profesionales de la salud. Ambas soluciones son fáciles de usar, escalables y seguras para entornos médicos.
+* **OpenEMR** es ampliamente utilizado para el registro clínico electrónico, ofreciendo una solución integral para la gestión de registros médicos y programación de citas. Además, permite la personalización según los requisitos específicos de cada país.
+* **Jitsi Meet** es relevante para la telesalud, permitiendo consultas médicas en línea, conferencias médicas y colaboración remota entre profesionales de la salud. Ambas soluciones son fáciles de usar, escalables y seguras para entornos médicos.
 
 La elección de estas soluciones se basa en su integración, amplia adopción y confianza en su funcionalidad y seguridad. La implementación de esta plataforma con componentes de código abierto fortalece la flexibilidad, adaptabilidad, transparencia y colaboración, mejorando la atención médica y promoviendo el acceso equitativo a los servicios de salud en América.
