@@ -6,4 +6,13 @@ Su implementación busca mejorar la calidad de la atención médica, promover la
 
 ## **Beneficios de código abierto**
 
-Los componentes de código abierto son programas cuyo código fuente está disponible públicamente y puede ser modificado, distribuido y utilizado libremente. Este enfoque fomenta la colaboración, la personalización y la mejora continua del software. En el ámbito de la salud, las soluciones de código abierto permiten adaptar sistemas a las necesidades específicas de cada país y mejorar la calidad de la atención médica. Además, la transparencia y seguridad se logran al permitir que los especialistas analicen y auditen los códigos fuente. 
+Los componentes de código abierto son programas cuyo código fuente está disponible públicamente y puede ser modificado, distribuido y utilizado libremente. Este enfoque fomenta la colaboración, la personalización y la mejora continua del software. En el ámbito de la salud, las soluciones de código abierto permiten adaptar sistemas a las necesidades específicas de cada país y mejorar la calidad de la atención médica. Además, la transparencia y seguridad se logran al permitir que los especialistas analicen y auditen los códigos fuente.
+
+
+## **Soluciones Elegidas**
+
+La plataforma “All In One Telehealth Platform For The Americas” se basa en OpenEMR y Jitsi Meet como soluciones de código abierto.
+
+OpenEMR es ampliamente utilizado para el registro clínico electrónico, ofreciendo una solución integral para la gestión de registros médicos y programación de citas. Además, permite la personalización según los requisitos específicos de cada país.
+Jitsi Meet es relevante para la telesalud, permitiendo consultas médicas en línea, conferencias médicas y colaboración remota entre profesionales de la salud. Ambas soluciones son fáciles de usar, escalables y seguras para entornos médicos.
+La elección de estas soluciones se basa en su integración, amplia adopción y confianza en su funcionalidad y seguridad. La implementación de esta plataforma con componentes de código abierto fortalece la flexibilidad, adaptabilidad, transparencia y colaboración, mejorando la atención médica y promoviendo el acceso equitativo a los servicios de salud en América.
