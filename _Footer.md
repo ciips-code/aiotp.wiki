@@ -1,12 +1,12 @@
 ## Manual de Usuario Admin
 
-> [!NOTAS]
-> Manual
+> [!NOTE]
+> Notas
 
-> [!TIPS]
+> [!TIP]
 > Helpful advice for doing things better or more easily.
 
-> [!IMPORTANTE]
+> [!IMPORTANT]
 > Key information users need to know to achieve their goal.
 
 > [!WARNING]
