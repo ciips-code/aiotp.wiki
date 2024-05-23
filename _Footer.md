@@ -4,7 +4,7 @@
 **Tabla de contenodos:**
 
 - [Introducción](#Introducción)
-- [Beneficios de código abierto](#Beneficios de código abierto)
+- [Beneficios_de_código_abierto](#Beneficios de código abierto)
 - [Soluciones Elegidas](#Soluciones Elegidas)
 - [Images](#images)
   - [`.images` directory](#images-directory)
