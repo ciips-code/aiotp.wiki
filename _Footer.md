@@ -5,9 +5,7 @@
 
 - [Introducción](#Introducción)
 - [Beneficios de código abierto](#Beneficios-de-código-abierto)
-- [Introducción](#Introducción)
-- [Beneficios_de_código_abierto](#Beneficios de código abierto)
-- [Soluciones Elegidas](#Soluciones Elegidas)
+- [Soluciones Elegidas](#Soluciones-Elegidas)
 - [Images](#images)
   - [`.images` directory](#images-directory)
   - [`pre-commit` hook](#pre-commit-hook)
