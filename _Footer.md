@@ -27,7 +27,7 @@ Su implementación busca mejorar la calidad de la atención médica, promover la
 Los componentes de código abierto son programas cuyo código fuente está disponible públicamente y puede ser modificado, distribuido y utilizado libremente. Este enfoque fomenta la colaboración, la personalización y la mejora continua del software. En el ámbito de la salud, las soluciones de código abierto permiten adaptar sistemas a las necesidades específicas de cada país y mejorar la calidad de la atención médica. Además, la transparencia y seguridad se logran al permitir que los especialistas analicen y auditen los códigos fuente.
 
 
-## **Soluciones Elegidas**
+# **Soluciones Elegidas**
 
 La plataforma **“All In One Telehealth Platform”** se basa en OpenEMR y Jitsi Meet como soluciones de código abierto.
 
