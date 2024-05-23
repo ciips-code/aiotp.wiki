@@ -1,12 +1,12 @@
 ## Manual de Usuario Admin
 
-> [!NOTE]
-> Useful information that users should know, even when skimming content.
+> [!NOTAS]
+> Manual
 
-> [!TIP]
+> [!TIPS]
 > Helpful advice for doing things better or more easily.
 
-> [!IMPORTANT]
+> [!IMPORTANTE]
 > Key information users need to know to achieve their goal.
 
 > [!WARNING]
