@@ -12,20 +12,14 @@
   - [Registro de evolución](#Registro-de-evolución)
 - [Teleconsulta](#Teleconsulta)
 
-
 # **Introducción**
-
 &quot;**All In One Telehealth Platform**&quot; es una plataforma desarrollada por la Organización Panamericana de la Salud (OPS) para implementar un bien público digital en América Latina y el Caribe. Se enfoca en registro clínico electrónico y telesalud, con el objetivo de facilitar el acceso a la atención médica. La plataforma utiliza código abierto y busca mejorar la atención y seguimiento de pacientes con enfermedades no transmisibles. Además, permite a profesionales de salud en áreas remotas realizar evaluaciones avanzadas y derivar pacientes a centros adecuados. Financiada por el Gobierno de los Estados Unidos, está en fase de prueba en varios países de la región.
 Su implementación busca mejorar la calidad de la atención médica, promover la equidad en el acceso a los servicios de salud y brindar una atención más efectiva a las personas y comunidades de América Latina y el Caribe.
 
-
 # **Beneficios de código abierto**
-
 Los componentes de código abierto son programas cuyo código fuente está disponible públicamente y puede ser modificado, distribuido y utilizado libremente. Este enfoque fomenta la colaboración, la personalización y la mejora continua del software. En el ámbito de la salud, las soluciones de código abierto permiten adaptar sistemas a las necesidades específicas de cada país y mejorar la calidad de la atención médica. Además, la transparencia y seguridad se logran al permitir que los especialistas analicen y auditen los códigos fuente.
 
-
 # **Soluciones Elegidas**
-
 La plataforma **“All In One Telehealth Platform”** se basa en OpenEMR y Jitsi Meet como soluciones de código abierto.
 
 * **OpenEMR** es ampliamente utilizado para el registro clínico electrónico, ofreciendo una solución integral para la gestión de registros médicos y programación de citas. Además, permite la personalización según los requisitos específicos de cada país.
@@ -37,7 +31,6 @@ La elección de estas soluciones se basa en su integración, amplia adopción y 
 En la siguiente sección se dispone de toda la información necesaria para utilizar la plataforma “All In One Telehealth Platform” de manera efectiva. 
 
 ## **Buscador de pacientes**
-
 Para realizar la búsqueda de un paciente en la plataforma, sigue los siguientes pasos
 Haz clic en la opción "Buscador de pacientes" ubicada en la parte superior.
 Realiza la búsqueda del paciente utilizando criterios como su nombre, tipo de documento y otros datos relevantes.
@@ -127,11 +120,13 @@ Para realizar un registro de evolución en la plataforma “All In One Telehealt
 
 ![image](https://github.com/ciips-code/aiotp/assets/94637812/5470082a-f98e-4012-82dc-ddb05982aefc)
 
-> 4. Al ingresar a la Visita se puede registrar en los diferentes formularios disponibles según corresponda: Nota Clínica, SOAP, Signos Vitales, Dispositivos, Enfermedades no Transmisibles.
+***
+
+- 4. Al ingresar a la Visita se puede registrar en los diferentes formularios disponibles según corresponda: Nota Clínica, SOAP, Signos Vitales, Dispositivos, Enfermedades no Transmisibles.
 
 ![image](https://github.com/ciips-code/aiotp/assets/94637812/eabdc239-3cb2-436d-bbab-aba780adf372)
 
-> > a.	Nota Clínica: en este registro de evolución se deben completar los siguientes campos:
+  - a.	Nota Clínica: en este registro de evolución se deben completar los siguientes campos:
 > > > i. Fecha y Hora: ingresar la fecha y hora de la atención
 > > >  ii. Tipo de Nota Clínica: por defecto aparece “Evolución médica”, puede modificarse a “Nota de enfermería”
 > > > iii. Categoría: correspondiente al tipo de atención, por defecto aparece “Consulta Médica Presencial”, puede modificarse a “Teleconsulta Programada” o “Segunda opinión”
