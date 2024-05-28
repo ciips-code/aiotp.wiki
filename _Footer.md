@@ -6,8 +6,8 @@
 - [Introducción](#Introducción)
 - [Beneficios de código abierto](#Beneficios-de-código-abierto)
 - [Soluciones Elegidas](#Soluciones-Elegidas)
-- [Images](#images)
-  - [`.images` directory](#images-directory)
+- [Manual de Usuario](#Manual-de-Usuario)
+  - [`Buscador de pacientes](#Buscador-de-pacientes)
   - [`pre-commit` hook](#pre-commit-hook)
 - [markdownlint](#markdownlint)
 - [VS Code](#vs-code)
@@ -35,3 +35,19 @@ La plataforma **“All In One Telehealth Platform”** se basa en OpenEMR y Jits
 * **Jitsi Meet** es relevante para la telesalud, permitiendo consultas médicas en línea, conferencias médicas y colaboración remota entre profesionales de la salud. Ambas soluciones son fáciles de usar, escalables y seguras para entornos médicos.
 
 La elección de estas soluciones se basa en su integración, amplia adopción y confianza en su funcionalidad y seguridad. La implementación de esta plataforma con componentes de código abierto fortalece la flexibilidad, adaptabilidad, transparencia y colaboración, mejorando la atención médica y promoviendo el acceso equitativo a los servicios de salud en América.
+
+# **Manual de usuario**
+En la siguiente sección se dispone de toda la información necesaria para utilizar la plataforma “All In One Telehealth Platform” de manera efectiva. 
+
+## **Buscador de pacientes**
+
+Para realizar la búsqueda de un paciente en la plataforma, sigue los siguientes pasos
+Haz clic en la opción "Buscador de pacientes" ubicada en la parte superior.
+Realiza la búsqueda del paciente utilizando criterios como su nombre, tipo de documento y otros datos relevantes.
+El sistema mostrará los resultados coincidentes con los criterios de búsqueda.
+Selecciona al paciente deseado de la lista de resultados para acceder a sus datos
+
+![image](https://github.com/ciips-code/aiotp/assets/94637812/2cf9debd-f5ca-47b8-b963-c51cec77ded9)
+
+
+
