@@ -52,7 +52,7 @@ Para agregar un nuevo paciente a la plataforma “All In One Telehealth Platform
 
 Una vez completados los datos, se debe seleccionar “Crear Paciente nuevo” y confirmar su creación para finalizar con el alta del paciente.
 
-![image](https://github.com/ciips-code/aiotp/assets/94637812/d8a2334a-9b72-4c45-9dab-88265cfb7922)
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/d8a2334a-9b72-4c45-9dab-88265cfb7922" width="75%" alt="Descripción de la imagen">
 
 ## **Alta de Usuario**
 
@@ -60,11 +60,11 @@ Para dar de alta un usuario en la plataforma “All In One Telehealth Platform�
 1. En el banner superior, realizar clic en la opción "Administrativo".
 2. Seleccionar "Usuarios" y hacer clic en ella.
 
-![image](https://github.com/ciips-code/aiotp/assets/94637812/c5608f2d-5805-4002-a308-afd537075f83)
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/c5608f2d-5805-4002-a308-afd537075f83" width="25%" alt="Descripción de la imagen">
 
 3. Seleccionar el botón "Añadir usuario" para iniciar el proceso de creación de un nuevo usuario.
 
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/b382e413-0e43-4f52-84b4-d3ec6f95447d" width="75%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/b382e413-0e43-4f52-84b4-d3ec6f95447d" width="50%" alt="Descripción de la imagen">
  
 4. Completar todos los datos correspondientes del usuario en los campos proporcionados. Esto incluye el perfil de acceso y la contraseña que debe cumplir con los requisitos mínimos (contener al menos un número, una letra minúscula, una mayúscula y un carácter especial), entre otros. Aclaración: en el campo “contraseña de su usuario”, se debe completar la contraseña con la cual se accedió a la plataforma.
 
@@ -82,7 +82,7 @@ Para dar de alta la agenda del profesional una vez creado el profesional en la p
 
 3. Seleccionar la solapa proveedor, completar con datos que corresponden para la generación de la agenda, ya sea para disponibilidad de consultas, cargar horas de almuerzo o vacaciones, etc.
 
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/b1c8b6f7-0a70-414c-84ce-49d57f366562" width="50%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/b1c8b6f7-0a70-414c-84ce-49d57f366562" width="33%" alt="Descripción de la imagen">
 
 4. Una vez completado el formulario, realizar clic en Guardar, y se visualizará en agendas la disponibilidad de agendas para atención de consultas o bloqueos en caso de vacaciones, etc.
 
@@ -91,7 +91,7 @@ Para dar de alta la agenda del profesional una vez creado el profesional en la p
 Para dar un turno para un paciente en la agenda del profesional en la plataforma “All In One Telehealth Platform”, se deben seguir los siguientes pasos:
 1. En el banner superior, realizar clic en la opción "Agenda".
 
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/7059dac7-34d9-4abf-98fe-489dfdb91b56" width="50%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/7059dac7-34d9-4abf-98fe-489dfdb91b56" width="33%" alt="Descripción de la imagen">
 
 2. Realizar clic en el signo (+), en el cual realizando se visualizará un pop up, con solapas de proveedor y paciente.
 3. Seleccionar la solapa paciente, debe seleccionar el paciente al cual desea generar el turno, el cual le saldrá un pop up donde podrá buscar por apellido, ID.
@@ -116,11 +116,11 @@ Para realizar un registro de evolución en la plataforma “All In One Telehealt
 1. Acceder al perfil del paciente desde la agenda haciendo clic en el nombre o a través del buscador de pacientes
 2. Crear una nueva visita o acceder a una visita ya existente desde el histórico de visitas
 
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/2c309391-83a4-4014-81a9-1c239947eac8" width="33%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/2c309391-83a4-4014-81a9-1c239947eac8" width="50%" alt="Descripción de la imagen">
 
 3. En caso de crear una nueva visita, el sistema informará si existe una visita ya agendada y dispondrá una alerta para registrar sobre la misma. En caso de que el registro corresponda a la visita ya agendada, se debe seleccionar en “cancelar” para abrirla, de lo contrario se hará clic en “Aceptar” para crear una nueva.
 
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/5470082a-f98e-4012-82dc-ddb05982aefc" width="50%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/5470082a-f98e-4012-82dc-ddb05982aefc" width="33%" alt="Descripción de la imagen">
 
 4. Al ingresar a la Visita se puede registrar en los diferentes formularios disponibles según corresponda: Nota Clínica, SOAP, Signos Vitales, Dispositivos, Enfermedades no Transmisibles.
 
@@ -177,21 +177,21 @@ Al agendar una teleconsulta se genera un enlace de acceso. En la agenda se podr�
 5. Para adjuntar y enviar un archivo al paciente se debe hacer clic en “Cargar archivo”. Se abrirá una ventana en la cual se debe seleccionar el archivo que se desea enviar desde la funcionalidad “Examinar” y luego agregar una descripción al documento elegido.
 6. Luego de agregar la descripción y seleccionar el archivo, hacer clic en “Cargar”. El paciente ya podrá visualizar el documento en el listado de archivos debajo del nombre del profesional. (Ante error de selección de archivo, se debe hacer clic en “Cancelar” y volver a comenzar)
 
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/cd8949ab-43fc-4d6f-b295-2fa1e7d088d2" width="75%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/cd8949ab-43fc-4d6f-b295-2fa1e7d088d2" width="60%" alt="Descripción de la imagen">
 
 7. Campo de evolución: se habilita un campo de texto para ingresar la evolución de la atención realizada a la teleconsulta. Al finalizar la videollamada esta información migrará de forma automática a la HCE del paciente.
 8. En la sección inferior de la pantalla se disponen diferentes botones para habilitar y deshabilitar la cámara y el micrófono, la funcionalidad de Chat y el botón para finalizar la teleconsulta.
 
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/826649a4-3fd5-46b6-9205-ac6430f93cfd" width="50%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/826649a4-3fd5-46b6-9205-ac6430f93cfd" width="33%" alt="Descripción de la imagen">
 
 9. Funcionalidad de Chat: Al seleccionar el ícono de chat se habilita una ventana para intercambiar mensajes con el paciente.
 
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/594932ac-4de7-4790-a292-a7f823f4eded" width="50%" alt="Descripción de la imagen">
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/092456c9-07c8-41dc-8509-1efebe73d985" width="50%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/092456c9-07c8-41dc-8509-1efebe73d985" width="33%" alt="Descripción de la imagen">
 
 10. Una vez finalizada la teleconsulta, se debe seleccionar el botón de finalizar la videollamada. Finalmente, después de haber completado la evolución, hacer clic en el botón "Concluir la visita de Telesalud”.
 
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/092456c9-07c8-41dc-8509-1efebe73d985" width="50%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/092456c9-07c8-41dc-8509-1efebe73d985" width="33%" alt="Descripción de la imagen">
 
 11. Al acceder a la Historia Clínica del paciente, se habrá generado un encuentro de Teleconsulta en el cual habrán migrado los registros realizados en la Plataforma donde se realizó la videollamada.
 
