@@ -64,9 +64,7 @@ Para dar de alta un usuario en la plataforma “All In One Telehealth Platform�
 
 3. Seleccionar el botón "Añadir usuario" para iniciar el proceso de creación de un nuevo usuario.
 
-![image](https://github.com/ciips-code/aiotp/assets/94637812/b382e413-0e43-4f52-84b4-d3ec6f95447d)
-
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/b382e413-0e43-4f52-84b4-d3ec6f95447d" width="50%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/b382e413-0e43-4f52-84b4-d3ec6f95447d" width="75%" alt="Descripción de la imagen">
  
 4. Completar todos los datos correspondientes del usuario en los campos proporcionados. Esto incluye el perfil de acceso y la contraseña que debe cumplir con los requisitos mínimos (contener al menos un número, una letra minúscula, una mayúscula y un carácter especial), entre otros. Aclaración: en el campo “contraseña de su usuario”, se debe completar la contraseña con la cual se accedió a la plataforma.
 
@@ -77,9 +75,10 @@ Para dar de alta un usuario en la plataforma “All In One Telehealth Platform�
 ## **Alta de Agenda del profesional**
 Para dar de alta la agenda del profesional una vez creado el profesional en la plataforma “All In One Telehealth Platform For The Americas”, se deben seguir los siguientes pasos:
 1. En el banner superior, realizar clic en la opción "Agenda".
-2. Realizar clic en el signo (+), en el cual realizando se visualizará un pop up, con solapas de proveedor y paciente.
 
-![image](https://github.com/ciips-code/aiotp/assets/94637812/4981c9ed-bcaa-4b4a-a6f1-9a80f53c7f9d)
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/4981c9ed-bcaa-4b4a-a6f1-9a80f53c7f9d" width="75%" alt="Descripción de la imagen">
+
+2. Realizar clic en el signo (+), en el cual realizando se visualizará un pop up, con solapas de proveedor y paciente.
 
 3. Seleccionar la solapa proveedor, completar con datos que corresponden para la generación de la agenda, ya sea para disponibilidad de consultas, cargar horas de almuerzo o vacaciones, etc.
 
@@ -109,7 +108,7 @@ Para dar un turno para un paciente en la agenda del profesional en la plataforma
 
 6. Una vez seleccionado el turno, realizar clic en guardar, y reservará en agenda al profesional el turno otorgado al paciente.
 
-![image](https://github.com/ciips-code/aiotp/assets/94637812/64e8cee8-c70b-49e8-8578-41ee2d2248b4)
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/64e8cee8-c70b-49e8-8578-41ee2d2248b4" width="75%" alt="Descripción de la imagen">
 
 ## **Registro de evolución**
 Para realizar un registro de evolución en la plataforma “All In One Telehealth Platform”, sigue estos pasos:
@@ -121,8 +120,6 @@ Para realizar un registro de evolución en la plataforma “All In One Telehealt
 > 3. En caso de crear una nueva visita, el sistema informará si existe una visita ya agendada y dispondrá una alerta para registrar sobre la misma. En caso de que el registro corresponda a la visita ya agendada, se debe seleccionar en “cancelar” para abrirla, de lo contrario se hará clic en “Aceptar” para crear una nueva.
 
 ![image](https://github.com/ciips-code/aiotp/assets/94637812/5470082a-f98e-4012-82dc-ddb05982aefc)
-
-***
 
 - 4. Al ingresar a la Visita se puede registrar en los diferentes formularios disponibles según corresponda: Nota Clínica, SOAP, Signos Vitales, Dispositivos, Enfermedades no Transmisibles.
 
