@@ -63,7 +63,7 @@ Una vez completados los datos, se debe seleccionar “Crear Paciente nuevo” y 
 
 ## **Alta de Usuario**
 
-Para dar de alta un usuario en la plataforma “All In One Telehealth Platform For The Americas”, se deben seguir los siguientes pasos:
+Para dar de alta un usuario en la plataforma “All In One Telehealth Platform”, se deben seguir los siguientes pasos:
 1. En el banner superior, realizar clic en la opción "Administrativo".
 2. Seleccionar "Usuarios" y hacer clic en ella.
 
@@ -81,8 +81,8 @@ Para dar de alta un usuario en la plataforma “All In One Telehealth Platform F
 
 ## **Alta de Agenda del profesional**
 Para dar de alta la agenda del profesional una vez creado el profesional en la plataforma “All In One Telehealth Platform For The Americas”, se deben seguir los siguientes pasos:
-1.       En el banner superior, realizar clic en la opción "Agenda".
-2.     Realizar clic en el signo (+), en el cual realizando se visualizará un pop up, con solapas de proveedor y paciente.
+1. En el banner superior, realizar clic en la opción "Agenda".
+2. Realizar clic en el signo (+), en el cual realizando se visualizará un pop up, con solapas de proveedor y paciente.
 
 ![image](https://github.com/ciips-code/aiotp/assets/94637812/4981c9ed-bcaa-4b4a-a6f1-9a80f53c7f9d)
 
