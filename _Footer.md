@@ -109,14 +109,14 @@ Para dar un turno para un paciente en la agenda del profesional en la plataforma
 
 6. Una vez seleccionado el turno, realizar clic en guardar, y reservará en agenda al profesional el turno otorgado al paciente.
 
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/64e8cee8-c70b-49e8-8578-41ee2d2248b4" width="50%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/64e8cee8-c70b-49e8-8578-41ee2d2248b4" width="25%" alt="Descripción de la imagen">
 
 ## **Registro de evolución**
 Para realizar un registro de evolución en la plataforma “All In One Telehealth Platform”, sigue estos pasos:
 1. Acceder al perfil del paciente desde la agenda haciendo clic en el nombre o a través del buscador de pacientes
 2. Crear una nueva visita o acceder a una visita ya existente desde el histórico de visitas
 
-![image](https://github.com/ciips-code/aiotp/assets/94637812/2c309391-83a4-4014-81a9-1c239947eac8)
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/2c309391-83a4-4014-81a9-1c239947eac8" width="33%" alt="Descripción de la imagen">
 
 3. En caso de crear una nueva visita, el sistema informará si existe una visita ya agendada y dispondrá una alerta para registrar sobre la misma. En caso de que el registro corresponda a la visita ya agendada, se debe seleccionar en “cancelar” para abrirla, de lo contrario se hará clic en “Aceptar” para crear una nueva.
 
@@ -124,7 +124,7 @@ Para realizar un registro de evolución en la plataforma “All In One Telehealt
 
 4. Al ingresar a la Visita se puede registrar en los diferentes formularios disponibles según corresponda: Nota Clínica, SOAP, Signos Vitales, Dispositivos, Enfermedades no Transmisibles.
 
-![image](https://github.com/ciips-code/aiotp/assets/94637812/eabdc239-3cb2-436d-bbab-aba780adf372)
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/eabdc239-3cb2-436d-bbab-aba780adf372" width="50%" alt="Descripción de la imagen">
 
   - a.	Nota Clínica: en este registro de evolución se deben completar los siguientes campos:
 i. Fecha y Hora: ingresar la fecha y hora de la atención
@@ -144,15 +144,15 @@ b. SOAP – formulario disponible para registrar la evolución de forma estructu
    v. Al finalizar el registro seleccionar “Guardar”
    vi. El registro del formulario SOAP queda guardado dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
 
-![image](https://github.com/ciips-code/aiotp/assets/94637812/ce0f8b69-d235-4754-b0bd-4455afcbf9a1)
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/ce0f8b69-d235-4754-b0bd-4455afcbf9a1" width="50%" alt="Descripción de la imagen">
 
 c.Signos Vitales – dentro de este formulario se pueden registrar de forma estructurada los signos vitales del paciente ingresando los valores y su estado de acuerdo con los rangos de normalidad establecidos. Una vez guardado, el registro quedará dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el formulario realizado.
 
-![image](https://github.com/ciips-code/aiotp/assets/94637812/ba6a4657-0311-491d-b080-fcfb2c83dfc2)
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/ba6a4657-0311-491d-b080-fcfb2c83dfc2" width="50%" alt="Descripción de la imagen">
 
 d.Dispositivos – dentro de este formulario se puede registrar el resultado obtenido en los dispositivos utilizados para la evaluación del paciente. Una vez guardado, el registro quedará dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el formulario realizado.
 
-![image](https://github.com/ciips-code/aiotp/assets/94637812/536b14a9-7545-4de1-a493-581010a77a6d)
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/536b14a9-7545-4de1-a493-581010a77a6d" width="50%" alt="Descripción de la imagen">
 
 e. Enfermedades no transmisibles (ENT) – este es un formulario para registrar sobre las ENT de forma estructurada. Se compone de 4 secciones. Para acceder a cada una se debe tildar en la casilla de selección correspondiente, consecuentemente se expande el contenido y se habilitan los campos para completar (al destildar la casilla de selección, la información se comprime). El registro del formulario de ENT queda guardado dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
 
@@ -160,24 +160,24 @@ e. Enfermedades no transmisibles (ENT) – este es un formulario para registrar 
 Al agendar una teleconsulta se genera un enlace de acceso. En la agenda se podrá visualizar el estado del turno de los pacientes modificándose a “@ llegado” en aquellos pacientes que estén aguardando en la sala de espera virtual.
 1. Para acceder a la Teleconsulta se debe seleccionar el enlace correspondiente a “Profesional”
 
-![image](https://github.com/ciips-code/aiotp/assets/94637812/bec2ee5a-5370-4ce8-97c9-4020c931c3ff)
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/bec2ee5a-5370-4ce8-97c9-4020c931c3ff" width="50%" alt="Descripción de la imagen">
 
 2. Se abrirá una nueva ventana en donde transcurrirá la teleconsulta. Para ingresar se debe seleccionar “Entrar a la reunión” y habilitar el micrófono y la cámara para la plataforma. Aclaración: Luego de haber accedido se debe esperar unos minutos a que el paciente ingrese a la teleconsulta.
 
-![image](https://github.com/ciips-code/aiotp/assets/94637812/5b914c2e-d793-4375-ae48-9d961005f05d)
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/5b914c2e-d793-4375-ae48-9d961005f05d" width="50%" alt="Descripción de la imagen">
 
 3. Durante la Teleconsulta se habilitan distintas funcionalidades que pueden ser utilizadas:
    a. Funcionalidad de archivos adjuntos: esta opción permite compartir y enviar archivos relevantes durante la Teleconsulta, como resultados de pruebas médicas, imágenes u otros documentos necesarios para el seguimiento del paciente.
    b. Campo de evolución para registrar la atención realizada: en esta sección se puede documentar los síntomas, diagnóstico, recomendaciones y cualquier otra información relevante relacionada con la consulta.
    c. Funcionalidad de chat:  esta funcionalidad puede ser utilizada en caso de interrupciones en el audio de la videollamada.
 
-<img src="(https://github.com/ciips-code/aiotp/assets/94637812/8eb3b4bd-68b3-42ab-bc2d-ae5e93dc2709" width="50%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/8eb3b4bd-68b3-42ab-bc2d-ae5e93dc2709" width="50%" alt="Descripción de la imagen">
 
-4. Intercambio de archivos mediante funcionalidad de adjuntos: en la sección derecha de la pantalla se puede visualizar los archivos que adjunta el paciente, se pueden descargar haciendo clic en el nombre
+4. Intercambio de archivos mediante funcionalidad de adjuntos: en la sección derecha de la pantalla se puede visualizar los archivos que adjunta el paciente, se pueden descargar haciendo clic en el nombre.
 5. Para adjuntar y enviar un archivo al paciente se debe hacer clic en “Cargar archivo”. Se abrirá una ventana en la cual se debe seleccionar el archivo que se desea enviar desde la funcionalidad “Examinar” y luego agregar una descripción al documento elegido.
 6. Luego de agregar la descripción y seleccionar el archivo, hacer clic en “Cargar”. El paciente ya podrá visualizar el documento en el listado de archivos debajo del nombre del profesional. (Ante error de selección de archivo, se debe hacer clic en “Cancelar” y volver a comenzar)
 
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/cd8949ab-43fc-4d6f-b295-2fa1e7d088d2" width="50%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/cd8949ab-43fc-4d6f-b295-2fa1e7d088d2" width="75%" alt="Descripción de la imagen">
 
 7. Campo de evolución: se habilita un campo de texto para ingresar la evolución de la atención realizada a la teleconsulta. Al finalizar la videollamada esta información migrará de forma automática a la HCE del paciente.
 8. En la sección inferior de la pantalla se disponen diferentes botones para habilitar y deshabilitar la cámara y el micrófono, la funcionalidad de Chat y el botón para finalizar la teleconsulta.
@@ -189,16 +189,13 @@ Al agendar una teleconsulta se genera un enlace de acceso. En la agenda se podr�
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/594932ac-4de7-4790-a292-a7f823f4eded" width="50%" alt="Descripción de la imagen">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/092456c9-07c8-41dc-8509-1efebe73d985" width="50%" alt="Descripción de la imagen">
 
-
 10. Una vez finalizada la teleconsulta, se debe seleccionar el botón de finalizar la videollamada. Finalmente, después de haber completado la evolución, hacer clic en el botón "Concluir la visita de Telesalud”.
-
 
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/092456c9-07c8-41dc-8509-1efebe73d985" width="50%" alt="Descripción de la imagen">
 
-
 11. Al acceder a la Historia Clínica del paciente, se habrá generado un encuentro de Teleconsulta en el cual habrán migrado los registros realizados en la Plataforma donde se realizó la videollamada.
 
-![image](https://github.com/ciips-code/aiotp/assets/94637812/966d0e6a-56eb-46cd-a9d4-e043eb9a1f0d)
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/966d0e6a-56eb-46cd-a9d4-e043eb9a1f0d" width="50%" alt="Descripción de la imagen">
 
 
 
