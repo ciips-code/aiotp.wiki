@@ -64,9 +64,9 @@ Para dar de alta un usuario en la plataforma “All In One Telehealth Platform�
 
 3. Seleccionar el botón "Añadir usuario" para iniciar el proceso de creación de un nuevo usuario.
 
-![image](https://github.com/ciips-code/aiotp/assets/94637812/b382e413-0e43-4f52-84b4-d3ec6f95447d) width="50%" height="50%"
-<img src="URL_DE_LA_IMAGEN" width="50%" height="50%">
+![image](https://github.com/ciips-code/aiotp/assets/94637812/b382e413-0e43-4f52-84b4-d3ec6f95447d)
 
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/b382e413-0e43-4f52-84b4-d3ec6f95447d" width="50%" alt="Descripción de la imagen">
  
 4. Completar todos los datos correspondientes del usuario en los campos proporcionados. Esto incluye el perfil de acceso y la contraseña que debe cumplir con los requisitos mínimos (contener al menos un número, una letra minúscula, una mayúscula y un carácter especial), entre otros. Aclaración: en el campo “contraseña de su usuario”, se debe completar la contraseña con la cual se accedió a la plataforma.
 
