@@ -52,7 +52,9 @@ Para agregar un nuevo paciente a la plataforma “All In One Telehealth Platform
 
 Una vez completados los datos, se debe seleccionar “Crear Paciente nuevo” y confirmar su creación para finalizar con el alta del paciente.
 
+<p align="center"> 
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/d8a2334a-9b72-4c45-9dab-88265cfb7922" width="75%" alt="Descripción de la imagen">
+</p>
 
 ## **Alta de Usuario**
 
