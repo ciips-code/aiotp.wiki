@@ -43,7 +43,7 @@ Selecciona al paciente deseado de la lista de resultados para acceder a sus dato
 4. Selecciona al paciente deseado de la lista de resultados para acceder a sus datos
 
 <p align="center"> 
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/2cf9debd-f5ca-47b8-b963-c51cec77ded9" width="50%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/2cf9debd-f5ca-47b8-b963-c51cec77ded9" width="75%" alt="Descripción de la imagen">
 </p>
 
 ## **Alta de pacientes**
@@ -68,11 +68,11 @@ Para dar de alta un usuario en la plataforma “All In One Telehealth Platform�
 </p>
 3. Seleccionar el botón "Añadir usuario" para iniciar el proceso de creación de un nuevo usuario.
 <p align="center">
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/b382e413-0e43-4f52-84b4-d3ec6f95447d" width="50%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/b382e413-0e43-4f52-84b4-d3ec6f95447d" width="40%" alt="Descripción de la imagen">
 </p>
      4. Completar todos los datos correspondientes del usuario en los campos proporcionados. Esto incluye el perfil de acceso y la contraseña que debe cumplir con los requisitos mínimos (contener al menos un número, una letra minúscula, una mayúscula y un carácter especial), entre otros. Aclaración: en el campo “contraseña de su usuario”, se debe completar la contraseña con la cual se accedió a la plataforma.
 <p align="center">
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/52519199-b8eb-4720-be1e-d9752d123739" width="50%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/52519199-b8eb-4720-be1e-d9752d123739" width="40%" alt="Descripción de la imagen">
 </p>
 5. Al haber completado todos los campos, se debe hacer clic en "Guardar" para crear el usuario. Esto finalizará el proceso de alta y el usuario quedará registrado en la plataforma con los datos y perfil de acceso especificados.
 
@@ -80,7 +80,7 @@ Para dar de alta un usuario en la plataforma “All In One Telehealth Platform�
 Para dar de alta la agenda del profesional una vez creado el profesional en la plataforma “All In One Telehealth Platform For The Americas”, se deben seguir los siguientes pasos:
 1. En el banner superior, realizar clic en la opción "Agenda".
 <p align="center">
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/4981c9ed-bcaa-4b4a-a6f1-9a80f53c7f9d" width="50%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/4981c9ed-bcaa-4b4a-a6f1-9a80f53c7f9d" width="40%" alt="Descripción de la imagen">
 </p>
 2. Realizar clic en el signo (+), en el cual realizando se visualizará un pop up, con solapas de proveedor y paciente.
 
@@ -95,7 +95,7 @@ Para dar de alta la agenda del profesional una vez creado el profesional en la p
 Para dar un turno para un paciente en la agenda del profesional en la plataforma “All In One Telehealth Platform”, se deben seguir los siguientes pasos:
 1. En el banner superior, realizar clic en la opción "Agenda".
 <p align="center">
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/7059dac7-34d9-4abf-98fe-489dfdb91b56" width="33%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/7059dac7-34d9-4abf-98fe-489dfdb91b56" width="30%" alt="Descripción de la imagen">
 </p>
 2. Realizar clic en el signo (+), en el cual realizando se visualizará un pop up, con solapas de proveedor y paciente.
 3. Seleccionar la solapa paciente, debe seleccionar el paciente al cual desea generar el turno, el cual le saldrá un pop up donde podrá buscar por apellido, ID.
@@ -129,8 +129,8 @@ Para realizar un registro de evolución en la plataforma “All In One Telehealt
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/eabdc239-3cb2-436d-bbab-aba780adf372" width="50%" alt="Descripción de la imagen">
 </p>
-  - a.	Nota Clínica: en este registro de evolución se deben completar los siguientes campos:
-i. Fecha y Hora: ingresar la fecha y hora de la atención
+a. Nota Clínica: en este registro de evolución se deben completar los siguientes campos:
+     i. Fecha y Hora: ingresar la fecha y hora de la atención
 ii. Tipo de Nota Clínica: por defecto aparece “Evolución médica”, puede modificarse a “Nota de enfermería”
 iii. Categoría: correspondiente al tipo de atención, por defecto aparece “Consulta Médica Presencial”, puede modificarse a “Teleconsulta Programada” o “Segunda opinión”
 iv. Evolución/Nota: campo de texto libre disponible para ingresar el registro correspondiente a la atención
@@ -139,7 +139,7 @@ vi. La Nota Clínica queda guardada dentro de la visita seleccionada. En caso de
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/adb19911-d83b-4436-a7eb-403d3cd0d9ea" width="50%" alt="Descripción de la imagen">
 </p>
-b. SOAP – formulario disponible para registrar la evolución de forma estructurada en cuatro secciones:
+b. SOAP formulario disponible para registrar la evolución de forma estructurada en cuatro secciones:
    i. Subjetivo: registrar lo que informa el paciente
    ii. Objetivo: registrar los hallazgos que se obtienen en el examen físico y los resultados de procedimientos y pruebas 
    iii. Evaluación: registrar el análisis realizado junto con los diagnósticos confirmados, presuntivos y/o descartados
@@ -163,11 +163,11 @@ e. Enfermedades no transmisibles (ENT) – este es un formulario para registrar 
 Al agendar una teleconsulta se genera un enlace de acceso. En la agenda se podrá visualizar el estado del turno de los pacientes modificándose a “@ llegado” en aquellos pacientes que estén aguardando en la sala de espera virtual.
 1. Para acceder a la Teleconsulta se debe seleccionar el enlace correspondiente a “Profesional”
 <p align="center">
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/bec2ee5a-5370-4ce8-97c9-4020c931c3ff" width="50%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/bec2ee5a-5370-4ce8-97c9-4020c931c3ff" width="45%" alt="Descripción de la imagen">
 </p>
 2. Se abrirá una nueva ventana en donde transcurrirá la teleconsulta. Para ingresar se debe seleccionar “Entrar a la reunión” y habilitar el micrófono y la cámara para la plataforma. Aclaración: Luego de haber accedido se debe esperar unos minutos a que el paciente ingrese a la teleconsulta.
 <p align="center">
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/5b914c2e-d793-4375-ae48-9d961005f05d" width="50%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/5b914c2e-d793-4375-ae48-9d961005f05d" width="33%" alt="Descripción de la imagen">
 </p>
 3. Durante la Teleconsulta se habilitan distintas funcionalidades que pueden ser utilizadas:
    a. Funcionalidad de archivos adjuntos: esta opción permite compartir y enviar archivos relevantes durante la Teleconsulta, como resultados de pruebas médicas, imágenes u otros documentos necesarios para el seguimiento del paciente.
