@@ -130,12 +130,12 @@ Para realizar un registro de evolución en la plataforma “All In One Telehealt
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/eabdc239-3cb2-436d-bbab-aba780adf372" width="50%" alt="Descripción de la imagen">
 </p>
 a. Nota Clínica: en este registro de evolución se deben completar los siguientes campos:
-     i. Fecha y Hora: ingresar la fecha y hora de la atención
-ii. Tipo de Nota Clínica: por defecto aparece “Evolución médica”, puede modificarse a “Nota de enfermería”
-iii. Categoría: correspondiente al tipo de atención, por defecto aparece “Consulta Médica Presencial”, puede modificarse a “Teleconsulta Programada” o “Segunda opinión”
-iv. Evolución/Nota: campo de texto libre disponible para ingresar el registro correspondiente a la atención
-v. Al finalizar el registro seleccionar “Guardar”
-vi. La Nota Clínica queda guardada dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
+* Fecha y Hora: ingresar la fecha y hora de la atención
+* Tipo de Nota Clínica: por defecto aparece “Evolución médica”, puede modificarse a “Nota de enfermería”
+* Categoría: correspondiente al tipo de atención, por defecto aparece “Consulta Médica Presencial”, puede modificarse a “Teleconsulta Programada” o “Segunda opinión”
+* Evolución/Nota: campo de texto libre disponible para ingresar el registro correspondiente a la atención
+* Al finalizar el registro seleccionar “Guardar”
+* La Nota Clínica queda guardada dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/adb19911-d83b-4436-a7eb-403d3cd0d9ea" width="50%" alt="Descripción de la imagen">
 </p>
