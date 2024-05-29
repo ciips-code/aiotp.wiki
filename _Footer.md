@@ -27,6 +27,39 @@ La plataforma **“All In One Telehealth Platform”** se basa en OpenEMR y Jits
 
 La elección de estas soluciones se basa en su integración, amplia adopción y confianza en su funcionalidad y seguridad. La implementación de esta plataforma con componentes de código abierto fortalece la flexibilidad, adaptabilidad, transparencia y colaboración, mejorando la atención médica y promoviendo el acceso equitativo a los servicios de salud en América.
 
+# **Manual de Despliegue**
+
+## **Requerimientos Minimos **
+
+Los requerimientos variarán de acuerdo a la cantidad esperada de usuarios, lo más importante a tener en cuenta es la cantidad de teleconsultas simultáneas esperadas. Si bien Jitsi hace el mayor esfuerzo posible en mantener una conexión P2P en videoconferencias, se espera que en algunos casos esto no sea posible, por lo que se debe estimar cierta capacidad de red por cada llamada. Esto variará de acuerdo a las condiciones de los usuarios. En resumen, los requerimientos mínimos son los siguientes.
+Un servidor o VPS con 2 o 4 núcleos dedicados, al menos 2 GB de RAM (como se mencionó anteriormente, esto variará de acuerdo al uso que se le dé)
+Un dominio con 3 subdominios cuyos registros DNS A apuntan a la IP del servidor,
+Certificados SSL para los tres subdominios.
+Conocimientos intermedios o avanzados de Linux.
+
+## **Proceso de Despliegue**
+
+En esta guía se toma como escenario un servidor con una instalación limpia de Ubuntu 22.04. Se cuenta con un usuario con permisos de sudo. La guía solamente aborda la seguridad de los módulos a desplegar, la seguridad del servidor es responsabilidad del administrador y excede el enfoque de esta guía. Los únicos puertos que requieren estar abiertos a internet son los siguientes:
+* TCP
+** 80 (http)
+** 443 (https)
+* UDP
+** 10000 (Jitsi videobridge, en caso de instalar módulo de telesalud)
+Esta guía describe los comandos necesarios para una instalación estándar de los módulos en el ambiente descrito anteriormente. Los comandos pueden variar si el entorno no es el mismo o existen otros requerimientos para el despliegue, por lo que es deseable que se posean conocimientos en Linux y las tecnologías utilizadas. Los módulos de OpenEMR y telesalud son independientes, por lo que es posible omitir el despliegue de uno de ellos si no se lo va a utilizar.
+Debido a que múltiples servicios requieren de los puertos http y https se utiliza un reverse proxy basado en Nginx que enruta el tráfico en base al dominio solicitado y PHP-FPM que ejecuta los scripts PHP en caso de ser necesario. El siguiente diagrama muestra gráficamente la estructura de la solución desplegada: Figura 1.
+
+<p align="center"> 
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/d2ded692-55ee-4614-ad68-bbe2ec240144" width="75%" alt="Descripción de la imagen">
+</p>
+
+
+
+
+
+
+
+
+
 # **Manual de usuario**
 En la siguiente sección se dispone de toda la información necesaria para utilizar la plataforma “All In One Telehealth Platform” de manera efectiva. 
 
