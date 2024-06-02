@@ -192,10 +192,78 @@ For this guide, the containers are: (in red those that will be added to the fron
 * docker-mysql-1
 To add each container to the network, use the docker network add frontend <container_name> command . 
 In this case, the commands are the following:
+```
+docker network add frontend proxy-proxy-1
+docker network add frontend jitsi-docker-web-1
+docker network add frontend telehealth-web-1
+docker network add frontend docker-openemr-1
+```
+## **NPM Configuration**
+To configure NPM, you must open a browser and go to the IP or domain of the server and the chosen port.
+For this guide, it is 81. Therefore the resultant URL is http://portaldepacientes.com:81/. 
+The first phase is fundamental to avoiding certificate problems, so it used HTTP, not HTTPS. 
+At the login, the default username and password must be entered:
+
+* User : admin@example.com
+* Password : change me
+
+You have to choose a strong password when the system asks you to. 
+After changing the data, you will enter the main NPM screen. Go to the Hosts menu, Proxy Hosts option to configure access to the modules.
+
+On the next screen, the modules will be listed. Initially, this list will be empty. A new Host must be added by pressing the Add Proxy Host button. A popup will be open where you must configure the parameters for each service:
+
+* Details tab
+  - Domain names : the domain for the service is configured in this field, for example vc.portaldepacientes.com
+  - Forward Hostname/IP: the container´s name must be specified in the same way that was added to the network in previous steps. The only exception is the proxy-proxy-1 container.
+  - Forward Port: port to forward, always enter 80
+  - Block common exploits : always enable
+  - Websockets support : enable for jitsi-docker-web-1
+* SSL tab
+  - SSL Certificate: Select the "Request a new SSL certificate" option. Automatically, a Let's Encrypt certificate will be requested.  
+  - Force SSL: Enable so that https is always used
+  - HTTP/2 Support : Enable to enable better features
+Then, save and wait a few seconds. Navigate to the new domain to verify that the configuration was correct.
+Details of the three services that must be created and configured according to the values in this guide:
+* OpenEMR
+  - Details tab
+    - Domain names :portaldepacientes.com www.portaldepacientes.com
+    - Forward Hostname/IP : docker-openemr-1
+    - Forward Port: 80
+    - Block common exploits : Enable
+  - SSL tab
+    - SSL Certificate : Request a new SSL certificate
+    - Force SSL: Enable
+    - HTTP/2 Support : Enable
+* frontend telehealth
+  - Details tab
+    - Domain names : vc.portaldepacientes.com
+    - Forward Hostname/IP : telesalud-web-1
+    - Forward Port: 80
+    - Block common exploits : Enable
+  - SSL tab
+    - SSL Certificate : Request a new SSL certificate
+    - Force SSL: Enable
+    - HTTP/2 Support : Enable
+* telehealth backend
+  - Details tab
+    - Domain names : vcbknd.portaldepacientes.com
+    - Forward Hostname/IP : jitsi-docker-web-1
+    - Forward Port: 80
+    - Block common exploits : Enable
+    - Websockets Support : Enable
+  - SSL tab
+    - SSL Certificate : Request a new SSL certificate
+    - Force SSL: Enable
+    - HTTP/2 Support : Enable
+Following all these actions, the module's deployment is finished and ready to work. 
+For the installation control, you must navigate to the URL defined for the OpenEMR module.
+For this guide is [https://portaldepacientes.com ](https://portaldepacientes.com/).
+You will see the login screen. The default login credentials are:
+* Username : admin
+* Password : AdminOps2023**
+These credentials are standard for all docker installations. It is recommended to change them for protection.
 
 
-```
-```
 ```
 ```
 ```
