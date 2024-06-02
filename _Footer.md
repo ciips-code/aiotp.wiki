@@ -9,7 +9,7 @@
 - [Despliegue de Módulo de Telesalud](#Despliegue-de-Módulo-de-Telesalud)
   - [Submódulo frontend](#Submódulo-frontend)
   - [Submódulo backend](#Submódulo-backend)
--[Despliegue de OpenEMR](#Despliegue-de-OpenEMR)
+- [Despliegue de OpenEMR](#Despliegue-de-OpenEMR)
 - [Manual de Usuario](#Manual-de-Usuario)
   - [Buscador de pacientes](#Buscador-de-pacientes)
   - [Alta de pacientes](#Alta-de-pacientes)
@@ -58,17 +58,17 @@ Debido a que múltiples servicios requieren de los puertos http y https se utili
 <p align="center"> 
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/d2ded692-55ee-4614-ad68-bbe2ec240144" width="75%" alt="Descripción de la imagen">
 </p>
-<p align="center">  <Figura 1. Diagrama All in one> </p>
+Figura 1. Diagrama All in one
 
 En primer lugar, se instalarán MySQL (se puede optar por MaríaDB si se desea), Nginx, PHP-FPM y Composer debido a que estás son dependencias de ambos módulos. Luego se procede al despliegue de los módulos. Ambos módulos son independientes entre sí, por lo que se puede omitir el despliegue de uno u otro en caso de no ser necesarios.
 
 ### **Instalación de MySQL**
 Primero se instalará el servidor de MySQL y se configurará una contraseña para root con los siguientes comandos. Debe utilizar una contraseña fuerte para el usuario root:
-´´´sudo apt install mysql-server
+\´´´sudo apt install mysql-server
 sudo mysql
 ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY ‘password
 para root’';
-exit;´´´
+exit;\´´´
 
 Luego se ejecuta el siguiente comando para asegurar la instalación de MySQL.
 sudo mysql_secure_installation
