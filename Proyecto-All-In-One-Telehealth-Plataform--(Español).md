@@ -1,4 +1,4 @@
-# **Tabla de contenidos:**
+## **Tabla de contenidos:**
 - [Introducción](#Introducción)
 - [Beneficios de código abierto](#Beneficios-de-código-abierto)
 - [Soluciones Elegidas](#Soluciones-Elegidas)
@@ -21,14 +21,14 @@
   - [Registro de evolución](#Registro-de-evolución)
 - [Teleconsulta](#Teleconsulta)
 
-# **Introducción**
+## **Introducción**
 &quot;**All In One Telehealth Platform**&quot; es una plataforma desarrollada por la Organización Panamericana de la Salud (OPS) para implementar un bien público digital en América Latina y el Caribe. Se enfoca en registro clínico electrónico y telesalud, con el objetivo de facilitar el acceso a la atención médica. La plataforma utiliza código abierto y busca mejorar la atención y seguimiento de pacientes con enfermedades no transmisibles. Además, permite a profesionales de salud en áreas remotas realizar evaluaciones avanzadas y derivar pacientes a centros adecuados. Financiada por el Gobierno de los Estados Unidos, está en fase de prueba en varios países de la región.
 Su implementación busca mejorar la calidad de la atención médica, promover la equidad en el acceso a los servicios de salud y brindar una atención más efectiva a las personas y comunidades de América Latina y el Caribe.
 
-# **Beneficios de código abierto**
+## **Beneficios de código abierto**
 Los componentes de código abierto son programas cuyo código fuente está disponible públicamente y puede ser modificado, distribuido y utilizado libremente. Este enfoque fomenta la colaboración, la personalización y la mejora continua del software. En el ámbito de la salud, las soluciones de código abierto permiten adaptar sistemas a las necesidades específicas de cada país y mejorar la calidad de la atención médica. Además, la transparencia y seguridad se logran al permitir que los especialistas analicen y auditen los códigos fuente.
 
-# **Soluciones Elegidas**
+## **Soluciones Elegidas**
 La plataforma **“All In One Telehealth Platform”** se basa en OpenEMR y Jitsi Meet como soluciones de código abierto.
 
 * **OpenEMR** es ampliamente utilizado para el registro clínico electrónico, ofreciendo una solución integral para la gestión de registros médicos y programación de citas. Además, permite la personalización según los requisitos específicos de cada país.
@@ -36,7 +36,7 @@ La plataforma **“All In One Telehealth Platform”** se basa en OpenEMR y Jits
 
 La elección de estas soluciones se basa en su integración, amplia adopción y confianza en su funcionalidad y seguridad. La implementación de esta plataforma con componentes de código abierto fortalece la flexibilidad, adaptabilidad, transparencia y colaboración, mejorando la atención médica y promoviendo el acceso equitativo a los servicios de salud en América.
 
-# **Arquitectura**
+## **Arquitectura**
 La plataforma All in One está compuesta por dos módulos independientes:
 
 * Módulo de registro clínico basado en OpenEMR que permite la administración de perfiles de usuarios, gestión de alta de pacientes, administración de agendas y turnos, registro clínico con notas clínicas y otros formularios de carga estructurada y gestión de problemas con codificación CIE 11.
@@ -45,7 +45,7 @@ La plataforma All in One está compuesta por dos módulos independientes:
 Cuando se reserva un turno de tipo de consulta “telemedicina”, el módulo del registro clínico se comunica con el módulo de telemedicina a través de una API basada en Laravel, que registra los datos de la teleconsulta y genera un set de URLs secretas para el ingreso del profesional y el paciente.
 Laravel ofrece seguridad al módulo evitando que usuarios malintencionados puedan conectarse en una teleconsulta, además limita los tiempos de uso del servicio de Jitsi para evitar un uso indiscriminado de la plataforma. Cuando suceden ciertos eventos, como la conexión del profesional, del paciente, o el fin de la teleconsulta; se informa al módulo de historia clínica a través de notificaciones vía http. Al momento en el que el módulo de historia clínica recibe la notificación del fin de la teleconsulta, recupera los datos de la misma y las integra al resto de las notas clínicas. Los datos a recuperar son los tiempos de conexión, notas médicas, chat y archivos compartidos.
 
-# **Caracteristicas Técnicas**
+## **Caracteristicas Técnicas**
 Se requiera las siguientes características:
 * Software 100% código abierto.
 * Software compatible con PHP 8.1 y superior.
@@ -53,21 +53,21 @@ Se requiera las siguientes características:
 * Plataforma de telesalud basada en Laravel 9.19 y Jitsi stable-7648-4.
 * Módulos independientes compatibles con docker-compose para un despliegue rápido y sencillo.
 
-# **Requisitos de Instalación**
+## **Requisitos de Instalación**
 Se requiere al menos un servidor de 2 núcleos o VPS de 4 núcleos con 2 GB de RAM y 10 GB de espacio en disco.
 Los requisitos varían de acuerdo a la cantidad de usuarios concurrentes requerida y las condiciones del servicio del proveedor.
 Si se utiliza un solo servidor es recomendable el uso de docker con el fin de aislar los módulos. También se recomienda contar con un dominio administrable con el fin de poder asignar un subdominio a cada componente del software.
 
-# **Manual de Despliegue**
+## **Manual de Despliegue**
 
-## **Requerimientos Minimos**
+### **Requerimientos Minimos**
 Los requerimientos variarán de acuerdo a la cantidad esperada de usuarios, lo más importante a tener en cuenta es la cantidad de teleconsultas simultáneas esperadas. Si bien Jitsi hace el mayor esfuerzo posible en mantener una conexión P2P en videoconferencias, se espera que en algunos casos esto no sea posible, por lo que se debe estimar cierta capacidad de red por cada llamada. Esto variará de acuerdo a las condiciones de los usuarios. En resumen, los requerimientos mínimos son los siguientes.
 Un servidor o VPS con 2 o 4 núcleos dedicados, al menos 2 GB de RAM (como se mencionó anteriormente, esto variará de acuerdo al uso que se le dé)
 Un dominio con 3 subdominios cuyos registros DNS A apuntan a la IP del servidor,
 Certificados SSL para los tres subdominios.
 Conocimientos intermedios o avanzados de Linux.
 
-## **Proceso de Despliegue**
+### **Proceso de Despliegue**
 
 En esta guía se toma como escenario un servidor con una instalación limpia de Ubuntu 22.04. Se cuenta con un usuario con permisos de sudo. La guía solamente aborda la seguridad de los módulos a desplegar, la seguridad del servidor es responsabilidad del administrador y excede el enfoque de esta guía. Los únicos puertos que requieren estar abiertos a internet son los siguientes:
 * TCP
@@ -143,7 +143,7 @@ php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
 php composer-setup.php
 php -r "unlink('composer-setup.php');"
 ```
-## **Despliegue de Módulo de Telesalud**
+### **Despliegue de Módulo de Telesalud**
 El módulo de Telesalud se compone de dos submódulos. Un submódulo de backend basado en Jitsi, que provee el servicio de videoconferencia; el segundo submódulo es el de frontend basado en Laravel, que provee seguridad, control y características extras al módulo de telesalud.
 
 ### **Submódulo frontend**
@@ -210,7 +210,6 @@ Por último, se debe comprobar que la configuración de Nginx sea correcta con e
 ```
 sudo /etc/init.d/nginx reload
 ```
-
 ### **Submódulo backend**
 Antes de desplegar el submódulo, se debe agregar una dependencia y habilitar el repositorio universe en el sistema:
 ```
@@ -264,7 +263,6 @@ sudo cp /opt/ops/telesalud/jitsi-docker/resources/watermark.png
 ```
 Luego de estos pasos ya se encuentra levantado el módulo de telesalud. Puede comprobarlo utilizando Postman con los ejemplos:
 (https://documenter.getpostman.com/view/2176254/2s847HPYG1).
-
 ## **Despliegue de OpenEMR**
 Primero, se crea un esquema de base de datos, un usuario y se le asignan permisos al usuario para usar el esquema. Por simplicidad, en esta guía se utiliza ‘openemr’ como nombre de esquema y usuario, y ‘abc123’ como contraseña. Se recomienda utilizar una contraseña fuerte en el despliegue de producción.
 ```
@@ -275,7 +273,6 @@ GRANT ALL PRIVILEGES ON openemr.* TO ‘openemr’@’localhost’;
 FLUSH PR`IVILEGES;
 exit;
 ```
-
 > **Nota:** La palabra localhost significa que el usuario solo puede conectarse desde el mismo equipo, si lo desea puede cambiarlo por una IP de la que desea conectarse o ‘%’ si desea poder conectarse desde cualquier ubicación remota. Se recomienda permitir sólo conexiones locales y utilizar un túnel SSH si se desea conectar remotamente.
 
 El siguiente paso consiste en descargar los archivos del módulo OpenEMR del repositorio.
@@ -361,10 +358,10 @@ sudo /etc/init.d/nginx reload
 ```
 Con estos pasos ya se encuentra desplegado el módulo de openemr. Puede comprobarlo navegando hacia el dominio configurado para tal caso.
 
-# **Manual de usuario**
+## **Manual de usuario**
 En la siguiente sección se dispone de toda la información necesaria para utilizar la plataforma “All In One Telehealth Platform” de manera efectiva. 
 
-## **Buscador de pacientes**
+### **Buscador de pacientes**
 Para realizar la búsqueda de un paciente en la plataforma, sigue los siguientes pasos
 Haz clic en la opción "Buscador de pacientes" ubicada en la parte superior.
 Realiza la búsqueda del paciente utilizando criterios como su nombre, tipo de documento y otros datos relevantes.
@@ -380,7 +377,7 @@ Selecciona al paciente deseado de la lista de resultados para acceder a sus dato
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/2cf9debd-f5ca-47b8-b963-c51cec77ded9" width="75%" alt="Descripción de la imagen">
 </p>
 
-## **Alta de pacientes**
+### **Alta de pacientes**
 Para agregar un nuevo paciente a la plataforma “All In One Telehealth Platform”, se debe realizar clic en "Añadir nuevo paciente". Esta opción permitirá agregar un nuevo paciente a la plataforma, donde se podrá ingresar su información personal y datos relevantes en cada una de las secciones: 
 * Sección “Quién”: se deben completar los datos del paciente, como campos obligatorios, se incluye Nombre, Apellido, Nombre de nacimiento, Fecha de nacimiento, Sexo, tipo y número de documento
 * Sección “Contacto”: opcionalmente se pueden completar los datos de contacto como por ejemplo Dirección, Teléfonos de contacto. 
@@ -410,7 +407,7 @@ Para dar de alta un usuario en la plataforma “All In One Telehealth Platform�
 </p>
 5. Al haber completado todos los campos, se debe hacer clic en "Guardar" para crear el usuario. Esto finalizará el proceso de alta y el usuario quedará registrado en la plataforma con los datos y perfil de acceso especificados.
 
-## **Alta de Agenda del profesional**
+### **Alta de Agenda del profesional**
 Para dar de alta la agenda del profesional una vez creado el profesional en la plataforma “All In One Telehealth Platform For The Americas”, se deben seguir los siguientes pasos:
 1. En el banner superior, realizar clic en la opción "Agenda".
 <p align="center">
@@ -424,7 +421,7 @@ Para dar de alta la agenda del profesional una vez creado el profesional en la p
 </p>
 4. Una vez completado el formulario, realizar clic en Guardar, y se visualizará en agendas la disponibilidad de agendas para atención de consultas o bloqueos en caso de vacaciones, etc.
 
-## **Agenda de Turno para paciente**
+### **Agenda de Turno para paciente**
 
 Para dar un turno para un paciente en la agenda del profesional en la plataforma “All In One Telehealth Platform”, se deben seguir los siguientes pasos:
 1. En el banner superior, realizar clic en la opción "Agenda".
@@ -448,7 +445,7 @@ Para dar un turno para un paciente en la agenda del profesional en la plataforma
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/64e8cee8-c70b-49e8-8578-41ee2d2248b4" width="25%" alt="Descripción de la imagen">
 </p>
-## **Registro de evolución**
+### **Registro de evolución**
 Para realizar un registro de evolución en la plataforma “All In One Telehealth Platform”, sigue estos pasos:
 1. Acceder al perfil del paciente desde la agenda haciendo clic en el nombre o a través del buscador de pacientes
 2. Crear una nueva visita o acceder a una visita ya existente desde el histórico de visitas
@@ -495,7 +492,7 @@ d.Dispositivos – dentro de este formulario se puede registrar el resultado obt
 </p>
 e. Enfermedades no transmisibles (ENT) – este es un formulario para registrar sobre las ENT de forma estructurada. Se compone de 4 secciones. Para acceder a cada una se debe tildar en la casilla de selección correspondiente, consecuentemente se expande el contenido y se habilitan los campos para completar (al destildar la casilla de selección, la información se comprime). El registro del formulario de ENT queda guardado dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
 
-# **Teleconsulta**
+## **Teleconsulta**
 Al agendar una teleconsulta se genera un enlace de acceso. En la agenda se podrá visualizar el estado del turno de los pacientes modificándose a “@ llegado” en aquellos pacientes que estén aguardando en la sala de espera virtual.
 1. Para acceder a la Teleconsulta se debe seleccionar el enlace correspondiente a “Profesional”
 <p align="center">
@@ -537,7 +534,7 @@ Al agendar una teleconsulta se genera un enlace de acceso. En la agenda se podr�
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/966d0e6a-56eb-46cd-a9d4-e043eb9a1f0d" width="50%" alt="Descripción de la imagen">
 </p>
 
-# **Documentación de Referencia*
+## **Documentación de Referencia*
 * [https://nginx.org/en/docs/](https://nginx.org/en/docs/)
 * [https://dev.mysql.com/doc/](https://dev.mysql.com/doc/)
 * [https://github.com/ciips-code/](https://github.com/ciips-code/)
