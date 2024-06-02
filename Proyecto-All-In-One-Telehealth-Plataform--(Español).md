@@ -449,49 +449,50 @@ Para dar un turno para un paciente en la agenda del profesional en la plataforma
 
 ### **Registro de evolución**
 Para realizar un registro de evolución en la plataforma “All In One Telehealth Platform”, sigue estos pasos:
-1. Acceder al perfil del paciente desde la agenda haciendo clic en el nombre o a través del buscador de pacientes.
-2. Crear una nueva visita o acceder a una visita ya existente desde el histórico de visitas
+* Acceder al perfil del paciente desde la agenda haciendo clic en el nombre o a través del buscador de pacientes.
+* Crear una nueva visita o acceder a una visita ya existente desde el histórico de visitas
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/2c309391-83a4-4014-81a9-1c239947eac8" width="50%" alt="Descripción de la imagen">
 </p>
-3. En caso de crear una nueva visita, el sistema informará si existe una visita ya agendada y dispondrá una alerta para registrar sobre la misma. En caso de que el registro corresponda a la visita ya agendada, se debe seleccionar en “cancelar” para abrirla, de lo contrario se hará clic en “Aceptar” para crear una nueva.
+* En caso de crear una nueva visita, el sistema informará si existe una visita ya agendada y dispondrá una alerta para registrar sobre la misma. En caso de que el registro corresponda a la visita ya agendada, se debe seleccionar en “cancelar” para abrirla, de lo contrario se hará clic en “Aceptar” para crear una nueva.
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/5470082a-f98e-4012-82dc-ddb05982aefc" width="33%" alt="Descripción de la imagen">
 </p>
-4. Al ingresar a la Visita se puede registrar en los diferentes formularios disponibles según corresponda: Nota Clínica, SOAP, Signos Vitales, Dispositivos, Enfermedades no Transmisibles.
+* Al ingresar a la Visita se puede registrar en los diferentes formularios disponibles según corresponda: Nota Clínica, SOAP, Signos Vitales, Dispositivos, Enfermedades no Transmisibles.
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/eabdc239-3cb2-436d-bbab-aba780adf372" width="50%" alt="Descripción de la imagen">
 </p>
-* **Nota Clínica:** en este registro de evolución se deben completar los siguientes campos:
-  - Fecha y Hora: ingresar la fecha y hora de la atención
-  - Tipo de Nota Clínica: por defecto aparece “Evolución médica”, puede modificarse a “Nota de enfermería”
-  - Categoría: correspondiente al tipo de atención, por defecto aparece “Consulta Médica Presencial”, puede modificarse a “Teleconsulta Programada” o “Segunda opinión”
-  - Evolución/Nota: campo de texto libre disponible para ingresar el registro correspondiente a la atención
-  - Al finalizar el registro seleccionar “Guardar”
-  - La Nota Clínica queda guardada dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
+  - **Nota Clínica:** en este registro de evolución se deben completar los siguientes campos:
+    - Fecha y Hora: ingresar la fecha y hora de la atención
+    - Tipo de Nota Clínica: por defecto aparece “Evolución médica”, puede modificarse a “Nota de enfermería”
+    - Categoría: correspondiente al tipo de atención, por defecto aparece “Consulta Médica Presencial”, puede modificarse a “Teleconsulta Programada” o “Segunda opinión”
+    - Evolución/Nota: campo de texto libre disponible para ingresar el registro correspondiente a la atención
+    - Al finalizar el registro seleccionar “Guardar”
+    - La Nota Clínica queda guardada dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
 
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/adb19911-d83b-4436-a7eb-403d3cd0d9ea" width="50%" alt="Descripción de la imagen">
 </p>
-* **SOAP** formulario disponible para registrar la evolución de forma estructurada en cuatro secciones:
-  - Subjetivo: registrar lo que informa el paciente
-  - Objetivo: registrar los hallazgos que se obtienen en el examen físico y los resultados de procedimientos y pruebas 
-  - Evaluación: registrar el análisis realizado junto con los diagnósticos confirmados, presuntivos y/o descartados
-  - Plan: registrar la conducta que se tomará con el paciente
-  - Al finalizar el registro seleccionar “Guardar”
-  - El registro del formulario SOAP queda guardado dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
+
+  - **SOAP** formulario disponible para registrar la evolución de forma estructurada en cuatro secciones:
+    - Subjetivo: registrar lo que informa el paciente
+    - Objetivo: registrar los hallazgos que se obtienen en el examen físico y los resultados de procedimientos y pruebas 
+    - Evaluación: registrar el análisis realizado junto con los diagnósticos confirmados, presuntivos y/o descartados
+    - Plan: registrar la conducta que se tomará con el paciente
+    - Al finalizar el registro seleccionar “Guardar”
+    - El registro del formulario SOAP queda guardado dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/ce0f8b69-d235-4754-b0bd-4455afcbf9a1" width="50%" alt="Descripción de la imagen">
 </p>
-* **Signos Vitales** – dentro de este formulario se pueden registrar de forma estructurada los signos vitales del paciente ingresando los valores y su estado de acuerdo con los rangos de normalidad establecidos. Una vez guardado, el registro quedará dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el formulario realizado.
+  - **Signos Vitales** – dentro de este formulario se pueden registrar de forma estructurada los signos vitales del paciente ingresando los valores y su estado de acuerdo con los rangos de normalidad establecidos. Una vez guardado, el registro quedará dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el formulario realizado.
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/ba6a4657-0311-491d-b080-fcfb2c83dfc2" width="50%" alt="Descripción de la imagen">
 </p>
-* **Dispositivos** – dentro de este formulario se puede registrar el resultado obtenido en los dispositivos utilizados para la evaluación del paciente. Una vez guardado, el registro quedará dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el formulario realizado.
+  - **Dispositivos** – dentro de este formulario se puede registrar el resultado obtenido en los dispositivos utilizados para la evaluación del paciente. Una vez guardado, el registro quedará dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el formulario realizado.
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/536b14a9-7545-4de1-a493-581010a77a6d" width="50%" alt="Descripción de la imagen">
 </p>
-* **Enfermedades no transmisibles (ENT)** – este es un formulario para registrar sobre las ENT de forma estructurada. Se compone de 4 secciones. Para acceder a cada una se debe tildar en la casilla de selección correspondiente, consecuentemente se expande el contenido y se habilitan los campos para completar (al destildar la casilla de selección, la información se comprime). El registro del formulario de ENT queda guardado dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
+  - **Enfermedades no transmisibles (ENT)** – este es un formulario para registrar sobre las ENT de forma estructurada. Se compone de 4 secciones. Para acceder a cada una se debe tildar en la casilla de selección correspondiente, consecuentemente se expande el contenido y se habilitan los campos para completar (al destildar la casilla de selección, la información se comprime). El registro del formulario de ENT queda guardado dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
 
 ### **Teleconsulta**
 Al agendar una teleconsulta se genera un enlace de acceso. En la agenda se podrá visualizar el estado del turno de los pacientes modificándose a “@ llegado” en aquellos pacientes que estén aguardando en la sala de espera virtual.
