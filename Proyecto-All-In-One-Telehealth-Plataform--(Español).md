@@ -1,4 +1,4 @@
-=head1 Proyecto All In One Telehealth Plataform
+# **Proyecto All In One Telehealth Plataform**
 
 # **Tabla de contenidos:**
 - [Introducción](#Introducción)
