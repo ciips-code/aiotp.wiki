@@ -1,3 +1,5 @@
+English
+
 # **Architecture**
 All in One Platform have two independent modules:
 * Clinical Record Module based on OpenEMR that allows the administration of user profiles, patient management, appointment management, clinical notes and other structured clinical forms, and problem management with CIE-11 coding.
