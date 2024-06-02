@@ -2,6 +2,9 @@
 - [Introducción](#Introducción)
 - [Beneficios de código abierto](#Beneficios-de-código-abierto)
 - [Soluciones Elegidas](#Soluciones-Elegidas)
+- [Arquitectura](#Arquitectura)
+- [Caracteristicas Técnicas](#Caracteristicas-Técnicas)
+- [Requisitos de Instalación](#Requisitos-de-Instalación)
 - [Manual de Despliegue](#Manual-de-Despliegue)
   - [Instalación de MySQL](#Instalación-de-MySQL)
   - [Instalación de NGINX + PHP-FPM + Composer](#Instalación-de-NGINX-+-PHP-FPM-+-Composer)
@@ -33,10 +36,31 @@ La plataforma **“All In One Telehealth Platform”** se basa en OpenEMR y Jits
 
 La elección de estas soluciones se basa en su integración, amplia adopción y confianza en su funcionalidad y seguridad. La implementación de esta plataforma con componentes de código abierto fortalece la flexibilidad, adaptabilidad, transparencia y colaboración, mejorando la atención médica y promoviendo el acceso equitativo a los servicios de salud en América.
 
+# **Arquitectura**
+La plataforma All in One está compuesta por dos módulos independientes:
+
+* Módulo de registro clínico basado en OpenEMR que permite la administración de perfiles de usuarios, gestión de alta de pacientes, administración de agendas y turnos, registro clínico con notas clínicas y otros formularios de carga estructurada y gestión de problemas con codificación CIE 11.
+* Módulo de Telesalud basado en Laravel y Jitsi que permite realizar Teleconsultas, compartir archivos entre los profesionales y los pacientes, así como realizar notas médicas. Los datos registrados en las teleconsultas pueden ser luego compartidos con el otro módulo o cualquier otro sistema de registros clínicos a través de una API.
+
+Cuando se reserva un turno de tipo de consulta “telemedicina”, el módulo del registro clínico se comunica con el módulo de telemedicina a través de una API basada en Laravel, que registra los datos de la teleconsulta y genera un set de URLs secretas para el ingreso del profesional y el paciente.
+Laravel ofrece seguridad al módulo evitando que usuarios malintencionados puedan conectarse en una teleconsulta, además limita los tiempos de uso del servicio de Jitsi para evitar un uso indiscriminado de la plataforma. Cuando suceden ciertos eventos, como la conexión del profesional, del paciente, o el fin de la teleconsulta; se informa al módulo de historia clínica a través de notificaciones vía http. Al momento en el que el módulo de historia clínica recibe la notificación del fin de la teleconsulta, recupera los datos de la misma y las integra al resto de las notas clínicas. Los datos a recuperar son los tiempos de conexión, notas médicas, chat y archivos compartidos.
+
+# **Caracteristicas Técnicas**
+Se requiera las siguientes características:
+* Software 100% código abierto.
+* Software compatible con PHP 8.1 y superior.
+* Plataforma de historia clínica basada en OpenEMR 7.0.
+* Plataforma de telesalud basada en Laravel 9.19 y Jitsi stable-7648-4.
+* Módulos independientes compatibles con docker-compose para un despliegue rápido y sencillo.
+
+# **Requisitos de Instalación**
+Se requiere al menos un servidor de 2 núcleos o VPS de 4 núcleos con 2 GB de RAM y 10 GB de espacio en disco.
+Los requisitos varían de acuerdo a la cantidad de usuarios concurrentes requerida y las condiciones del servicio del proveedor.
+Si se utiliza un solo servidor es recomendable el uso de docker con el fin de aislar los módulos. También se recomienda contar con un dominio administrable con el fin de poder asignar un subdominio a cada componente del software.
+
 # **Manual de Despliegue**
 
 ## **Requerimientos Minimos**
-
 Los requerimientos variarán de acuerdo a la cantidad esperada de usuarios, lo más importante a tener en cuenta es la cantidad de teleconsultas simultáneas esperadas. Si bien Jitsi hace el mayor esfuerzo posible en mantener una conexión P2P en videoconferencias, se espera que en algunos casos esto no sea posible, por lo que se debe estimar cierta capacidad de red por cada llamada. Esto variará de acuerdo a las condiciones de los usuarios. En resumen, los requerimientos mínimos son los siguientes.
 Un servidor o VPS con 2 o 4 núcleos dedicados, al menos 2 GB de RAM (como se mencionó anteriormente, esto variará de acuerdo al uso que se le dé)
 Un dominio con 3 subdominios cuyos registros DNS A apuntan a la IP del servidor,
@@ -64,14 +88,19 @@ En primer lugar, se instalarán MySQL (se puede optar por MaríaDB si se desea),
 ### **Instalación de MySQL**
 Primero se instalará el servidor de MySQL y se configurará una contraseña para root con los siguientes comandos. Debe utilizar una contraseña fuerte para el usuario root:
 
-`sudo apt install mysql-server`
-`sudo mysql`
-`ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY ‘password`
-`para root’';`
-`exit;`
+```
+sudo apt install mysql-server
+sudo mysql
+ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY ‘password
+para root’';
+exit;
+```
 
 Luego se ejecuta el siguiente comando para asegurar la instalación de MySQL.
+
+```
 sudo mysql_secure_installation
+```
 El comando solicita al usuario una serie de parámetros de configuración:
 * Se solicita una contraseña para root. Se debe ingresar una contraseña fuerte
 * Se pregunta si se desea activar la validación de passwords, esto fuerza a los usuarios a utilizar passwords de cierto nivel mínimo de seguridad. Si se elige que sí, a continuación se solicitará el nivel mínimo de seguridad a utilizar
@@ -87,11 +116,17 @@ Primero, se instala Nginx con el siguiente comando: sudo apt install nginx
 Con esto, debe quedar instalado el servidor web, se puede probar navegar hacia la ip del servidor y se debe visualizar una página de bienvenida.
 Luego se instalará PHP-FPM con las extensiones necesarias para los módulos, para ello se agrega el repositorio de ondrej/php, el cual contiene todos los paquetes necesarios y los mantiene a través del tiempo. Se deben ejecutar los siguientes comandos:
 
-`sudo apt install software-properties-common ca-certificates lsb-release apt-transport-https -y LC_ALL=C.UTF-8 sudo add-apt-repository ppa:ondrej/php`
-`sudo apt update`
-`sudo apt install php8.1-fpm php8.1-mysql php8.1-bcmath php8.1-xml php8.1-zip php8.1-curl php8.1-mbstring php8.1-gd php8.1-tidy php8.1-intl php8.1-cli php8.1-soap imagemagick libtiff-tools php8.1-ldap php8.1-ctype`
+```
+sudo apt install software-properties-common ca-certificates lsb-release apt-transport-https -y LC_ALL=C.UTF-8 sudo add-apt-repository ppa:ondrej/php`
+sudo apt update
+sudo apt install php8.1-fpm php8.1-mysql php8.1-bcmath php8.1-xml php8.1-zip php8.1-curl php8.1-mbstring php8.1-gd php8.1-tidy php8.1-intl php8.1-cli php8.1-soap imagemagick libtiff-tools php8.1-ldap php8.1-ctype
+```
+Para que PHP funcione correctamente con los módulos, se deben modificar algunos parámetros de configuración de PHP en el archivo 
 
-Para que PHP funcione correctamente con los módulos, se deben modificar algunos parámetros de configuración de PHP en el archivo /etc/php/8.1/fpm/php.ini. A continuación se detallan los parámetros a modificar:
+```
+/etc/php/8.1/fpm/php.ini.
+``` 
+A continuación se detallan los parámetros a modificar:
 
 * memory_limit: 512M, es el límite de memoria RAM a utilizar por cada script
 * post_max_size: 30M, es el tamaño máximo del cuerpo de una petición, esto sirve
@@ -100,20 +135,22 @@ Para que PHP funcione correctamente con los módulos, se deben modificar algunos
 * mysqli.allow_local_infile: On, necesario para un correcto funcionamiento del cliente MySQL
 Luego se debe reiniciar el servicio de php. También es deseable agregar el o los usuarios que administrarán el servidor al grupo www-data para evitar problemas de permisos. Este proceso se puede automatizar con los siguientes comandos:
 
-`sudo sed -i 's/memory_limit = 128M/memory_limit = 512M/' /etc/php/8.1/fpm/php.ini`
-`sudo sed -i 's/post_max_size = 8M/post_max_size = 30M/' /etc/php/8.1/fpm/php.ini`
-`sudo sed -i 's/upload_max_filesize = 2M/upload_max_filesize = 30M/' /etc/php/8.1/fpm/php.ini`
-`sudo sed -i 's/;max_input_vars = 1000/max_input_vars = 3000/g' /etc/php/8.1/fpm/php.ini`
-`sudo sed -i 's/;mysqli.allow_local_infile = On/mysqli.allow_local_infile = On/g'
-/etc/php/8.1/fpm/php.ini`
-`sudo systemctl restart php8.1-fpm`
-`sudo usermod -a -G www-data <usuario>`
-
+```
+sudo sed -i 's/memory_limit = 128M/memory_limit = 512M/' /etc/php/8.1/fpm/php.ini
+sudo sed -i 's/post_max_size = 8M/post_max_size = 30M/' /etc/php/8.1/fpm/php.ini
+sudo sed -i 's/upload_max_filesize = 2M/upload_max_filesize = 30M/' /etc/php/8.1/fpm/php.ini
+sudo sed -i 's/;max_input_vars = 1000/max_input_vars = 3000/g' /etc/php/8.1/fpm/php.ini
+sudo sed -i 's/;mysqli.allow_local_infile = On/mysqli.allow_local_infile = On/g' /etc/php/8.1/fpm/php.ini
+sudo systemctl restart php8.1-fpm
+sudo usermod -a -G www-data <usuario>
+```
 Por último se debe instalar Composer con los siguientes comandos:
 
-`php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"`
-`php composer-setup.php`
-`php -r "unlink('composer-setup.php');"`
+```
+php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+php composer-setup.php
+php -r "unlink('composer-setup.php');"
+```
 
 ## **Despliegue de Módulo de Telesalud**
 El módulo de Telesalud se compone de dos submódulos. Un submódulo de backend basado en Jitsi, que provee el servicio de videoconferencia; el segundo submódulo es el de frontend basado en Laravel, que provee seguridad, control y características extras al módulo de telesalud.
@@ -121,28 +158,34 @@ El módulo de Telesalud se compone de dos submódulos. Un submódulo de backend 
 ### **Submódulo frontend**
 Primero, se crea un esquema de base de datos, un usuario y se le asignan permisos al usuario para usar el esquema. Por simplicidad, en esta guía se utiliza ‘telesalud’ como nombre de esquema y usuario, y ‘abc123’ como contraseña. Se recomienda utilizar una contraseña fuerte en el despliegue de producción.
 
-`mysql -u root -p`
-`CREATE DATABASE telesalud;`
-`CREATE USER 'telesalud'@'localhost' IDENTIFIED BY ‘abc123’;`
-`GRANT ALL PRIVILEGES ON telesalud.* TO ‘telesalud’@’localhost’;`
-`FLUSH PRIVILEGES;`
-`exit;`
+```
+mysql -u root -p
+CREATE DATABASE telesalud;
+CREATE USER 'telesalud'@'localhost' IDENTIFIED BY ‘abc123’;
+GRANT ALL PRIVILEGES ON telesalud.* TO ‘telesalud’@’localhost’;
+FLUSH PRIVILEGES;
+exit;
+```
 
 **NOTA:** la palabra localhost significa que el usuario solo puede conectarse desde el mismo equipo, si lo desea puede cambiarlo por una IP de la que desea conectarse o ‘%’ si desea poder conectarse desde cualquier ubicación remota. Se recomienda permitir sólo conexiones locales y utilizar un túnel SSH si se desea conectar remotamente.
 El siguiente paso consiste en descargar los archivos del submódulo frontend del repositorio.
 En esta guía se define que la ubicación de los archivos será en un nuevo directorio en /opt llamado ‘ops’. Los siguientes comandos crean el directorio ‘ops’ y dentro un nuevo directorio ‘telesalud’ que alojará los archivos del módulo, luego se realiza una operación pull de git sobre el repositorio del módulo de telesalud y se ingresa al directorio:
 
-`cd /opt`
-`sudo mkdir ops`
-`sudo chown -R <usuario>:<usuario> ops`
-`cd ops`
-`git clone https://github.com/ciips-code/ciips-telesalud.git telesalud`
-`cd telesalud`
+```
+cd /opt
+sudo mkdir ops
+sudo chown -R <usuario>:<usuario> ops
+cd ops
+git clone https://github.com/ciips-code/ciips-telesalud.git telesalud
+cd telesalud`
+```
 
 Se debe hacer una copia del archivo .env.example llamada .env y editarlo con un editor de texto:
-`cp .env.example .env`
-`nano .env`
 
+```
+cp .env.example .env`
+nano .env`
+```
 Dentro de este archivo se encuentran comentadas las líneas que se deben personalizar, se las detalla además a continuación las necesarias para este despliegue.
 
 * APP_URL: Url principal del módulo, en esta guía se utilizará el dominio portaldepacientes.com como dominio principal, y este submódulo utilizará el subdominio vc. De manera que el valor del campo en esta guía ser https://vc.portaldepacientes.com/
@@ -161,9 +204,11 @@ Dentro de este archivo se encuentran comentadas las líneas que se deben persona
 
 Luego se debe guardar y salir. A continuación se instalarán las dependencias del submódulo con Composer, luego se creará una clave única y se inicializará el esquema de base de datos. Se deben ingresar los siguientes comandos:
 
-`composer install`
-`php artisan key:generate`
-`php artisan migrate`
+```
+composer install
+php artisan key:generate
+php artisan migrate
+```
 
 Con el siguiente comando se genera un token pa ra utilizar la API del módulo, se debe guardar este token par su posterior utilización php artisan token:issue
 El submódulo cuenta con directorios que deben ser escribibles por el usuario que ejecuta PHP-FPM y Nginx, por defecto es www-data. Con el siguiente comando se cambian los permisos de los directorios necesarios:
@@ -183,26 +228,32 @@ Por último, se debe comprobar que la configuración de Nginx sea correcta con e
 ### **Submódulo backend**
 Antes de desplegar el submódulo, se debe agregar una dependencia y habilitar el repositorio universe en el sistema:
 
-`sudo apt install gnupg2`
-`sudo apt-add-repository universe`
-`sudo apt update`
+```
+sudo apt install gnupg2
+sudo apt-add-repository universe
+sudo apt update
+```
 
 Debido a que Jitsi tiene su propio repositorio, se debe agregar las claves para utilizarlo, luego agregar el repositorio y además instalar lua5.2 que es una dependencia necesaria. Se debe ingresar los siguientes comandos:
 
-`sudo curl -sL https://prosody.im/files/prosody-debian-packages.key -o`
-`/etc/apt/keyrings/prosody-debian-packages.key`
-`echo "deb [signed-by=/etc/apt/keyrings/prosody-debian-packages.key]`
-`http://packages.prosody.im/debian $(lsb_release -sc) main" | sudo tee`
-`/etc/apt/sources.list.d/prosody-debian-packages.list`
-`sudo apt install lua5.2`
-`curl https://download.jitsi.org/jitsi-key.gpg.key | sudo sh -c 'gpg --dearmor >`
-`/usr/share/keyrings/jitsi-keyring.gpg'`
-`echo 'deb [signed-by=/usr/share/keyrings/jitsi-keyring.gpg] https://download.jitsi.org stable/' |`
-`sudo tee /etc/apt/sources.list.d/jitsi-stable.list > /dev/null`
-`sudo apt update`
+```
+sudo curl -sL https://prosody.im/files/prosody-debian-packages.key -o
+/etc/apt/keyrings/prosody-debian-packages.key
+echo "deb [signed-by=/etc/apt/keyrings/prosody-debian-packages.key]
+http://packages.prosody.im/debian $(lsb_release -sc) main" | sudo tee
+/etc/apt/sources.list.d/prosody-debian-packages.list
+sudo apt install lua5.2
+curl https://download.jitsi.org/jitsi-key.gpg.key | sudo sh -c 'gpg --dearmor >
+/usr/share/keyrings/jitsi-keyring.gpg'
+echo 'deb [signed-by=/usr/share/keyrings/jitsi-keyring.gpg] https://download.jitsi.org stable/' |
+sudo tee /etc/apt/sources.list.d/jitsi-stable.list > /dev/null
+sudo apt update
+```
 
 El siguiente comando descarga e instala Jitsi
-`sudo apt install jitsi-meet`
+```
+sudo apt install jitsi-meet
+```
 
 Esto iniciará un asistente de instalación que solicitará una serie de datos a configurar:
 * Dominio a utilizar: se debe ingresar el subdominio asignado para el backend, para esta guía será vcbknd.portaldepacientes.com
@@ -217,15 +268,21 @@ El instalador de Jitsi modifica la configuración de Nginx, por lo que es necesa
 `sudo /etc/init.d/nginx reload`
 
 Luego se debe instalar jitsi-meet-tokens. Este plugin de Jitsi restringe el acceso a la plataforma a usuarios que posean un token JWT válido para evitar el uso indebido del servicio. Se debe ingresar el siguiente comando.
-`sudo apt install jitsi-meet-tokens`
+
+```
+sudo apt install jitsi-meet-tokens
+```
 
 Esto iniciará un asistente que solicitará datos a configurar:
 * Application id: Debe coincidir con el valor configurado en el parámetro JITSI_APP_ID del archivo .env del frontend
 * Application secret: Debe coincidir con el valor configurado en el parámetro JITSI_APP_SECRET del archivo .env del frontend
 
 Opcionalmente se puede cambiar el logo de la marca de agua que aparece en la pantalla de Jitsi, el siguiente comando reemplaza la marca de agua original con el logo de la OPS:
-`sudo cp /opt/ops/telesalud/jitsi-docker/resources/watermark.png`
-`/usr/share/jitsi-meet/images/watermark.svg`
+
+```
+sudo cp /opt/ops/telesalud/jitsi-docker/resources/watermark.png
+/usr/share/jitsi-meet/images/watermark.svg
+```
 
 Luego de estos pasos ya se encuentra levantado el módulo de telesalud. Puede comprobarlo utilizando Postman con los ejemplos:
 (https://documenter.getpostman.com/view/2176254/2s847HPYG1).
@@ -234,29 +291,36 @@ Luego de estos pasos ya se encuentra levantado el módulo de telesalud. Puede co
 
 Primero, se crea un esquema de base de datos, un usuario y se le asignan permisos al usuario para usar el esquema. Por simplicidad, en esta guía se utiliza ‘openemr’ como nombre de esquema y usuario, y ‘abc123’ como contraseña. Se recomienda utilizar una contraseña fuerte en el despliegue de producción.
 
-`mysql -u root -p`
-`CREATE DATABASE openemr;`
-`CREATE USER 'openemr'@'localhost' IDENTIFIED BY ‘abc123’;`
-`GRANT ALL PRIVILEGES ON openemr.* TO ‘openemr’@’localhost’;`
-`FLUSH PR`IVILEGES;`
-`exit;
+```
+mysql -u root -p
+CREATE DATABASE openemr;
+CREATE USER 'openemr'@'localhost' IDENTIFIED BY ‘abc123’;
+GRANT ALL PRIVILEGES ON openemr.* TO ‘openemr’@’localhost’;
+FLUSH PR`IVILEGES;
+exit;
+```
 
-**NOTA:** la palabra localhost significa que el usuario solo puede conectarse desde el mismo equipo, si lo desea puede cambiarlo por una IP de la que desea conectarse o ‘%’ si desea poder conectarse desde cualquier ubicación remota. Se recomienda permitir sólo conexiones locales y utilizar un túnel SSH si se desea conectar remotamente.
+[!Nota]
+> La palabra localhost significa que el usuario solo puede conectarse desde el mismo equipo, si lo desea puede cambiarlo por una IP de la que desea conectarse o ‘%’ si desea poder conectarse desde cualquier ubicación remota. Se recomienda permitir sólo conexiones locales y utilizar un túnel SSH si se desea conectar remotamente.
 
 El siguiente paso consiste en descargar los archivos del módulo OpenEMR del repositorio.
 Al igual que con el módulo de telesalud, se define que la ubicación de los archivos será en un nuevo directorio en /opt llamado ‘ops’. Los siguientes comandos crean el directorio ‘ops’ (omitir este paso si ya se desplegó el módulo de telesalud) y dentro un nuevo directorio ‘openemr’ que alojará los archivos del módulo, luego se realiza una operación pull de git sobre el repositorio del módulo de OpenEMR y se ingresa al directorio:
 
-`cd /opt`
-`sudo mkdir ops`
-`sudo chown -R <usuario>:<usuario> ops`
-`git clone https://github.com/ciips-code/openemr-telesalud.git openemr`
-`cd openemr`
+```
+cd /opt
+sudo mkdir ops
+sudo chown -R <usuario>:<usuario> ops
+git clone https://github.com/ciips-code/openemr-telesalud.git openemr
+cd openemr
+```
 
 A continuación se deben configurar los parámetros de conexión a la base de datos, los siguientes comandos crean una copia del archivo genérico de conexiones y se edita el archivo nuevo.
 
-`cd openemr/sites/default`
-`cp sqlconf.sample.php sqlconf.php`
-`nano sqlconf.php`
+```
+cd openemr/sites/default
+cp sqlconf.sample.php sqlconf.php
+nano sqlconf.php
+```
 
 Se deben modificar los siguientes parámetros:
 $host: la dirección del servidor de base de datos, para esta guía será ‘localhost’
@@ -266,10 +330,12 @@ $host: la dirección del servidor de base de datos, para esta guía será ‘loc
 * $dbase: nombre del esquema de base de datos del módulo, para esta guía será ‘openemr’
 * $config: se debe ingresar ‘1’ para omitir el asistente de instalación de OpenEMR
 
-Luego de guardar el archivo se debe crear una copia del archivo .env.example llamada .env en la raíz del módulo
-`cd ../..`
-`cp .env.example .env`
-`nano .env`
+Luego de guardar el archivo se debe crear una copia del archivo .env.example llamada .env en la raíz del módulo:
+```
+cd ../..
+cp .env.example .env
+nano .env
+```
 
 En este archivo se deben modificar los datos de conexión a la base de datos con los mismos datos que el archivo anterior, además se deben configurar otros parámetros:
 
@@ -280,30 +346,42 @@ En este archivo se deben modificar los datos de conexión a la base de datos con
 Con el siguiente comando se instalarán las dependencias del módulo con Composer composer install
 OpenEMR requiere NPM para recrear algunos assets, se debe instalar NVM y luego NPM en su versión 16. Luego se instalan las dependencias de NPM para el proyecto y se recrean los assets:
 
-`curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash
+```
+curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash
 export NVM_DIR="$HOME/.nvm"`
-`[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"`
-`[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"`
-`nvm install 16`
-`nvm use 16`
-`npm install`
-`npm run build`
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
+nvm install 16
+nvm use 16
+npm install
+npm run build
+```
 
-A continuación se debe inicializar el esquema de base de datos para el módulo con las tablas y datos preexistentes, estos se encuentran en el directorio `ciips/docker/sql cd ciips/docker/sql`
+A continuación se debe inicializar el esquema de base de datos para el módulo con las tablas y datos preexistentes, estos se encuentran en el directorio 
+
+```
+ciips/docker/sql cd ciips/docker/sql
+```
 Se debe ejecutar cada uno de los archivos sql y sql.gz en orden según la fecha presente en el nombre del archivo.
 
 Para ejecutar archivos sql.gz modifique e ingrese el siguiente comando:
-`zcat archivo.sql.gz | mysql -u openemr -p openemr`
+```
+zcat archivo.sql.gz | mysql -u openemr -p openemr
+```
 
 Para ejecutar archivos sql modifique e ingrese el siguiente comando
-`mysql -u openemr -p openemr < archivo.sql`
+```
+mysql -u openemr -p openemr < archivo.sql
+```
 
 [!Nota:] debe utilizar el nombre de usuario y de esquema previamente creados, para esta guía ambos son ‘openemr’.
 
 El módulo cuenta con directorios que deben ser escribibles por el usuario que ejecuta PHP-FPM y Nginx, por defecto es www-data. Con el siguiente comando se cambian los permisos de los directorios necesarios:
 
-`cd ../../../`
-`sudo chown -R www-data:www-data sites/default/documents`
+```
+cd ../../../
+sudo chown -R www-data:www-data sites/default/documents
+```
 
 Por último, se debe configurar Nginx para utilizar el módulo, para ello cree un nuevo archivo en /etc/nginx/sites-enabled llamado openemr.conf’. Se debe insertar el contenido de este gist en github, modificando los parámetros que sean necesarios, los cuales están comentados en el gist. Se deben modificar obligatoriamente los siguientes datos:
 
@@ -313,10 +391,15 @@ Por último, se debe configurar Nginx para utilizar el módulo, para ello cree u
 * ssl_certificate_key: ubicación del archivo de clave del certificado, previamente copiado al servidor. Para esta guía se utiliza ‘/etc/ssl/private/openemr.key’
 
 Para editar el archivo ingrese el siguiente comando:
-`sudo nano /etc/nginx/sites-enabled/openemr.conf`
+```
+sudo nano /etc/nginx/sites-enabled/openemr.conf
+```
 
 Por último, se debe comprobar que la configuración de Nginx sea correcta con el comando sudo nginx -t. Si la salida del comando indica que está correcto, se debe reiniciar el servicio de Nginx con el siguiente comando:
-`sudo /etc/init.d/nginx reload`
+
+```
+sudo /etc/init.d/nginx reload
+```
 
 Con estos pasos ya se encuentra desplegado el módulo de openemr. Puede comprobarlo navegando hacia el dominio configurado para tal caso.
 
