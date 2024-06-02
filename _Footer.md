@@ -3,6 +3,13 @@
 - [Introducción](#Introducción)
 - [Beneficios de código abierto](#Beneficios-de-código-abierto)
 - [Soluciones Elegidas](#Soluciones-Elegidas)
+- [Manual de Despliegue](#Manual-de-Despliegue)
+  - [Instalación de MySQL](#Instalación-de-MySQL)
+  - [Instalación de NGINX + PHP-FPM + Composer](#Instalación-de-NGINX-+-PHP-FPM-+-Composer)
+- [Despliegue de Módulo de Telesalud](#Despliegue-de-Módulo-de-Telesalud)
+  - [Submódulo frontend](#Submódulo-frontend)
+  - [Submódulo backend](#Submódulo-backend)
+-[Despliegue de OpenEMR](#Despliegue-de-OpenEMR)
 - [Manual de Usuario](#Manual-de-Usuario)
   - [Buscador de pacientes](#Buscador-de-pacientes)
   - [Alta de pacientes](#Alta-de-pacientes)
@@ -51,17 +58,17 @@ Debido a que múltiples servicios requieren de los puertos http y https se utili
 <p align="center"> 
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/d2ded692-55ee-4614-ad68-bbe2ec240144" width="75%" alt="Descripción de la imagen">
 </p>
-Figura 1. Diagrama All in one
+<p align="center">  <Figura 1. Diagrama All in one> </p>
 
 En primer lugar, se instalarán MySQL (se puede optar por MaríaDB si se desea), Nginx, PHP-FPM y Composer debido a que estás son dependencias de ambos módulos. Luego se procede al despliegue de los módulos. Ambos módulos son independientes entre sí, por lo que se puede omitir el despliegue de uno u otro en caso de no ser necesarios.
 
 ### **Instalación de MySQL**
 Primero se instalará el servidor de MySQL y se configurará una contraseña para root con los siguientes comandos. Debe utilizar una contraseña fuerte para el usuario root:
-sudo apt install mysql-server
+´´´sudo apt install mysql-server
 sudo mysql
 ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY ‘password
 para root’';
-exit;
+exit;´´´
 
 Luego se ejecuta el siguiente comando para asegurar la instalación de MySQL.
 sudo mysql_secure_installation
@@ -89,7 +96,8 @@ Para que PHP funcione correctamente con los módulos, se deben modificar algunos
 * max_input_vars: 3000, es la cantidad máxima de variables que puede ingresar un usuario en un formulario
 * mysqli.allow_local_infile: On, necesario para un correcto funcionamiento del cliente MySQL
 Luego se debe reiniciar el servicio de php. También es deseable agregar el o los usuarios que administrarán el servidor al grupo www-data para evitar problemas de permisos. Este proceso se puede automatizar con los siguientes comandos:
-sudo sed -i 's/memory_limit = 128M/memory_limit = 512M/' /etc/php/8.1/fpm/php.ini
+
+´´´sudo sed -i 's/memory_limit = 128M/memory_limit = 512M/' /etc/php/8.1/fpm/php.ini
 sudo sed -i 's/post_max_size = 8M/post_max_size = 30M/' /etc/php/8.1/fpm/php.ini
 sudo sed -i 's/upload_max_filesize = 2M/upload_max_filesize = 30M/'
 /etc/php/8.1/fpm/php.ini
@@ -101,7 +109,7 @@ sudo usermod -a -G www-data <usuario>
 Por último se debe instalar Composer con los siguientes comandos:
 php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
 php composer-setup.php
-php -r "unlink('composer-setup.php');"
+php -r "unlink('composer-setup.php');"´´´´
 
 ## **Despliegue de Módulo de Telesalud**
 
@@ -441,3 +449,14 @@ Al agendar una teleconsulta se genera un enlace de acceso. En la agenda se podr�
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/966d0e6a-56eb-46cd-a9d4-e043eb9a1f0d" width="50%" alt="Descripción de la imagen">
 </p>
+
+# **Documentación de Referencia*
+* [https://nginx.org/en/docs/](https://nginx.org/en/docs/)
+* [https://dev.mysql.com/doc/](https://dev.mysql.com/doc/)
+* [https://github.com/ciips-code/](https://github.com/ciips-code/)
+* [https://github.com/ciips-code/ciips-telesalud/](https://github.com/ciips-code/ciips-telesalud/)
+* [https://jitsi.github.io/handbook/docs/devops-guide/devops-guide-quickstart/](https://jitsi.github.io/handbook/docs/devops-guide/devops-guide-quickstart/)
+* [https://laravel.com/docs/9.x](https://laravel.com/docs/9.x)
+* [https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page](https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page)
+* [https://github.com/nvm-sh/nvm](https://github.com/nvm-sh/nvm)
+
