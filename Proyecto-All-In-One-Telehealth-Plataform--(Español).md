@@ -19,7 +19,8 @@
   - [Alta de Agenda del profesional](#Alta-de-Agenda-del-profesional)
   - [Agenda de Turno para paciente](#Agenda-de-Turno-para-paciente)
   - [Registro de evolución](#Registro-de-evolución)
-- [Teleconsulta](#Teleconsulta)
+  - [Teleconsulta](#Teleconsulta)
+- [Documentación de Referencia](#Documentación-de-Referencia)
 
 ## **Introducción**
 &quot;**All In One Telehealth Platform**&quot; es una plataforma desarrollada por la Organización Panamericana de la Salud (OPS) para implementar un bien público digital en América Latina y el Caribe. Se enfoca en registro clínico electrónico y telesalud, con el objetivo de facilitar el acceso a la atención médica. La plataforma utiliza código abierto y busca mejorar la atención y seguimiento de pacientes con enfermedades no transmisibles. Además, permite a profesionales de salud en áreas remotas realizar evaluaciones avanzadas y derivar pacientes a centros adecuados. Financiada por el Gobierno de los Estados Unidos, está en fase de prueba en varios países de la región.
@@ -85,7 +86,7 @@ Figura 1. Diagrama All in one
 
 En primer lugar, se instalarán MySQL (se puede optar por MaríaDB si se desea), Nginx, PHP-FPM y Composer debido a que estás son dependencias de ambos módulos. Luego se procede al despliegue de los módulos. Ambos módulos son independientes entre sí, por lo que se puede omitir el despliegue de uno u otro en caso de no ser necesarios.
 
-### **Instalación de MySQL**
+#### **Instalación de MySQL**
 Primero se instalará el servidor de MySQL y se configurará una contraseña para root con los siguientes comandos. Debe utilizar una contraseña fuerte para el usuario root:
 ```
 sudo apt install mysql-server
@@ -107,7 +108,7 @@ El comando solicita al usuario una serie de parámetros de configuración:
 * Se pregunta si se desean actualizar los datos de acceso en memoria. Elegir sí.
 Luego de estos pasos MySQL está listo para funcionar, se puede probar conectar al servidor con el comando mysql -u root -p, el cuál solicitará la contraseña de root. Debería conectarse de manera exitosa.
 
-### **Instalación de NGINX + PHP-FPM + Composer**
+#### **Instalación de NGINX + PHP-FPM + Composer**
 A continuación se instalará Nginx, que actuará de Reverse Proxy, PHP que ejecutará los scripts PHP de los módulos y Composer que gestionará las dependencias de los módulos.
 Primero, se instala Nginx con el siguiente comando: sudo apt install nginx
 Con esto, debe quedar instalado el servidor web, se puede probar navegar hacia la ip del servidor y se debe visualizar una página de bienvenida.
@@ -146,7 +147,7 @@ php -r "unlink('composer-setup.php');"
 ### **Despliegue de Módulo de Telesalud**
 El módulo de Telesalud se compone de dos submódulos. Un submódulo de backend basado en Jitsi, que provee el servicio de videoconferencia; el segundo submódulo es el de frontend basado en Laravel, que provee seguridad, control y características extras al módulo de telesalud.
 
-### **Submódulo frontend**
+#### **Submódulo frontend**
 Primero, se crea un esquema de base de datos, un usuario y se le asignan permisos al usuario para usar el esquema. Por simplicidad, en esta guía se utiliza ‘telesalud’ como nombre de esquema y usuario, y ‘abc123’ como contraseña. Se recomienda utilizar una contraseña fuerte en el despliegue de producción.
 ```
 mysql -u root -p
@@ -156,7 +157,7 @@ GRANT ALL PRIVILEGES ON telesalud.* TO ‘telesalud’@’localhost’;
 FLUSH PRIVILEGES;
 exit;
 ```
-**NOTA:** la palabra localhost significa que el usuario solo puede conectarse desde el mismo equipo, si lo desea puede cambiarlo por una IP de la que desea conectarse o ‘%’ si desea poder conectarse desde cualquier ubicación remota. Se recomienda permitir sólo conexiones locales y utilizar un túnel SSH si se desea conectar remotamente.
+> **Nota:** la palabra localhost significa que el usuario solo puede conectarse desde el mismo equipo, si lo desea puede cambiarlo por una IP de la que desea conectarse o ‘%’ si desea poder conectarse desde cualquier ubicación remota. Se recomienda permitir sólo conexiones locales y utilizar un túnel SSH si se desea conectar remotamente.
 El siguiente paso consiste en descargar los archivos del submódulo frontend del repositorio.
 En esta guía se define que la ubicación de los archivos será en un nuevo directorio en /opt llamado ‘ops’. Los siguientes comandos crean el directorio ‘ops’ y dentro un nuevo directorio ‘telesalud’ que alojará los archivos del módulo, luego se realiza una operación pull de git sobre el repositorio del módulo de telesalud y se ingresa al directorio:
 ```
@@ -210,7 +211,7 @@ Por último, se debe comprobar que la configuración de Nginx sea correcta con e
 ```
 sudo /etc/init.d/nginx reload
 ```
-### **Submódulo backend**
+#### **Submódulo backend**
 Antes de desplegar el submódulo, se debe agregar una dependencia y habilitar el repositorio universe en el sistema:
 ```
 sudo apt install gnupg2
@@ -263,7 +264,7 @@ sudo cp /opt/ops/telesalud/jitsi-docker/resources/watermark.png
 ```
 Luego de estos pasos ya se encuentra levantado el módulo de telesalud. Puede comprobarlo utilizando Postman con los ejemplos:
 (https://documenter.getpostman.com/view/2176254/2s847HPYG1).
-## **Despliegue de OpenEMR**
+### **Despliegue de OpenEMR**
 Primero, se crea un esquema de base de datos, un usuario y se le asignan permisos al usuario para usar el esquema. Por simplicidad, en esta guía se utiliza ‘openemr’ como nombre de esquema y usuario, y ‘abc123’ como contraseña. Se recomienda utilizar una contraseña fuerte en el despliegue de producción.
 ```
 mysql -u root -p
@@ -389,7 +390,7 @@ Una vez completados los datos, se debe seleccionar “Crear Paciente nuevo” y 
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/d8a2334a-9b72-4c45-9dab-88265cfb7922" width="75%" alt="Descripción de la imagen">
 </p>
 
-## **Alta de Usuario**
+### **Alta de Usuario**
 
 Para dar de alta un usuario en la plataforma “All In One Telehealth Platform”, se deben seguir los siguientes pasos:
 1. En el banner superior, realizar clic en la opción "Administrativo".
@@ -445,9 +446,10 @@ Para dar un turno para un paciente en la agenda del profesional en la plataforma
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/64e8cee8-c70b-49e8-8578-41ee2d2248b4" width="25%" alt="Descripción de la imagen">
 </p>
+
 ### **Registro de evolución**
 Para realizar un registro de evolución en la plataforma “All In One Telehealth Platform”, sigue estos pasos:
-1. Acceder al perfil del paciente desde la agenda haciendo clic en el nombre o a través del buscador de pacientes
+1. Acceder al perfil del paciente desde la agenda haciendo clic en el nombre o a través del buscador de pacientes.
 2. Crear una nueva visita o acceder a una visita ya existente desde el histórico de visitas
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/2c309391-83a4-4014-81a9-1c239947eac8" width="50%" alt="Descripción de la imagen">
@@ -460,39 +462,38 @@ Para realizar un registro de evolución en la plataforma “All In One Telehealt
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/eabdc239-3cb2-436d-bbab-aba780adf372" width="50%" alt="Descripción de la imagen">
 </p>
-a. Nota Clínica: en este registro de evolución se deben completar los siguientes campos:
-
-* Fecha y Hora: ingresar la fecha y hora de la atención
-* Tipo de Nota Clínica: por defecto aparece “Evolución médica”, puede modificarse a “Nota de enfermería”
-* Categoría: correspondiente al tipo de atención, por defecto aparece “Consulta Médica Presencial”, puede modificarse a “Teleconsulta Programada” o “Segunda opinión”
-* Evolución/Nota: campo de texto libre disponible para ingresar el registro correspondiente a la atención
-* Al finalizar el registro seleccionar “Guardar”
-* La Nota Clínica queda guardada dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
+* **Nota Clínica:** en este registro de evolución se deben completar los siguientes campos:
+  - Fecha y Hora: ingresar la fecha y hora de la atención
+  - Tipo de Nota Clínica: por defecto aparece “Evolución médica”, puede modificarse a “Nota de enfermería”
+  - Categoría: correspondiente al tipo de atención, por defecto aparece “Consulta Médica Presencial”, puede modificarse a “Teleconsulta Programada” o “Segunda opinión”
+  - Evolución/Nota: campo de texto libre disponible para ingresar el registro correspondiente a la atención
+  - Al finalizar el registro seleccionar “Guardar”
+  - La Nota Clínica queda guardada dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
 
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/adb19911-d83b-4436-a7eb-403d3cd0d9ea" width="50%" alt="Descripción de la imagen">
 </p>
-b. SOAP formulario disponible para registrar la evolución de forma estructurada en cuatro secciones:
-   i. Subjetivo: registrar lo que informa el paciente
-   ii. Objetivo: registrar los hallazgos que se obtienen en el examen físico y los resultados de procedimientos y pruebas 
-   iii. Evaluación: registrar el análisis realizado junto con los diagnósticos confirmados, presuntivos y/o descartados
-   iv. Plan: registrar la conducta que se tomará con el paciente
-   v. Al finalizar el registro seleccionar “Guardar”
-   vi. El registro del formulario SOAP queda guardado dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
+* **SOAP** formulario disponible para registrar la evolución de forma estructurada en cuatro secciones:
+  - Subjetivo: registrar lo que informa el paciente
+  - Objetivo: registrar los hallazgos que se obtienen en el examen físico y los resultados de procedimientos y pruebas 
+  - Evaluación: registrar el análisis realizado junto con los diagnósticos confirmados, presuntivos y/o descartados
+  - Plan: registrar la conducta que se tomará con el paciente
+  - Al finalizar el registro seleccionar “Guardar”
+  - El registro del formulario SOAP queda guardado dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/ce0f8b69-d235-4754-b0bd-4455afcbf9a1" width="50%" alt="Descripción de la imagen">
 </p>
-c.Signos Vitales – dentro de este formulario se pueden registrar de forma estructurada los signos vitales del paciente ingresando los valores y su estado de acuerdo con los rangos de normalidad establecidos. Una vez guardado, el registro quedará dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el formulario realizado.
+* **Signos Vitales** – dentro de este formulario se pueden registrar de forma estructurada los signos vitales del paciente ingresando los valores y su estado de acuerdo con los rangos de normalidad establecidos. Una vez guardado, el registro quedará dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el formulario realizado.
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/ba6a4657-0311-491d-b080-fcfb2c83dfc2" width="50%" alt="Descripción de la imagen">
 </p>
-d.Dispositivos – dentro de este formulario se puede registrar el resultado obtenido en los dispositivos utilizados para la evaluación del paciente. Una vez guardado, el registro quedará dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el formulario realizado.
+* **Dispositivos** – dentro de este formulario se puede registrar el resultado obtenido en los dispositivos utilizados para la evaluación del paciente. Una vez guardado, el registro quedará dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el formulario realizado.
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/536b14a9-7545-4de1-a493-581010a77a6d" width="50%" alt="Descripción de la imagen">
 </p>
-e. Enfermedades no transmisibles (ENT) – este es un formulario para registrar sobre las ENT de forma estructurada. Se compone de 4 secciones. Para acceder a cada una se debe tildar en la casilla de selección correspondiente, consecuentemente se expande el contenido y se habilitan los campos para completar (al destildar la casilla de selección, la información se comprime). El registro del formulario de ENT queda guardado dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
+* **Enfermedades no transmisibles (ENT)** – este es un formulario para registrar sobre las ENT de forma estructurada. Se compone de 4 secciones. Para acceder a cada una se debe tildar en la casilla de selección correspondiente, consecuentemente se expande el contenido y se habilitan los campos para completar (al destildar la casilla de selección, la información se comprime). El registro del formulario de ENT queda guardado dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
 
-## **Teleconsulta**
+### **Teleconsulta**
 Al agendar una teleconsulta se genera un enlace de acceso. En la agenda se podrá visualizar el estado del turno de los pacientes modificándose a “@ llegado” en aquellos pacientes que estén aguardando en la sala de espera virtual.
 1. Para acceder a la Teleconsulta se debe seleccionar el enlace correspondiente a “Profesional”
 <p align="center">
@@ -534,7 +535,7 @@ Al agendar una teleconsulta se genera un enlace de acceso. En la agenda se podr�
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/966d0e6a-56eb-46cd-a9d4-e043eb9a1f0d" width="50%" alt="Descripción de la imagen">
 </p>
 
-## **Documentación de Referencia*
+## **Documentación de Referencia**
 * [https://nginx.org/en/docs/](https://nginx.org/en/docs/)
 * [https://dev.mysql.com/doc/](https://dev.mysql.com/doc/)
 * [https://github.com/ciips-code/](https://github.com/ciips-code/)
