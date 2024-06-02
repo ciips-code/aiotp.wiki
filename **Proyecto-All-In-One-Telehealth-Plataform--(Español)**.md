@@ -1,5 +1,3 @@
-# **Proyecto All In One Telehealth Plataform**
-
 # **Tabla de contenidos:**
 - [Introducción](#Introducción)
 - [Beneficios de código abierto](#Beneficios-de-código-abierto)
