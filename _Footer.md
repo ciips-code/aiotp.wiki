@@ -115,13 +115,90 @@ cd jitsi-docker
 .env.example file should be made called .env
 cp .env.example .env
 ```
+Edit this file with the following customizations: 
+HTTP_PORT: Port that listens for http requests. Following the guide it will be 32080
+HTTPS_PORT: Port that listens for https requests. It is not used in this deployment but by convention 32443 is configured
+TZ: Time zone, it is configured in the same way as the frontend sub-module
+PUBLIC_URL: URL of the backend sub-module. For this guide it will be https://vcbknd.portaldepacientes.com
+JWT_APP_ID: Frontend integration identifier, must match the previously configured
+JWT_APP_SECRET: Frontend integration secret key, must match the previously configured
+
+Finally, you must run docker-compose up -d. Like the frontend, the first boot takes a few minutes
+
+## **OpenEMR Deployment**
+The first step is to clone the openemr-telesalud repository in your development environment. 
+These commands clone the repository to a new directory named openemr and position itself inside it.
+
+```
+cd /opt/ops
+git clone https://github.com/ciips-code/openemr-telesalud.git openemr
+cd openmr
+In the ciips/docker directory there are the necessary files for the deployment of the OpenEMR module, so it must be located in that directory
+cdciips/docker
+Copy the file .env.example to .env and docker-compose.prod.yml to docker-compose.yml
+cp .env.example .env
+cp docker-compose.prod.yml docker-compose.yml
+```
+.env file customizing the following parameters:
+COMPOSE_PROJECT_NAME: Base name for the project within docker
+MYSQL_ROOT_PASSWORD: Password for the root user in the MySQL container, use an extra strong password
+MYSQL_PORT: Port where the MySQL container will listen, for security reasons this port must be protected from the outside. For this guide, port 30006 will be used.
+MYSQL_DATABASE: Name of the database schema where the module data will be stored
+MYSQL_USER: MySQL username that the module will use
+MYSQL_PASSWORD: Password for the MySQL user of the module. Choose a strong password
+TELEHEALTH_BASE_URL: base URL of the frontend sub-module of the telehealth module. For this guide, https://vc.portaldepacientes.com will be used
+TELEHEALTH_PORT: Telehealth module listening port. For this guide 443 is used
+TELEHEALTH_API_TOKEN: Token previously obtained after running docker-compose exec app php artisan token:issue in frontend sub-module
+OPENEMR_PORT: Port where OpenEMR will listen for http requests. For this guide, port 30080 will be used.
+Run the module with the command docker-compose up -d
+
+## **Reverse proxy**
+Nginx Proxy Manager (from now NPM) will be used as a reverse proxy solution in this document. 
+In the case of using another solution, you need to consider that the backend of the telehealth module requires Websockets support, so this type of traffic must also be redirected.
+NPM will be deployed to a directory called proxy in the home directory
+```
+cd /opt/ops
+mkdir proxy
+proxy cd
+```
+Within this directory, a docker-compose.yml file is created with the contents of the following link [https://pastebin.com/LbhRq22V ](https://pastebin.com/LbhRq22V)(due to the nature of YAML, it is impractical to copy the contents from this document). If you want to change the NPM web administration port, you can customize line 10, the default port is 81. If you want to customize, you must change the first number of the line. For example, if you want to use port 3081, edit the line like this: - '3081:81' .
+You should run the command docker-compose up -d and wait.
+
+## **Shared network between containers configuration**
+For the communication between NPM and the modules, must be created a docker network and relevant containers connected to it. The first thing to do is create a new network, which will be called frontend. It is created with this command:
+```
+docker network create frontend
+```
+Subsequently, the containers that respond to HTTP requests must be connected and are the following:
+* Proxy: nginx container
+* openemr: openemr container
+* Frontend teleconsultations: web container
+* Backend teleconsultations: web container
+The name of each container must be obtained with the docker ps command. 
+The output of this command is a list of all active containers. In this case, the most important point is the NAMES column, where the names of the containers are listed. 
+Each name is integrated with the directory name of the docker-compose.yml that originated it, followed by a hyphen, then the name of the service (openemr, nginx, web), followed by another hyphen and an instance number. 
+Within this directory, a docker-compose.yml file is created with the contents of the following link http://pastebin.com/LbhRq22V (due to the nature of YAML, it is impractical to copy the contents of this document). If you want to change the NPM web administration port, you can customize line 10, the default port is 81. If you want to customize, you must change the first number of the line. For example, if you want to use port 3081, edit the line like this: -`3081:81´.
+You should run the command docker-compose up -d and wait
+For this guide, the containers are: (in red those that will be added to the frontend network)
+* proxy-proxy-1
+* jitsi-docker-jvb-1
+* jitsi-docker-jicofo-1
+* jitsi-docker-prosody-1
+* jitsi-docker-web-1
+* telehealth-web-1
+* telehealth-app-1
+* telehealth-database-1
+* docker-openemr-1
+* docker-mysql-1
+To add each container to the network, use the docker network add frontend <container_name> command . 
+In this case, the commands are the following:
 
 
 ```
 ```
 ```
 ```
-
+```
 
 
 
