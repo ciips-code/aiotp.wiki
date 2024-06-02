@@ -64,7 +64,7 @@ En primer lugar, se instalarán MySQL (se puede optar por MaríaDB si se desea),
 ### **Instalación de MySQL**
 Primero se instalará el servidor de MySQL y se configurará una contraseña para root con los siguientes comandos. Debe utilizar una contraseña fuerte para el usuario root:
 
-`"sudo apt install mysql-server"`
+`sudo apt install mysql-server`
 `sudo mysql`
 `ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY ‘password`
 `para root’';`
@@ -102,8 +102,7 @@ Luego se debe reiniciar el servicio de php. También es deseable agregar el o lo
 
 `sudo sed -i 's/memory_limit = 128M/memory_limit = 512M/' /etc/php/8.1/fpm/php.ini`
 `sudo sed -i 's/post_max_size = 8M/post_max_size = 30M/' /etc/php/8.1/fpm/php.ini`
-`sudo sed -i 's/upload_max_filesize = 2M/upload_max_filesize = 30M/'
-/etc/php/8.1/fpm/php.ini`
+`sudo sed -i 's/upload_max_filesize = 2M/upload_max_filesize = 30M/' /etc/php/8.1/fpm/php.ini`
 `sudo sed -i 's/;max_input_vars = 1000/max_input_vars = 3000/g' /etc/php/8.1/fpm/php.ini`
 `sudo sed -i 's/;mysqli.allow_local_infile = On/mysqli.allow_local_infile = On/g'
 /etc/php/8.1/fpm/php.ini`
