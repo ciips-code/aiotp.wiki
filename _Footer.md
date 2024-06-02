@@ -1,5 +1,4 @@
 # **Tabla de contenidos:**
-
 - [Introducción](#Introducción)
 - [Beneficios de código abierto](#Beneficios-de-código-abierto)
 - [Soluciones Elegidas](#Soluciones-Elegidas)
@@ -48,10 +47,10 @@ Conocimientos intermedios o avanzados de Linux.
 
 En esta guía se toma como escenario un servidor con una instalación limpia de Ubuntu 22.04. Se cuenta con un usuario con permisos de sudo. La guía solamente aborda la seguridad de los módulos a desplegar, la seguridad del servidor es responsabilidad del administrador y excede el enfoque de esta guía. Los únicos puertos que requieren estar abiertos a internet son los siguientes:
 * TCP
-** 80 (http)
-** 443 (https)
+  - 80 (http)
+  - 443 (https)
 * UDP
-** 10000 (Jitsi videobridge, en caso de instalar módulo de telesalud)
+  - 10000 (Jitsi videobridge, en caso de instalar módulo de telesalud)
 Esta guía describe los comandos necesarios para una instalación estándar de los módulos en el ambiente descrito anteriormente. Los comandos pueden variar si el entorno no es el mismo o existen otros requerimientos para el despliegue, por lo que es deseable que se posean conocimientos en Linux y las tecnologías utilizadas. Los módulos de OpenEMR y telesalud son independientes, por lo que es posible omitir el despliegue de uno de ellos si no se lo va a utilizar.
 Debido a que múltiples servicios requieren de los puertos http y https se utiliza un reverse proxy basado en Nginx que enruta el tráfico en base al dominio solicitado y PHP-FPM que ejecuta los scripts PHP en caso de ser necesario. El siguiente diagrama muestra gráficamente la estructura de la solución desplegada: Figura 1.
 
@@ -64,7 +63,7 @@ En primer lugar, se instalarán MySQL (se puede optar por MaríaDB si se desea),
 
 ### **Instalación de MySQL**
 Primero se instalará el servidor de MySQL y se configurará una contraseña para root con los siguientes comandos. Debe utilizar una contraseña fuerte para el usuario root:
-\´´´sudo apt install mysql-server
+´sudo apt install mysql-server´
 sudo mysql
 ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY ‘password
 para root’';
