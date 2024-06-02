@@ -63,11 +63,14 @@ En primer lugar, se instalarán MySQL (se puede optar por MaríaDB si se desea),
 
 ### **Instalación de MySQL**
 Primero se instalará el servidor de MySQL y se configurará una contraseña para root con los siguientes comandos. Debe utilizar una contraseña fuerte para el usuario root:
-´sudo apt install mysql-server´
+
+`sudo apt install mysql-server
 sudo mysql
 ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY ‘password
 para root’';
-exit;\´´´
+exit;`
+
+
 
 Luego se ejecuta el siguiente comando para asegurar la instalación de MySQL.
 sudo mysql_secure_installation
