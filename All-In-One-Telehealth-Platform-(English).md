@@ -14,7 +14,7 @@
 
 ## **Introduction**
 
-**"All In One Telehealth Platform For The Americas"** is a platform developed by the Pan American Health Organization (PAHO) with the aim of implementing a digital public good for Latin America and the Caribbean countries. It focuses on the electronic clinical record and telehealth modules, with the purpose of being an integrated information system that promotes equitable access to healthcare services.
+**"All In One Telehealth Platform"** is a platform developed by the Pan American Health Organization (PAHO) with the aim of implementing a digital public good for Latin America and the Caribbean countries. It focuses on the electronic clinical record and telehealth modules, with the purpose of being an integrated information system that promotes equitable access to healthcare services.
 The implementation of a digital public good such as this platform seeks to facilitate access to healthcare for people and communities who may otherwise face difficulties. The platform is composed of applications designed to be easily implemented and scaled, adapting to different countries and contexts, and being interoperable with common systems used in the health field. To achieve this, open source components are used that respond to the needs of countries and provide multiple benefits.
 
 The "All In One Telehealth Platform" platform aims to improve care and patient follow-up, especially those with non-communicable diseases (NCDs). These diseases, such as cancer, cardiovascular diseases, diabetes, and chronic lung diseases, represent the leading cause of death and disability worldwide, being responsible for 71% of all deaths globally. In the Americas Region, around 5.5 million deaths related to NCDs are recorded.
