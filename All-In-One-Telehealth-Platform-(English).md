@@ -1,14 +1,26 @@
 # **All In One Telehealth Platform**
 
+- [Introduction](#Introduction)
+- [Open Source Components. Definition and advantages](#Open-Source-Components.-Definition-and-advantages)
+- [All In One Telehealth Platform- technical choices](#All-In-One-Telehealth-Platform-technical-choices)
+- [Architecture](#Architecture)
+- [Tecnical characteristics](#Tecnical-characteristics)
+  - [Installation Requirements](#Installation-Requirements)
+  - [Overview](#Overview)
+  - [Getting Started](#Getting-Started)
+- [Deployment Process](#Deployment-Process)
+  - [Telehealth Module Deployment](#Telehealth-Module-Deployment)
+  - [OpenEMR Deployment](#OpenEMR-Deployment)
+
 ## **Introduction**
 
-**“All In One Telehealth Platform For The Americas" is a platform developed by the Pan American Health Organization (PAHO) with the aim of implementing a digital public good for Latin America and the Caribbean countries. It focuses on the electronic clinical record and telehealth modules, with the purpose of being an integrated information system that promotes equitable access to healthcare services.
+**"All In One Telehealth Platform For The Americas"** is a platform developed by the Pan American Health Organization (PAHO) with the aim of implementing a digital public good for Latin America and the Caribbean countries. It focuses on the electronic clinical record and telehealth modules, with the purpose of being an integrated information system that promotes equitable access to healthcare services.
 The implementation of a digital public good such as this platform seeks to facilitate access to healthcare for people and communities who may otherwise face difficulties. The platform is composed of applications designed to be easily implemented and scaled, adapting to different countries and contexts, and being interoperable with common systems used in the health field. To achieve this, open source components are used that respond to the needs of countries and provide multiple benefits.
 
-The "All In One Telehealth Platform For The Americas" platform aims to improve care and patient follow-up, especially those with non-communicable diseases (NCDs). These diseases, such as cancer, cardiovascular diseases, diabetes, and chronic lung diseases, represent the leading cause of death and disability worldwide, being responsible for 71% of all deaths globally. In the Americas Region, around 5.5 million deaths related to NCDs are recorded.
+The "All In One Telehealth Platform" platform aims to improve care and patient follow-up, especially those with non-communicable diseases (NCDs). These diseases, such as cancer, cardiovascular diseases, diabetes, and chronic lung diseases, represent the leading cause of death and disability worldwide, being responsible for 71% of all deaths globally. In the Americas Region, around 5.5 million deaths related to NCDs are recorded.
 Due to the chronic nature of these diseases, continuous care and adequate follow-up is needed. In this regard, the platform provides tools that help patients with this type of pathology to manage and control their disease effectively. In addition, it allows health professionals in remote areas to perform an "advanced triage" to assess and refer patients to an appropriate health center, thus avoiding unnecessary travel.
 
-The "All In One Telehealth Platform For The Americas" platform was developed in 2022 with the financial support of the United States Government and is currently in the testing phase in several countries in the region. Its implementation seeks to improve the quality of healthcare, promote equity in access to healthcare services, and provide more effective care to the people and communities of Latin America and the Caribbean.
+The "All In One Telehealth Platform" platform was developed in 2022 with the financial support of the United States Government and is currently in the testing phase in several countries in the region. Its implementation seeks to improve the quality of healthcare, promote equity in access to healthcare services, and provide more effective care to the people and communities of Latin America and the Caribbean.
 
 ## **Open Source Components. Definition and advantages**
 
@@ -51,7 +63,7 @@ One module is an electronic clinical record with schedules management, patient i
 The aim of this document is to guide the deployment process of the Clinical Record and Telehealth modules on a single server. It is assumed as a precondition that the technical team have basic knowledge of docker and docker-compose.
 More information: https://docs.docker.com/
 
-# **Getting Started*
+# **Getting Started**
 ## **Set-up Considerations**
 * A server or VPS with 2 or 4 cores, 2 GB of RAM.
   - These requirements will scale depending on the number of concurrent users.
