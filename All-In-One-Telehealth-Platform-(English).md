@@ -465,13 +465,13 @@ When scheduling a teleconsultation, an access link is generated. In the agenda i
 * To access the Telehealth visit, you must select the link corresponding to "Professional"
 
 <p align="center"> 
-<img src="" width="50%" alt="Telehealth visit">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/a96efb1f-df06-4aaf-abff-7eddc6702687" width="50%" alt="Telehealth visit">
 </p>
 
 * A new window will open where the telehealth visit will take place. To enter, you must select "Join meeting" and enable the microphone and camera for the platform.  After accessing, you must wait a few minutes for the patient to enter the teleconsultation.
 
 <p align="center"> 
-<img src="" width="50%" alt="Telehealth visit. Professional login.">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/be307c1b-4b8f-400f-b2c4-97e9bf34476a" width="50%" alt="Telehealth visit. Professional login.">
 </p>
 
 * During the Telehealth visit, different functionalities are enabled that can be used:
@@ -480,7 +480,7 @@ When scheduling a teleconsultation, an access link is generated. In the agenda i
 > * Chat functionality: This functionality can be used in case of interruptions in the audio of the video call.
 
 <p align="center"> 
-<img src="" width="50%" alt="Telehealth visit. Professional`s layout">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/dd23064a-967d-4018-abd6-1bf92cf95b30" width="50%" alt="Telehealth visit. Professional`s layout">
 </p>
 
 * File sharing functionality via attachments: in the right section of the screen you can see the files attached by the patient, they can be downloaded by clicking on the name.
@@ -488,32 +488,32 @@ When scheduling a teleconsultation, an access link is generated. In the agenda i
 * After adding the description and selecting the file, click "Upload". The patient will now be able to view the document in the list of files in the name of the professional. (In case of file selection error, you have to click "Cancel" and start over)
 
 <p align="center"> 
-<img src="" width="50%" alt="File share">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/b9a5a618-f668-4fd5-82de-3632b4435901" width="50%" alt="File share">
 </p>
 
 * After adding the description and selecting the file, click "Upload". The patient will now be able to view the document in the list of files in the name of the professional. (In case of file selection error, you have to click "Cancel" and start over)
 * At the bottom of the screen there are different buttons to activate and deactivate the camera and microphone, the Chat functionality and the button to end the telehealth visit.
 
 <p align="center"> 
-<img src="" width="50%" alt="Telehealth consult options buttons">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/a5a3c775-71cc-4977-a109-d29e9d6f9779" width="50%" alt="Telehealth consult options buttons">
 </p>
 
 * Chat functionality: Selecting the chat icon enables a window to exchange messages with the patient.
 
 <p align="center"> 
-<img src="" width="50%" alt="Chat">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/9086ce9f-39de-4113-a2ce-3f2e3cda1593" width="50%" alt="Chat">
 </p>
 
 Once the telehealth visit is finished, you must select the button to end the video call. Finally, after completing the clinical note, click the "Finally Telehealth Visit" button.
 
 <p align="center"> 
-<img src="" width="50%" alt="Telehealth visit Ending">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/a2dc0139-22ce-480c-9d66-bfd780f7b92c" width="50%" alt="Telehealth visit Ending">
 </p>
 
 When accessing the patient's Clinical Record, a Telehealth visit meeting will have been generated in which the records made on the Platform where the video call was made will have been migrated.
 
 <p align="center"> 
-<img src="" width="50%" alt="Visit History">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/cc0d6764-a134-48cd-aef4-5524c2afe75a" width="50%" alt="Visit History">
 </p>
 
 
