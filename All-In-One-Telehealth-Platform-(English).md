@@ -343,113 +343,120 @@ To register the professional's agenda once the professional has been created on 
 * On the top banner, click on the "Calendar" option.
 * Click on the (+) sign, which will display a pop-up window, with provider and patient tabs.
 
-
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/e35b70c4-2b14-4f37-b585-34aa9cefb206" width="50%" alt="Add Calendar">
 </p>
 
-
+* Select the “Provider” tab. In “Category”, select the corresponding option, for availability of consultations (in office), lunch hours, vacations, etc.
+Select the start-end date, if applicable or select the days that apply, in Pref Cat , select the one that corresponds.
+Once the form is completed, click on Save, and the schedules will show the availability of schedules to answer questions or block in case of vacations, etc.
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/a6b39f1b-fae7-4e9e-962e-72af96568168" width="50%" alt="Add Provider">
 </p>
 
+### **Patient appointment**
 
-
+To make an appointment for a patient on the professional's agenda on the "All in One Telehealth Platform for the Americas" platform, the following steps must be followed:
+* On the top banner, click on the "Calendar" option.
+* Click on the (+) sign, which will display a pop-up window, with provider and patient tabs.
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/1304cdc5-6978-4e37-a6ba-a692c1a9f90a" width="50%" alt="Add appointment">
 </p>
 
-
-
-
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/178c7f70-8939-4961-855c-7aae6b09f754" width="50%" alt="Add Patinet appointments">
 </p>
 
-
-
+* Select the patient tab, you must first search for the patient for whom you want to generate the shift. When performing this action, a pop up will be generated where you can search by last name, ID.
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/337361e3-16b4-496f-bdce-5c09b3ee49c6" width="50%" alt="Patient search">
 </p>
 
-
-
+* Once the patient has been selected, fill in the corresponding data and the start date of the appointment request.
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/246ff826-2096-45c5-8d9a-0274ddeadb33" width="50%" alt="Appointment search">
 </p>
 
-
-
+* Click on “Find Available” where you will see the appointment offer for the professional and select the one you consider. You can select the start date to find appointment availability.
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/9134ed8c-4d2e-482a-b6da-b79be3b9c18b" width="50%" alt="Available appointment">
 </p>
 
-
-
+* Once the appointment is selected, click on “Save” and the appointment given to the patient will be reserved in the professional's agenda.
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/ea3d1396-4b94-49ca-babc-7ada4bfdfb55" width="50%" alt="Scheduled appointment">
 </p>
 
+### **Adding clinical notes**
 
-
+To record progress on the "All In One Telehealth Platform For The Americas" follow these steps:
+* Access the patient's profile from the agenda by clicking on the name or through the patient search engine.
+* Create a “New Encounter” or access an existing visit from the “Visit History”
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/ead62116-3e47-4377-940e-c18f4258c055" width="50%" alt="MEdical Record dashboard">
 </p>
 
-
-
+* When creating a new visit, the system will inform you if there is already a scheduled visit and will provide an alert to record on it. If the record corresponds to the already scheduled visit, you must select "Cancel" to open it, otherwise you will click "Accept" to create a new one
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/5087b278-0a99-44e6-98d0-b64c2c481e28" width="50%" alt="Unavailable appointment slot">
 </p>
 
-
+Entering the appointment you can register in the different forms available as appropriate: Clinical Note, Medical Problem, SOAP, Vital Signs, Devices, Non-communicable Diseases.
 
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/8b4c04ec-82fa-4a19-ae2a-0ffc67f875e7" width="50%" alt="Encounter register">
 </p>
 
-
-
+* Clinical Note: the following fields must be completed in this evolution record:
+> * Date and Time: enter the date and time of the service.
+> * Type of Clinical Note: "Physician Note" appears by default, it can be changed to "Nursing note"
+> * Category: corresponding to the type of care, "Office Visit" appears by default, it can be modified to  "Second opinion" or “Telehealth Visit”
+> * Narrative: free text field available to enter the record corresponding to the care
+> * At the end of the registration, select "Save"
+> * The Clinical Note is saved within the selected visit. If necessary, it is possible to modify the registration made.
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/b111e333-4da9-4b77-94a8-737fa5dbd814" width="50%" alt="Clinical notes forms">
 </p>
 
-
-
+* **SOAP** – form available to record the evolution in a structured way in four sections:
+> * Subjective: record what the patient reports
+> * Objective: record the findings obtained in the physical examination and the results of procedures and tests.
+> * Assessment: record the analysis carried out together with the confirmed, presumptive and/or ruled out diagnosis.
+> * Plan: record the behavior that will be taken with the patient
+* At the end of the registration, select "Save"
+* The SOAP form record is saved within the selected visit. If necessary, it is possible to modify the registration made.
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/a3dfade3-f10f-48c0-8e9c-fff6b603e5d4" width="50%" alt="SOAP Form">
 </p>
 
-
-
+* **Vitals** – within this form, the patient's vital signs can be recorded in a structured way, entering the values and their status according to the established normality ranges. Once saved, the record will remain within the selected visit. If necessary, it is possible to modify the form made.
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/89ec25df-95d5-4248-8e99-3f64940ecb0e" width="50%" alt="Vitals forms">
 </p>
 
-
-
+* **Devices** – within this form you can record the result obtained in the devices used for the evaluation of the patient. Once saved, the record will remain within the selected visit. If necessary, it is possible to modify the form made.
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="" width="50%" alt="Devices forms">
 </p>
 
-
+* **Non-communicable Diseases (NCDs):** This is a form to record NCDs in a structured way. It consists of 4 sections. To access each one, the corresponding checkbox must be checked, consequently the content is expanded and the fields are enabled to complete (unchecking the checkbox compresses the information). The NCDs form record is saved within the selected visit. If necessary, it is possible to modify the registration made.
 
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="" width="50%" alt="NCDs Form">
 </p>
 
 
