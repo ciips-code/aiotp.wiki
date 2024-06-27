@@ -343,24 +343,723 @@ To register the professional's agenda once the professional has been created on 
 * On the top banner, click on the "Calendar" option.
 * Click on the (+) sign, which will display a pop-up window, with provider and patient tabs.
 
+
 <p align="center"> 
-<img src="" width="75%" alt="Descripción de la imagen">
+<img src="" width="50%" alt="D">
 </p>
 
 
+
 <p align="center"> 
-<img src="" width="75%" alt="Descripción de la imagen">
+<img src="" width="50%" alt="D">
 </p>
 
 
-<p align="center"> 
-<img src="" width="75%" alt="Descripción de la imagen">
-</p>
 
 
 <p align="center"> 
-<img src="" width="75%" alt="Descripción de la imagen">
+<img src="" width="50%" alt="D">
 </p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+<p align="center"> 
+<img src="" width="50%" alt="D">
+</p>
+
+
+
+
+
+
+
 
 
 
