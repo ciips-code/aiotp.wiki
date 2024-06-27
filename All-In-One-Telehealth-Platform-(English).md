@@ -304,6 +304,14 @@ These credentials are standard for all docker installations. It is recommended t
 ```
 ```
 ```
+## **Using the system**
+The following section contains all the information needed to use the "All-in-One Telehealth Platform for the Americas" effectively.
+### **Login**
+To log in to the "All In One Telehealth Platform For The Americas" platform, you must click on the provided link.
+Enter your assigned username and password in the corresponding fields, and click on "Login".
+
+
+
 
 
 
@@ -314,6 +322,28 @@ These credentials are standard for all docker installations. It is recommended t
 <p align="center"> 
 <img src="![image](https://github.com/ciips-code/aiotp/assets/94637812/feebcae2-215b-442a-91c3-8c1f57b95085)" width="75%" alt="Descripción de la imagen">
 </p>
+
+
+
+<p align="center"> 
+<img src="![image](https://github.com/ciips-code/aiotp/assets/94637812/feebcae2-215b-442a-91c3-8c1f57b95085)" width="75%" alt="Descripción de la imagen">
+</p>
+
+<p align="center"> 
+<img src="![image](https://github.com/ciips-code/aiotp/assets/94637812/feebcae2-215b-442a-91c3-8c1f57b95085)" width="75%" alt="Descripción de la imagen">
+</p>
+
+
+<p align="center"> 
+<img src="![image](https://github.com/ciips-code/aiotp/assets/94637812/feebcae2-215b-442a-91c3-8c1f57b95085)" width="75%" alt="Descripción de la imagen">
+</p>
+
+<p align="center"> 
+<img src="![image](https://github.com/ciips-code/aiotp/assets/94637812/feebcae2-215b-442a-91c3-8c1f57b95085)" width="75%" alt="Descripción de la imagen">
+</p>
+
+
+
 
 
 
