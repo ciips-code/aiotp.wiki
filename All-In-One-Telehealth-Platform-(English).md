@@ -449,70 +449,71 @@ Entering the appointment you can register in the different forms available as ap
 * **Devices** – within this form you can record the result obtained in the devices used for the evaluation of the patient. Once saved, the record will remain within the selected visit. If necessary, it is possible to modify the form made.
 
 <p align="center"> 
-<img src="" width="50%" alt="Devices forms">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/115d64b8-44e3-4d6d-9fac-e3f4f104c8ed" width="50%" alt="Devices forms">
 </p>
 
 * **Non-communicable Diseases (NCDs):** This is a form to record NCDs in a structured way. It consists of 4 sections. To access each one, the corresponding checkbox must be checked, consequently the content is expanded and the fields are enabled to complete (unchecking the checkbox compresses the information). The NCDs form record is saved within the selected visit. If necessary, it is possible to modify the registration made.
 
-
 <p align="center"> 
-<img src="" width="50%" alt="NCDs Form">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/d572c6b9-17c0-41eb-a98b-fd8df6009492" width="50%" alt="NCDs Form">
 </p>
 
+## **Telehealth visit**
 
+When scheduling a teleconsultation, an access link is generated. In the agenda it will be possible to view the status of the shift of the patients, changing to "@ arrived" in those patients who are waiting in the virtual waiting room.
 
+* To access the Telehealth visit, you must select the link corresponding to "Professional"
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="" width="50%" alt="Telehealth visit">
 </p>
 
-
-
+* A new window will open where the telehealth visit will take place. To enter, you must select "Join meeting" and enable the microphone and camera for the platform.  After accessing, you must wait a few minutes for the patient to enter the teleconsultation.
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="" width="50%" alt="Telehealth visit. Professional login.">
 </p>
 
-
-
+* During the Telehealth visit, different functionalities are enabled that can be used:
+> * Upload: This option allows you to share and send relevant files during the Telehealth visit, such as results of medical examinations, images or other documents necessary for the follow-up of the patient.
+> * Clinical Note: in this section you can document the symptoms, diagnosis, recommendations and any other relevant information related to the telehealth visit.
+> * Chat functionality: This functionality can be used in case of interruptions in the audio of the video call.
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="" width="50%" alt="Telehealth visit. Professional`s layout">
 </p>
 
-
-
+* File sharing functionality via attachments: in the right section of the screen you can see the files attached by the patient, they can be downloaded by clicking on the name.
+* To attach and send a file to the patient, click "Upload File". A window will open in which you must select the file you want to send from the "Browse" functionality and then add a description to the chosen document.
+* After adding the description and selecting the file, click "Upload". The patient will now be able to view the document in the list of files in the name of the professional. (In case of file selection error, you have to click "Cancel" and start over)
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="" width="50%" alt="File share">
 </p>
 
-
-
+* After adding the description and selecting the file, click "Upload". The patient will now be able to view the document in the list of files in the name of the professional. (In case of file selection error, you have to click "Cancel" and start over)
+* At the bottom of the screen there are different buttons to activate and deactivate the camera and microphone, the Chat functionality and the button to end the telehealth visit.
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="" width="50%" alt="Telehealth consult options buttons">
 </p>
 
-
-
+* Chat functionality: Selecting the chat icon enables a window to exchange messages with the patient.
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="" width="50%" alt="Chat">
 </p>
 
-
-
+Once the telehealth visit is finished, you must select the button to end the video call. Finally, after completing the clinical note, click the "Finally Telehealth Visit" button.
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="" width="50%" alt="Telehealth visit Ending">
 </p>
 
-
-
+When accessing the patient's Clinical Record, a Telehealth visit meeting will have been generated in which the records made on the Platform where the video call was made will have been migrated.
 
 <p align="center"> 
-<img src="" width="50%" alt="D">
+<img src="" width="50%" alt="Visit History">
 </p>
 
 
