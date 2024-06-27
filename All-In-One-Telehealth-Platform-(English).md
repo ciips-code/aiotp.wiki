@@ -84,7 +84,7 @@ A reverse proxy based on Nginx Proxy Manager is used that routes the traffic bas
 The following diagram shows the structure of the deployed solution.
 
 <p align="center"> 
-<img src="![image](https://github.com/ciips-code/aiotp/assets/94637812/feebcae2-215b-442a-91c3-8c1f57b95085)" width="75%" alt="Descripción de la imagen">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/feebcae2-215b-442a-91c3-8c1f57b95085" width="75%" alt="Descripción de la imagen">
 </p>
 
 Unless only one user is maintaining the solution it is recommended that it not be a home directory.
@@ -300,51 +300,72 @@ You will see the login screen. The default login credentials are:
 * Password : AdminOps2023**
 These credentials are standard for all docker installations. It is recommended to change them for protection.
 
-
-```
-```
-```
 ## **Using the system**
 The following section contains all the information needed to use the "All-in-One Telehealth Platform for the Americas" effectively.
 ### **Login**
 To log in to the "All In One Telehealth Platform For The Americas" platform, you must click on the provided link.
 Enter your assigned username and password in the corresponding fields, and click on "Login".
 
+<p align="center"> 
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/0d0c8670-aa9b-4db6-b380-bf7dcc7b9f3e" width="50%" alt="Login">
+</p>
 
+### **Patient finder**
+To search for a patient on the platform, follow these steps:
+* Click on the "Patient Finder" option located at the top.
+* Search for the patient using criteria such as their name, document type, and other relevant data.
+* The system will display the results that match the search criteria.
+* Select the desired patient from the list of results to access their data.
 
+<p align="center"> 
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/10893d9a-a079-4e97-a7d0-68215dd93554" width="50%" alt="Patient fidnder">
+</p>
 
+### **Add patient**
+
+To add a new patient to the "All-in-One Telehealth Platform for the Americas" platform, click on "+ Add New Patient". 
+This option will allow you to add a new patient to the platform, where you can enter your personal information and relevant data in each of the sections:
+* "Who" section: the patient's data must be completed, as mandatory fields, including Name, Surname, Birth name, Date of birth, Sex, type and document number
+
+<p align="center"> 
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/bd6dbda6-3be8-4df1-901a-a31f3618d260" width="50%" alt="Add Patient">
+</p>
+
+* "Contact" section: optionally you can fill in the contact information such as address, contact telephone numbers.
+
+* “Options” section: additional information about the health provider can be completed. These fields are optional
+* Once the data is completed, you must select "Create a new patient" and confirm its creation to finish with the patient's discharge.
+* Once all the fields have been completed, click on "Save" to create the user. This will complete the registration process and the user will be registered on the platform with the specified data and access profile.
+
+### **Professional`s agenda**
+
+To register the professional's agenda once the professional has been created on the "All In One Telehealth Platform For The Americas" platform, the following steps must be follow-ed:
+* On the top banner, click on the "Calendar" option.
+* Click on the (+) sign, which will display a pop-up window, with provider and patient tabs.
+
+<p align="center"> 
+<img src="" width="75%" alt="Descripción de la imagen">
+</p>
 
 
 <p align="center"> 
-<img src="![image](https://github.com/ciips-code/aiotp/assets/94637812/feebcae2-215b-442a-91c3-8c1f57b95085)" width="75%" alt="Descripción de la imagen">
-</p>
-
-<p align="center"> 
-<img src="![image](https://github.com/ciips-code/aiotp/assets/94637812/feebcae2-215b-442a-91c3-8c1f57b95085)" width="75%" alt="Descripción de la imagen">
-</p>
-
-
-
-<p align="center"> 
-<img src="![image](https://github.com/ciips-code/aiotp/assets/94637812/feebcae2-215b-442a-91c3-8c1f57b95085)" width="75%" alt="Descripción de la imagen">
-</p>
-
-<p align="center"> 
-<img src="![image](https://github.com/ciips-code/aiotp/assets/94637812/feebcae2-215b-442a-91c3-8c1f57b95085)" width="75%" alt="Descripción de la imagen">
+<img src="" width="75%" alt="Descripción de la imagen">
 </p>
 
 
 <p align="center"> 
-<img src="![image](https://github.com/ciips-code/aiotp/assets/94637812/feebcae2-215b-442a-91c3-8c1f57b95085)" width="75%" alt="Descripción de la imagen">
+<img src="" width="75%" alt="Descripción de la imagen">
 </p>
+
 
 <p align="center"> 
-<img src="![image](https://github.com/ciips-code/aiotp/assets/94637812/feebcae2-215b-442a-91c3-8c1f57b95085)" width="75%" alt="Descripción de la imagen">
+<img src="" width="75%" alt="Descripción de la imagen">
 </p>
 
 
 
-
-
+```
+```
+```
 
 
