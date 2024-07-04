@@ -71,6 +71,7 @@ OpenEMR and Jitsi utilize a variety of open standards and best practices to ensu
 **Jitsi:**
 - **WebRTC Protocol**: Jitsi uses the WebRTC protocol to enable real-time communications such as video conferencing directly in the browser.
 - **Apache License**: Jitsi is distributed under the terms of the Apache License, which means it is free and open-source software.
+- **HIPAA Compliance**: Adheres to the regulations of the Health Insurance Portability and Accountability Act (HIPAA) to protect the privacy and security of health information. (https://community.jitsi.org/t/hipaa-compliance/14145/9)
 - **Security Recommendations**: Jitsi promotes the use of strong passwords, access control, and keeping the software up-to-date to ensure secure meetings.
 - **Performance Optimization**: Jitsi recommends avoiding adding other functionalities to the Jitsi Meet environment, as it can affect performance and complicate optimizations.
 
