@@ -1,6 +1,8 @@
 # **All In One Telehealth Platform**
 
 - [Introduction](#Introduction)
+- [Privacy Policy](#Privacy-Policy)
+- [Standards and Best Practices](#Standards-and-Best-Practices)
 - [Open Source Components. Definition and advantages](#Open-Source-Components.-Definition-and-advantages)
 - [All In One Telehealth Platform- technical choices](#All-In-One-Telehealth-Platform-technical-choices)
 - [Architecture](#Architecture)
@@ -28,6 +30,58 @@ Open source components are software whose source code is publicly available and 
 Open source solutions allow for greater customization and adaptability to the specific needs of each country. Developers can modify and adjust the source code to adapt the solutions to local requirements, which facilitates the implementation of healthcare systems that fit the particularities and specific requirements.
 In addition, the open source approach encourages collaboration and contribution from the developer community. Experts from various fields can work together to improve and expand the functionality of the solutions, correct errors, and share best practices. This leads to continuous improvement of the solutions and to a higher quality of healthcare provided.
 Another important benefit of using open source solutions is transparency and security. When the source codes are available, specialists can analyze them, identify vulnerabilities and perform security audits. This provides greater confidence in the integrity and security of the data and systems used in healthcare.
+
+
+
+**Privacy Policy:**
+The solution is based on two open-source solutions: OpenEMR for electronic medical records, and Jitsi Meet for video consultations.
+
+**OpenEMR:** OpenEMR is an open-source electronic medical record and medical practice management software. OpenEMR's privacy policy highlights its commitment to privacy protection and compliance with privacy regulations such as HIPAA. It focuses on the security of patient information and describes how data is managed within the system. It is licensed under CC 3.0 BY1 for a detailed evaluation of privacy and HIPAA compliance.
+
+**Jitsi (meet.jit.si):** Jitsi is an open-source video conferencing solution. The privacy policy of meet.jit.si, last updated on August 21, 2023, describes how 8x8, Inc., the primary contributor to the Jitsi.org video conferencing solution, processes personal information to provide the meet.jit.si service. This policy covers what personal information is processed and why, how this information is used, and how to contact the data protection officer of 8x8. It also ensures that they are not in the business of selling personal information to third parties and that they use the information to deliver and improve the meet.jit.si service.
+
+**Security and Encryption:**
+Regarding encryption and security points, each of the software includes the following features:
+
+**OpenEMR** provides several security measures to protect patient data and comply with regulations such as HIPAA. Some of the security features include:
+- Document encryption: OpenEMR uses the PHP mcrypt library for document encryption and decryption.
+- Secure passwords: The use of strong and unique passwords is recommended, as well as password expiration.
+- Multi-factor authentication: For an additional layer of security.
+- Network and server configurations: It is suggested to open only port 443 (https) and consider a firewall that only allows traffic through this port.
+- Apache hardening: It is recommended to allow only https and disable direct access to certain directories.
+
+Jitsi Meet is a video conferencing solution that also focuses on the security and privacy of its users. The security features include:
+- End-to-end encryption (E2EE): Jitsi Meet offers E2EE as an additional layer of security over the always-present transport encryption.
+- Ephemeral rooms: Meeting rooms only exist while the meeting is active, meaning there is no connection to previous meetings that may have had the same name.
+- Room name generator: To prevent unwanted access, randomly generated room names that are difficult to guess are used.
+- Browser support: End-to-end encryption is available in certain browsers, but not all.
+
+I hope this translation meets your needs. If you have any more questions or need further assistance, feel free to ask.
+
+
+OpenEMR and Jitsi utilize a variety of open standards and best practices to ensure their solutions are secure, reliable, and user-friendly;
+**OpenEMR:**
+- **Interoperability Standards**: OpenEMR supports Fast Healthcare Interoperability Resources (FHIR), which is a standard for the electronic exchange of health information.
+- **ONC Certification**: OpenEMR 7.0.0 is certified by the Office of the National Coordinator for Health Information Technology (ONC), ensuring it meets the standards required for use in healthcare.
+- **HIPAA Compliance**: OpenEMR adheres to the regulations of the Health Insurance Portability and Accountability Act (HIPAA) to protect the privacy and security of health information.
+- **Open Source License**: OpenEMR is distributed under the GNU General Public License, allowing free use and modification.
+- **Terminology**
+- For diagnoses, the International Classification of Diseases (ICD-11) is used.
+- The list of medications is organized according to the Anatomical Therapeutic Chemical (ATC) classification system.
+- For medical procedures, the Systematized Nomenclature of Medicine Clinical Terms (SNOMED) is used.
+
+**Jitsi:**
+- **WebRTC Protocol**: Jitsi uses the WebRTC protocol to enable real-time communications such as video conferencing directly in the browser.
+- **Apache License**: Jitsi is distributed under the terms of the Apache License, which means it is free and open-source software.
+- **Security Recommendations**: Jitsi promotes the use of strong passwords, access control, and keeping the software up-to-date to ensure secure meetings.
+- **Performance Optimization**: Jitsi recommends avoiding adding other functionalities to the Jitsi Meet environment, as it can affect performance and complicate optimizations.
+
+These are just some of the practices and standards that OpenEMR and Jitsi use to maintain the quality and security of their services. If you need more information or have other questions, I'll be here to help.
+
+
+
+
+
 
 ## **“All In One Telehealth Platform” technical choices**
 The "All In One Telehealth Platform For The Americas" platform is based on OpenEMR and Jitsi Meet as open source solutions.
