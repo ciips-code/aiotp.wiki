@@ -1,10 +1,10 @@
 # **All In One Telehealth Platform**
 
 - [Introduction](#Introduction)
+- [Open Source Components. Definition and advantages](#Open-Source-Components.-Definition-and-advantages)
 - [Privacy Policy](#Privacy-Policy)
 - [Security and Encryption](#Security-nd-Encryption)
 - [Standards and Best Practices](#Standards-and-Best-Practices)
-- [Open Source Components. Definition and advantages](#Open-Source-Components.-Definition-and-advantages)
 - [All In One Telehealth Platform- technical choices](#All-In-One-Telehealth-Platform-technical-choices)
 - [Architecture](#Architecture)
 - [Tecnical characteristics](#Tecnical-characteristics)
@@ -32,16 +32,14 @@ Open source solutions allow for greater customization and adaptability to the sp
 In addition, the open source approach encourages collaboration and contribution from the developer community. Experts from various fields can work together to improve and expand the functionality of the solutions, correct errors, and share best practices. This leads to continuous improvement of the solutions and to a higher quality of healthcare provided.
 Another important benefit of using open source solutions is transparency and security. When the source codes are available, specialists can analyze them, identify vulnerabilities and perform security audits. This provides greater confidence in the integrity and security of the data and systems used in healthcare.
 
-
-
-**Privacy Policy:**
+## **Privacy Policy:**
 The solution is based on two open-source solutions: OpenEMR for electronic medical records, and Jitsi Meet for video consultations.
 
 **OpenEMR:** OpenEMR is an open-source electronic medical record and medical practice management software. OpenEMR's privacy policy highlights its commitment to privacy protection and compliance with privacy regulations such as HIPAA. It focuses on the security of patient information and describes how data is managed within the system. It is licensed under CC 3.0 BY1 for a detailed evaluation of privacy and HIPAA compliance.
 
 **Jitsi (meet.jit.si):** Jitsi is an open-source video conferencing solution. The privacy policy of meet.jit.si, last updated on August 21, 2023, describes how 8x8, Inc., the primary contributor to the Jitsi.org video conferencing solution, processes personal information to provide the meet.jit.si service. This policy covers what personal information is processed and why, how this information is used, and how to contact the data protection officer of 8x8. It also ensures that they are not in the business of selling personal information to third parties and that they use the information to deliver and improve the meet.jit.si service.
 
-**Security and Encryption:**
+## **Security and Encryption:**
 Regarding encryption and security points, each of the software includes the following features:
 
 **OpenEMR** provides several security measures to protect patient data and comply with regulations such as HIPAA. Some of the security features include:
@@ -57,8 +55,7 @@ Jitsi Meet is a video conferencing solution that also focuses on the security an
 - Room name generator: To prevent unwanted access, randomly generated room names that are difficult to guess are used.
 - Browser support: End-to-end encryption is available in certain browsers, but not all.
 
-I hope this translation meets your needs. If you have any more questions or need further assistance, feel free to ask.
-
+## Standards and Best Practices
 
 OpenEMR and Jitsi utilize a variety of open standards and best practices to ensure their solutions are secure, reliable, and user-friendly;
 **OpenEMR:**
@@ -78,10 +75,6 @@ OpenEMR and Jitsi utilize a variety of open standards and best practices to ensu
 - **Performance Optimization**: Jitsi recommends avoiding adding other functionalities to the Jitsi Meet environment, as it can affect performance and complicate optimizations.
 
 These are just some of the practices and standards that OpenEMR and Jitsi use to maintain the quality and security of their services. If you need more information or have other questions, I'll be here to help.
-
-
-
-
 
 
 ## **“All In One Telehealth Platform” technical choices**
