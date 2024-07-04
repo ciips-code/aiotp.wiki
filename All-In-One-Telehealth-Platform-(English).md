@@ -2,6 +2,7 @@
 
 - [Introduction](#Introduction)
 - [Privacy Policy](#Privacy-Policy)
+- [Security and Encryption](#Security-nd-Encryption)
 - [Standards and Best Practices](#Standards-and-Best-Practices)
 - [Open Source Components. Definition and advantages](#Open-Source-Components.-Definition-and-advantages)
 - [All In One Telehealth Platform- technical choices](#All-In-One-Telehealth-Platform-technical-choices)
