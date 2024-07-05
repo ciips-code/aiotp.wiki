@@ -14,8 +14,19 @@
 - [Deployment Process](#Deployment-Process)
   - [Telehealth Module Deployment](#Telehealth-Module-Deployment)
   - [OpenEMR Deployment](#OpenEMR-Deployment)
-- [Overview](#Overview)
-- [Overview](#Overview)
+- [Using the system](#Using-the-system)
+  - [Patient finder](#Patient-finder)
+  - [Add patient](#Add-patient)
+  - [Professional`s agenda](#Professional`s-agenda)
+  - [Add patient](#Add-patient)
+  - [Add patient](#Add-patient)
+  - [Add patient](#Add-patient)
+  - [Add patient](#Add-patient)
+  - [Add patient](#Add-patient)
+  - [Add patient](#Add-patient)
+
+
+
 
 
 Using the system
