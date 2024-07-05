@@ -483,12 +483,11 @@ Entering the appointment you can register in the different forms available as ap
 </p>
 
 * **SOAP** – form available to record the evolution in a structured way in four sections:
- * Subjective: record what the patient reports
- * Objective: record the findings obtained in the physical examination and the results of procedures and tests.
- * Assessment: record the analysis carried out together with the confirmed, presumptive and/or ruled out diagnosis.
- * Plan: record the behavior that will be taken with the patient
- * At the end of the registration, select "Save"
- * The SOAP form record is saved within the selected visit. If necessary, it is possible to modify the registration made.
+  *_ Subjective:_ record what the patient reports
+  * _Objective:_ record the findings obtained in the physical examination and the results of procedures and tests.
+  * _Assessment:_ record the analysis carried out together with the confirmed, presumptive and/or ruled out diagnosis.
+  * _Plan:_ record the behavior that will be taken with the patient
+ At the end of the registration, select "Save". The SOAP form record is saved within the selected visit. If necessary, it is possible to modify the registration made.
 
 <p align="center"> 
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/a3dfade3-f10f-48c0-8e9c-fff6b603e5d4" width="50%" alt="SOAP Form">
