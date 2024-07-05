@@ -14,6 +14,11 @@
 - [Deployment Process](#Deployment-Process)
   - [Telehealth Module Deployment](#Telehealth-Module-Deployment)
   - [OpenEMR Deployment](#OpenEMR-Deployment)
+- [Overview](#Overview)
+- [Overview](#Overview)
+
+
+Using the system
 
 ## **Introduction**
 
@@ -32,24 +37,25 @@ Open source solutions allow for greater customization and adaptability to the sp
 In addition, the open source approach encourages collaboration and contribution from the developer community. Experts from various fields can work together to improve and expand the functionality of the solutions, correct errors, and share best practices. This leads to continuous improvement of the solutions and to a higher quality of healthcare provided.
 Another important benefit of using open source solutions is transparency and security. When the source codes are available, specialists can analyze them, identify vulnerabilities and perform security audits. This provides greater confidence in the integrity and security of the data and systems used in healthcare.
 
-## **Privacy Policy:**
-The solution is based on two open-source solutions: OpenEMR for electronic medical records, and Jitsi Meet for video consultations.
+## **Privacy Policy**
 
-**OpenEMR:** OpenEMR is an open-source electronic medical record and medical practice management software. OpenEMR's privacy policy highlights its commitment to privacy protection and compliance with privacy regulations such as HIPAA. It focuses on the security of patient information and describes how data is managed within the system. It is licensed under CC 3.0 BY1 for a detailed evaluation of privacy and HIPAA compliance.
+The solution is based on two open-source solutions: OpenEMR for electronic medical records, and Jitsi Meet for telehealth platform.
 
-**Jitsi (meet.jit.si):** Jitsi is an open-source video conferencing solution. The privacy policy of meet.jit.si, last updated on August 21, 2023, describes how 8x8, Inc., the primary contributor to the Jitsi.org video conferencing solution, processes personal information to provide the meet.jit.si service. This policy covers what personal information is processed and why, how this information is used, and how to contact the data protection officer of 8x8. It also ensures that they are not in the business of selling personal information to third parties and that they use the information to deliver and improve the meet.jit.si service.
+**OpenEMR:** Is an open-source electronic medical record and medical practice management software. OpenEMR's privacy policy highlights its commitment to privacy protection and compliance with privacy regulations such as HIPAA. It focuses on the security of patient information and describes how data is managed within the system. It is licensed under CC 3.0 BY1 for a detailed evaluation of privacy and HIPAA compliance. https://www.open-emr.org/privacy/
 
-## **Security and Encryption:**
+**Jitsi (meet.jit.si):** Is an open-source video conferencing solution. The privacy policy of meet.jit.si, last updated on August 21, 2023, describes how 8x8, Inc., the primary contributor to the Jitsi.org video conferencing solution, processes personal information to provide the meet.jit.si service. This policy covers what personal information is processed and why, how this information is used, and how to contact the data protection officer of 8x8. It also ensures that they are not in the business of selling personal information to third parties and that they use the information to deliver and improve the meet.jit.si service. https://jitsimeet.es/privacy-policy#:~:text=El%20USUARIO%20debe%20tener%20presente,permanecer%C3%A1n%20en%20la%20red%20social.
+
+## **Security and Encryption**
 Regarding encryption and security points, each of the software includes the following features:
 
-**OpenEMR** provides several security measures to protect patient data and comply with regulations such as HIPAA. Some of the security features include:
+**OpenEMR** provides several security measures to protect patient data and comply with regulations such as HIPAA. https://www.open-emr.org/wiki/index.php/Securing_OpenEMR  Some of the security features include:
 - Document encryption: OpenEMR uses the PHP mcrypt library for document encryption and decryption.
 - Secure passwords: The use of strong and unique passwords is recommended, as well as password expiration.
 - Multi-factor authentication: For an additional layer of security.
 - Network and server configurations: It is suggested to open only port 443 (https) and consider a firewall that only allows traffic through this port.
 - Apache hardening: It is recommended to allow only https and disable direct access to certain directories.
 
-Jitsi Meet is a video conferencing solution that also focuses on the security and privacy of its users. The security features include:
+**Jitsi Meet** is a video conferencing solution that also focuses on the security and privacy of its users. https://jitsi.org/security/ The security features include:
 - End-to-end encryption (E2EE): Jitsi Meet offers E2EE as an additional layer of security over the always-present transport encryption.
 - Ephemeral rooms: Meeting rooms only exist while the meeting is active, meaning there is no connection to previous meetings that may have had the same name.
 - Room name generator: To prevent unwanted access, randomly generated room names that are difficult to guess are used.
@@ -57,16 +63,14 @@ Jitsi Meet is a video conferencing solution that also focuses on the security an
 
 ## Standards and Best Practices
 
-OpenEMR and Jitsi utilize a variety of open standards and best practices to ensure their solutions are secure, reliable, and user-friendly;
+OpenEMR and Jitsi utilize a variety of open standards and best practices to ensure their solutions are secure, reliable, and user-friendly.
+
 **OpenEMR:**
 - **Interoperability Standards**: OpenEMR supports Fast Healthcare Interoperability Resources (FHIR), which is a standard for the electronic exchange of health information.
 - **ONC Certification**: OpenEMR 7.0.0 is certified by the Office of the National Coordinator for Health Information Technology (ONC), ensuring it meets the standards required for use in healthcare.
 - **HIPAA Compliance**: OpenEMR adheres to the regulations of the Health Insurance Portability and Accountability Act (HIPAA) to protect the privacy and security of health information.
 - **Open Source License**: OpenEMR is distributed under the GNU General Public License, allowing free use and modification.
-- **Terminology**
-- For diagnoses, the International Classification of Diseases (ICD-11) is used.
-- The list of medications is organized according to the Anatomical Therapeutic Chemical (ATC) classification system.
-- For medical procedures, the Systematized Nomenclature of Medicine Clinical Terms (SNOMED) is used.
+- **Terminology** For diagnoses, the International Classification of Diseases (ICD-11) is used. The list of medications is organized according to the Anatomical Therapeutic Chemical (ATC) classification system. For medical procedures, the Systematized Nomenclature of Medicine Clinical Terms (SNOMED) is used.
 
 **Jitsi:**
 - **WebRTC Protocol**: Jitsi uses the WebRTC protocol to enable real-time communications such as video conferencing directly in the browser.
@@ -75,10 +79,8 @@ OpenEMR and Jitsi utilize a variety of open standards and best practices to ensu
 - **Security Recommendations**: Jitsi promotes the use of strong passwords, access control, and keeping the software up-to-date to ensure secure meetings.
 - **Performance Optimization**: Jitsi recommends avoiding adding other functionalities to the Jitsi Meet environment, as it can affect performance and complicate optimizations.
 
-These are just some of the practices and standards that OpenEMR and Jitsi use to maintain the quality and security of their services. If you need more information or have other questions, I'll be here to help.
 
-
-## **“All In One Telehealth Platform” technical choices**
+## **All In One Telehealth Platform technical choices**
 The "All In One Telehealth Platform For The Americas" platform is based on OpenEMR and Jitsi Meet as open source solutions.
 OpenEMR is a widely used electronic medical record (EMR) platform that provides a comprehensive solution for managing medical records, scheduling appointments and other clinical functions. OpenEMR allows customization and adaptation to the specific requirements of each country.
 Jitsi Meet is a communication and video conferencing platform that is particularly relevant for telehealth, as it allows for online medical consultations, medical conferences and remote collaboration between healthcare professionals. Both solutions are easy to use, scalable and offer security options suitable for medical environments.
@@ -86,10 +88,9 @@ The choice of these open source solutions is based on their ability to integrate
 
 ## **Architecture**
 All in One Platform have two independent modules:
-* Clinical Record Module based on OpenEMR that allows the administration of user profiles, patient management, appointment management, clinical notes and other structured clinical forms, and problem management with CIE-11 coding.
-* Telehealth Module based on Laravel and Jitsi that allows teleconsultations, file sharing between providers and patients, and registration of clinical notes. The data recorded in the virtual encounter can be shared with the Clinical Record Module or any other system through an API.
-When a "telemedicine" type appointment is booked, the Clinical Record Module communicates with the Telehealth Module through a Laravel-based API, which records
-the virtual encounter data and generates a set of secret URLs for the admission of the provider and the patient.
+* **Clinical Record Module** based on OpenEMR that allows the administration of user profiles, patient management, appointment management, clinical notes and other structured clinical forms, and problem management with CIE-11 coding.
+* **Telehealth Module** based on Laravel and Jitsi that allows teleconsultations, file sharing between providers and patients, and registration of clinical notes. The data recorded in the virtual encounter can be shared with the Clinical Record Module or any other system through an API.
+When a "telemedicine" type appointment is booked, the Clinical Record Module communicates with the Telehealth Module through a Laravel-based API, which records the virtual encounter data and generates a set of secret URLs for the admission of the provider and the patient.
 Laravel offers security to the module preventing malicious users from connecting to a teleconsultation. It also limits the times of use of the Jitsi service to avoid indiscriminate use of the platform. When certain events occur, such as the connection of the professional, the patient, or the end of the virtual encounter; the medical history module is informed through notifications via HTTP. When the medical history module receives the notification of the end of the virtual encounter, it recovers the data and integrates them with the rest of the clinical notes. The data to recover are the connection times, the medical notes, chats and the sharing files.
 
 # **Tecnical characteristics**
