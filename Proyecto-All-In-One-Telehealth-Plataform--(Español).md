@@ -2,9 +2,9 @@
 - [Introducción](#Introducción)
 - [Beneficios de código abierto](#Beneficios-de-código-abierto)
 - [Soluciones Elegidas](#Soluciones-Elegidas)
-- [Politicas de privacidad](#Politicas-de-privacidad)
+- [Políticas de privacidad](#Politicas-de-privacidad)
 - [Seguridad y cifrado](#Seguridad-y-cifrado)
-- [Seguridad y cifrado](#Seguridad-y-cifrado)
+- [Estándares y mejores prácticas](#Estándares-y-mejores-prácticas)
 - [Arquitectura](#Arquitectura)
 - [Caracteristicas Técnicas](#Caracteristicas-Técnicas)
 - [Requisitos de Instalación](#Requisitos-de-Instalación)
@@ -42,46 +42,45 @@ La elección de estas soluciones se basa en su integración, amplia adopción y 
 
 ## **Política de Privacidad:**
 La solución esta basada en 2 soluciones de opensource OpenEMR para el registro médico electrónico, y Jitsi Meet para la videoconsultas.
+
 **OpenEMR:** Es un software de registro médico electrónico y gestión de práctica médica de código abierto. La política de privacidad de OpenEMR destaca su compromiso con la protección de la privacidad y el cumplimiento de las regulaciones de privacidad como la HIPAA. Se enfoca en la seguridad de la información del paciente y describe cómo se manejan los datos dentro del sistema. Cuenta con licencias por CC 3.0 BY1. Para una evaluación detallada de la privacidad y el cumplimiento con la HIPAA.
+
 **Jitsi (meet.jit.si)** Es una solución de videoconferencia de código abierto. La política de privacidad de meet.jit.si, actualizada por última vez el 21 de agosto de 2023, describe cómo 8x8, Inc., el principal contribuyente a la solución de videoconferencia de Jitsi.org, procesa la información personal para proporcionar el servicio de meet.jit.si. Esta política cubre qué información personal se procesa y por qué, cómo se utiliza esta información y cómo contactar al oficial de protección de datos de 8x8. Además, se asegura de que no están en el negocio de vender información personal a terceros y que utilizan la información para entregar y mejorar el servicio de meet.jit.si.
 
 ## **Seguridad y cifrado**
+
 Con respecto a los puntos de cifrado y seguridad cada uno de los software incluyen las siguientes características:
+
 **OpenEMR** proporciona varias medidas de seguridad para proteger los datos de los pacientes y cumplir con las regulaciones como la HIPAA. Algunas de las características de seguridad incluyen:
-•	Cifrado de documentos: OpenEMR utiliza la biblioteca PHP mcrypt para el cifrado y descifrado de documento.
-•	Contraseñas seguras: Se recomienda el uso de contraseñas fuertes y únicas, así como la expiración de contraseñas.
-•	Autenticación multifactor: Para una capa adicional de seguridad.
-•	Configuraciones de red y servidor: Se sugiere abrir solo el puerto 443 (https) y considerar un firewall que solo permita tráfico a través de este puerto.
-•	Hardening de Apache: Se recomienda solo permitir https y desactivar el acceso directo a ciertos directorios.
- Jitsi Meet es una solución de videoconferencia que también se enfoca en la seguridad y privacidad de sus usuarios. Las características de seguridad incluyen:
-•	Cifrado de extremo a extremo (E2EE): Jitsi Meet ofrece E2EE como una capa adicional de seguridad sobre el cifrado de transporte siempre presente3.
-•	Salas efímeras: Las salas de reuniones solo existen mientras la reunión está activa, lo que significa que no hay conexión con reuniones anteriores que puedan haber tenido el mismo nombre.
-•	Generador de nombres de sala: Para evitar accesos no deseados, se usan nombres de sala generados aleatoriamente que son difíciles de adivinar.
-•	Soporte de navegador: El cifrado de extremo a extremo está disponible en ciertos navegadores, pero no en todos.
+- Cifrado de documentos: OpenEMR utiliza la biblioteca PHP mcrypt para el cifrado y descifrado de documento.
+- Contraseñas seguras: Se recomienda el uso de contraseñas fuertes y únicas, así como la expiración de contraseñas.
+- Autenticación multifactor: Para una capa adicional de seguridad.
+- Configuraciones de red y servidor: Se sugiere abrir solo el puerto 443 (https) y considerar un firewall que solo permita tráfico a través de este puerto.
+- Hardening de Apache: Se recomienda solo permitir https y desactivar el acceso directo a ciertos directorios.
+
+**Jitsi Meet** es una solución de videoconferencia que también se enfoca en la seguridad y privacidad de sus usuarios. Las características de seguridad incluyen:
+- Cifrado de extremo a extremo (E2EE): Jitsi Meet ofrece E2EE como una capa adicional de seguridad sobre el cifrado de transporte siempre presente3.
+- Salas efímeras: Las salas de reuniones solo existen mientras la reunión está activa, lo que significa que no hay conexión con reuniones anteriores que puedan haber tenido el mismo nombre.
+- Generador de nombres de sala: Para evitar accesos no deseados, se usan nombres de sala generados aleatoriamente que son difíciles de adivinar.
+- Soporte de navegador: El cifrado de extremo a extremo está disponible en ciertos navegadores, pero no en todos.
 
 ## **Estándares y mejores prácticas**
 
 OpenEMR y Jitsi utilizan una variedad de estándares abiertos y mejores prácticas para asegurar que sus soluciones sean seguras, confiables y fáciles de usar;
-OpenEMR:
-•	Estándares de Interoperabilidad: OpenEMR soporta Fast Healthcare Interoperability Resources (FHIR), que es un estándar para el intercambio electrónico de información de salud1.
-•	Certificación ONC: OpenEMR 7.0.0 está certificado por la Oficina Nacional de Coordinación de Tecnología de la Información en Salud (ONC), lo que garantiza que cumple con los estándares requeridos para el uso en el cuidado de la salud1.
-•	Cumplimiento de HIPAA: OpenEMR se adhiere a las regulaciones de la Ley de Portabilidad y Responsabilidad de Seguros de Salud (HIPAA) para proteger la privacidad y seguridad de la información de salud1.
-•	Licencia de Código Abierto: OpenEMR se distribuye bajo la Licencia Pública General de GNU, lo que permite su uso y modificación libremente.
-•	Terminologia
-•	Para diagnósticos, se emplea la Clasificación Internacional de Enfermedades (CIE-11).
-•	El listado de medicamentos se organiza según el sistema de Clasificación Anatómica, Terapéutica y Química (ATC).
-•	En el caso de procedimientos médicos, se utiliza el Sistema de Nomenclatura de Medicina Clínica (SNOMED)."
-Jitsi:
-•	Protocolo WebRTC: Jitsi utiliza el protocolo WebRTC para permitir comunicaciones en tiempo real como videoconferencias directamente en el navegador3.
-•	Licencia Apache: Jitsi se distribuye bajo los términos de la licencia Apache, lo que significa que es software libre y de código abierto3.
-•	Recomendaciones de Seguridad: Jitsi promueve el uso de contraseñas fuertes, control de acceso y mantener el software actualizado para asegurar reuniones seguras4.
-•	Optimización del Rendimiento: Jitsi recomienda evitar agregar otras funciones al entorno de Jitsi Meet, ya que puede afectar el rendimiento y complicar las optimizaciones5.
+
+**OpenEMR:**
+- Estándares de Interoperabilidad: OpenEMR soporta Fast Healthcare Interoperability Resources (FHIR), que es un estándar para el intercambio electrónico de información de salud1.
+- Certificación ONC: OpenEMR 7.0.0 está certificado por la Oficina Nacional de Coordinación de Tecnología de la Información en Salud (ONC), lo que garantiza que cumple con los estándares requeridos para el uso en el cuidado de la salud1.
+- Cumplimiento de HIPAA: OpenEMR se adhiere a las regulaciones de la Ley de Portabilidad y Responsabilidad de Seguros de Salud (HIPAA) para proteger la privacidad y seguridad de la información de salud1.
+- Licencia de Código Abierto: OpenEMR se distribuye bajo la Licencia Pública General de GNU, lo que permite su uso y modificación libremente.
+- Terminologia: Para diagnósticos, se emplea la Clasificación Internacional de Enfermedades (CIE-11). El listado de medicamentos se organiza según el sistema de Clasificación Anatómica, Terapéutica y Química (ATC). En el caso de procedimientos médicos, se utiliza el Sistema de Nomenclatura de Medicina Clínica (SNOMED).
+
+**Jitsi:**
+- Protocolo WebRTC: Jitsi utiliza el protocolo WebRTC para permitir comunicaciones en tiempo real como videoconferencias directamente en el navegador3.
+- Licencia Apache: Jitsi se distribuye bajo los términos de la licencia Apache, lo que significa que es software libre y de código abierto.
+- Recomendaciones de Seguridad: Jitsi promueve el uso de contraseñas fuertes, control de acceso y mantener el software actualizado para asegurar reuniones seguras.
+- Optimización del Rendimiento: Jitsi recomienda evitar agregar otras funciones al entorno de Jitsi Meet, ya que puede afectar el rendimiento y complicar las optimizaciones.
 Estas son solo algunas de las prácticas y estándares que utilizan OpenEMR y Jitsi para mantener la calidad y seguridad de sus servicios. Si necesitas más información o tienes otras preguntas, estaré aquí para ayudarte.
-
-
-
-
-
 
 ## **Arquitectura**
 La plataforma All in One está compuesta por dos módulos independientes:
