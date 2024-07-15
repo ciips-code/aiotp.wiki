@@ -582,6 +582,7 @@ Se visualiza todo el listaado de medicamentos y en la parte inferior esta para p
 </p>
 
 **Añadir Medicamento**
+
 Para incorporar un nuevo medicamento al sistema, es necesario completar toda la información relacionada con el mismo, incluyendo el nombre del fármaco entre otros detalles. Una vez que haya rellenado todos los campos, haga clic en “Añadir” para registrar el medicamento.
 
 <p align="center">
@@ -591,37 +592,13 @@ Para incorporar un nuevo medicamento al sistema, es necesario completar toda la 
 **Añadir Stock de Medicamentos**
 
 Para incrementar el stock, seleccione primero el medicamento al cual desea añadir unidades. Al hacer clic, aparecerá una ventana emergente con los campos necesarios para actualizar la información. Complete los datos requeridos y, luego, haga clic en “Añadir” para confirmar la adición del stock al sistema
-
-
 <p align="center">
-<img src="https://github.com/user-attachments/assets/c1776d40-e23d-40f8-9a71-a223c07f1dc3" width="45%" alt="PDF prescripción">
+<img src="https://github.com/user-attachments/assets/a2ef8a78-dfbf-4e5a-8869-3ad5a64f475c" width="55%" alt="Añadir stock">
 </p>
 
-
-
 <p align="center">
-<img src="https://github.com/user-attachments/assets/a2ef8a78-dfbf-4e5a-8869-3ad5a64f475c" width="45%" alt="PDF prescripción">
+<img src="https://github.com/user-attachments/assets/c1776d40-e23d-40f8-9a71-a223c07f1dc3" width="55%" alt="Alta de stock medicamento">
 </p>
-
-
-https://github.com/user-attachments/assets/d0b6da9d-c5fd-4475-a24c-7c812e8f1240
-
-
-
-
-<p align="center">
-<img src="![image](https://github.com/user-attachments/assets/adaff3f2-a472-40ed-9f30-a692cdabe900)" width="45%" alt="Añadir stock">
-</p>
-
-
-
-
-
-
-
-
-
-
 
 ### **Teleconsulta**
 Al agendar una teleconsulta se genera un enlace de acceso. En la agenda se podrá visualizar el estado del turno de los pacientes modificándose a “@ llegado” en aquellos pacientes que estén aguardando en la sala de espera virtual.
