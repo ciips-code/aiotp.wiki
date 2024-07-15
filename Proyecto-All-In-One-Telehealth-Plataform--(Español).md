@@ -22,6 +22,7 @@
   - [Alta de Agenda del profesional](#Alta-de-Agenda-del-profesional)
   - [Agenda de Turno para paciente](#Agenda-de-Turno-para-paciente)
   - [Registro de evolución](#Registro-de-evolución)
+  - [Farmacia](#Farmacia)
   - [Prescripciones](#Prescripciones)
   - [Teleconsulta](#Teleconsulta)
 - [Documentación de Referencia](#Documentación-de-Referencia)
@@ -508,13 +509,13 @@ Para realizar un registro de evolución en la plataforma “All In One Telehealt
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/eabdc239-3cb2-436d-bbab-aba780adf372" width="50%" alt="Descripción de la imagen">
 </p>
-  - **Nota Clínica:** en este registro de evolución se deben completar los siguientes campos:
-    - Fecha y Hora: ingresar la fecha y hora de la atención
-    - Tipo de Nota Clínica: por defecto aparece “Evolución médica”, puede modificarse a “Nota de enfermería”
-    - Categoría: correspondiente al tipo de atención, por defecto aparece “Consulta Médica Presencial”, puede modificarse a “Teleconsulta Programada” o “Segunda opinión”
-    - Evolución/Nota: campo de texto libre disponible para ingresar el registro correspondiente a la atención
-    - Al finalizar el registro seleccionar “Guardar”
-    - La Nota Clínica queda guardada dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
+**Nota Clínica:** en este registro de evolución se deben completar los siguientes campos:
+* Fecha y Hora: ingresar la fecha y hora de la atención
+* Tipo de Nota Clínica: por defecto aparece “Evolución médica”, puede modificarse a “Nota de enfermería”
+* Categoría: correspondiente al tipo de atención, por defecto aparece “Consulta Médica Presencial”, puede modificarse a “Teleconsulta Programada” o “Segunda opinión”
+* Evolución/Nota: campo de texto libre disponible para ingresar el registro correspondiente a la atención
+* Al finalizar el registro seleccionar “Guardar”
+* La Nota Clínica queda guardada dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
 
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/adb19911-d83b-4436-a7eb-403d3cd0d9ea" width="50%" alt="Descripción de la imagen">
@@ -530,22 +531,22 @@ Para realizar un registro de evolución en la plataforma “All In One Telehealt
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/ce0f8b69-d235-4754-b0bd-4455afcbf9a1" width="50%" alt="Descripción de la imagen">
 </p>
-  - **Signos Vitales**: dentro de este formulario se pueden registrar de forma estructurada los signos vitales del paciente ingresando los valores y su estado de acuerdo con los rangos de normalidad establecidos. Una vez guardado, el registro quedará dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el formulario realizado.
+**Signos Vitales**: dentro de este formulario se pueden registrar de forma estructurada los signos vitales del paciente ingresando los valores y su estado de acuerdo con los rangos de normalidad establecidos. Una vez guardado, el registro quedará dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el formulario realizado.
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/ba6a4657-0311-491d-b080-fcfb2c83dfc2" width="50%" alt="Descripción de la imagen">
 </p>
-  - **Dispositivos**: dentro de este formulario se puede registrar el resultado obtenido en los dispositivos utilizados para la evaluación del paciente. Una vez guardado, el registro quedará dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el formulario realizado.
+**Dispositivos**: dentro de este formulario se puede registrar el resultado obtenido en los dispositivos utilizados para la evaluación del paciente. Una vez guardado, el registro quedará dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el formulario realizado.
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/536b14a9-7545-4de1-a493-581010a77a6d" width="50%" alt="Descripción de la imagen">
 </p>
-  - **Enfermedades no transmisibles (ENT)**:  este es un formulario para registrar sobre las ENT de forma estructurada. Se compone de 4 secciones. Para acceder a cada una se debe tildar en la casilla de selección correspondiente, consecuentemente se expande el contenido y se habilitan los campos para completar (al destildar la casilla de selección, la información se comprime). El registro del formulario de ENT queda guardado dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
+**Enfermedades no transmisibles (ENT)**:  este es un formulario para registrar sobre las ENT de forma estructurada. Se compone de 4 secciones. Para acceder a cada una se debe tildar en la casilla de selección correspondiente, consecuentemente se expande el contenido y se habilitan los campos para completar (al destildar la casilla de selección, la información se comprime). El registro del formulario de ENT queda guardado dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
 
 ## Prescripciones
 
 Para emitir una nueva prescripción, simplemente realice clic en “Prescripciones”.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/17e68193-f627-4e14-9c3d-7c9ea509a3a8" width="45%" alt="paciente prescripcion">
+<img src="https://github.com/user-attachments/assets/17e68193-f627-4e14-9c3d-7c9ea509a3a8" width="50%" alt="paciente prescripcion">
 </p>
 
 En esta sección, podrá visualizar y gestionar todas las prescripciones asociadas a su perfil de paciente. Esto incluye la capacidad de editar prescripciones existentes o agregar nuevas según sea necesario.
@@ -571,27 +572,29 @@ Para descargar o generar una copia en PDF de su receta, haga clic en el botón �
 Para acceder al stock de farmacia, seleccionar inventario y luego “Gerencia”, una vez haciendo clic visualizara el listado de medicamentos dados de alta y con sus stock respectivos.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/dc278451-f8d9-4f65-85ce-da725f8fb782" width="45%" alt="stock farmacia">
+<img src="https://github.com/user-attachments/assets/dc278451-f8d9-4f65-85ce-da725f8fb782" width="55%" alt="stock farmacia">
 </p>
 
 Se visualiza todo el listaado de medicamentos y en la parte inferior esta para poder añadir medicamentos.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/336c30ad-179e-4198-9983-158de576cc2b" width="45%" alt="Farmacia añadir medicamentos">
+<img src="https://github.com/user-attachments/assets/336c30ad-179e-4198-9983-158de576cc2b" width="55%" alt="Farmacia añadir medicamentos">
 </p>
 
 **Añadir Medicamento**
 Para incorporar un nuevo medicamento al sistema, es necesario completar toda la información relacionada con el mismo, incluyendo el nombre del fármaco entre otros detalles. Una vez que haya rellenado todos los campos, haga clic en “Añadir” para registrar el medicamento.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/95326898-4ac2-42a1-8348-5598fca98ed1" width="45%" alt="PDF prescripción">
+<img src="https://github.com/user-attachments/assets/e70ffb23-53b4-4fff-8cb3-ba40c9ddc659" width="55%" alt="PDF prescripción">
 </p>
 
-**Añadir Stock**
+**Añadir Stock de Medicamentos**
+
+Para incrementar el stock, seleccione primero el medicamento al cual desea añadir unidades. Al hacer clic, aparecerá una ventana emergente con los campos necesarios para actualizar la información. Complete los datos requeridos y, luego, haga clic en “Añadir” para confirmar la adición del stock al sistema
 
 
 <p align="center">
-<img src="![image](https://github.com/user-attachments/assets/c1776d40-e23d-40f8-9a71-a223c07f1dc3)" width="45%" alt="PDF prescripción">
+<img src="https://github.com/user-attachments/assets/c1776d40-e23d-40f8-9a71-a223c07f1dc3" width="45%" alt="PDF prescripción">
 </p>
 
 
@@ -603,9 +606,8 @@ Para incorporar un nuevo medicamento al sistema, es necesario completar toda la 
 
 https://github.com/user-attachments/assets/d0b6da9d-c5fd-4475-a24c-7c812e8f1240
 
-Añadir Stock de Medicamentos
 
-Para incrementar el stock, seleccione primero el medicamento al cual desea añadir unidades. Al hacer clic, aparecerá una ventana emergente con los campos necesarios para actualizar la información. Complete los datos requeridos y, luego, haga clic en “Añadir” para confirmar la adición del stock al sistema
+
 
 <p align="center">
 <img src="![image](https://github.com/user-attachments/assets/adaff3f2-a472-40ed-9f30-a692cdabe900)" width="45%" alt="Añadir stock">
