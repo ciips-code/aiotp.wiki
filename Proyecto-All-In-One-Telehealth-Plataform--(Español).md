@@ -22,6 +22,7 @@
   - [Alta de Agenda del profesional](#Alta-de-Agenda-del-profesional)
   - [Agenda de Turno para paciente](#Agenda-de-Turno-para-paciente)
   - [Registro de evolución](#Registro-de-evolución)
+  - [Prescripciones](#Prescripciones)
   - [Teleconsulta](#Teleconsulta)
 - [Documentación de Referencia](#Documentación-de-Referencia)
 
@@ -539,6 +540,52 @@ Para realizar un registro de evolución en la plataforma “All In One Telehealt
 </p>
   - **Enfermedades no transmisibles (ENT)**:  este es un formulario para registrar sobre las ENT de forma estructurada. Se compone de 4 secciones. Para acceder a cada una se debe tildar en la casilla de selección correspondiente, consecuentemente se expande el contenido y se habilitan los campos para completar (al destildar la casilla de selección, la información se comprime). El registro del formulario de ENT queda guardado dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
 
+## Prescripciones
+
+Para emitir una nueva prescripción, simplemente realice clic en “Prescripciones”.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/17e68193-f627-4e14-9c3d-7c9ea509a3a8" width="45%" alt="paciente prescripcion">
+</p>
+
+En esta sección, podrá visualizar y gestionar todas las prescripciones asociadas a su perfil de paciente. Esto incluye la capacidad de editar prescripciones existentes o agregar nuevas según sea necesario.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/1120931f-bdf4-4e9b-8774-92c5d926c3f7" width="45%" alt="Edición de prescripcion">
+</p>
+
+Para crear una nueva prescripción, primero seleccione el fármaco de la lista. Luego, complete todos los campos requeridos con la información pertinente. Una vez completado este proceso, haga clic en “Guardar” para finalizar y emitir la prescripción.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/cf90c2b1-5b2f-4c94-8027-f3f154a8cc6c" width="45%" alt="Crear prescripción">
+</p>
+
+Para descargar o generar una copia en PDF de su receta, haga clic en el botón “Descargar en PDF”. Si prefiere imprimir la receta, puede optar por generar una versión en HTML haciendo clic en “Generar para impresión”
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/331f4247-4d5c-48b8-8ef4-3fce08b5a1ec" width="45%" alt="PDF prescripción">
+</p>
+
+## Farmacia
+
+
+
+
+
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/331f4247-4d5c-48b8-8ef4-3fce08b5a1ec" width="45%" alt="PDF prescripción">
+</p>
+
+
+
+
+
+
+
+
+
+
 ### **Teleconsulta**
 Al agendar una teleconsulta se genera un enlace de acceso. En la agenda se podrá visualizar el estado del turno de los pacientes modificándose a “@ llegado” en aquellos pacientes que estén aguardando en la sala de espera virtual.
 1. Para acceder a la Teleconsulta se debe seleccionar el enlace correspondiente a “Profesional”
@@ -579,6 +626,59 @@ Al agendar una teleconsulta se genera un enlace de acceso. En la agenda se podr�
 11. Al acceder a la Historia Clínica del paciente, se habrá generado un encuentro de Teleconsulta en el cual habrán migrado los registros realizados en la Plataforma donde se realizó la videollamada.
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/966d0e6a-56eb-46cd-a9d4-e043eb9a1f0d" width="50%" alt="Descripción de la imagen">
+</p>
+
+## Portal de Pacientes
+**Inicio de Sesión:**
+Para ingresar al portal, utilice el correo electrónico asociado a su Historia Clínica Electrónica (HCE) junto con su contraseña personal.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/65ba75de-792e-4e19-b81a-9f0ed0bc3144" width="50%" alt="Login Portal de pacientes">
+</p>
+
+**Mi Perfil**
+
+Para consultar sus datos personales, haga clic en el menú desplegable que se encuentra junto a su nombre y seleccione “Mi Perfil”
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/13c16352-6e42-4e7e-a936-a9b108769e05" width="50%" alt="Mi perfil portal">
+</p>
+
+**Mis Mensajes**
+
+Al seleccionar “Mis Mensajes”, podrá ver todos los mensajes recibidos y enviados.
+<p align="center">
+<img src="https://github.com/user-attachments/assets/52cdbc64-7eaa-4ae1-9071-1dc36a455777" width="50%" alt="MIes mensajes portal">
+</p>
+
+Usted tiene la opción de crear mensajes dirigidos al centro de atención directamente desde su área personal.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/b4a41755-8856-486d-bc5a-596e7df4f221" width="50%" alt="Mensajes portal">
+</p>
+
+**Mi Tablero**
+
+Aquí podrá visualizar las prescripciones realizadas por el profesional y la lista de problemas de salud registrados
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/8ed5cddf-865c-47d7-9a04-9d8b9ba4b55d" width="50%" alt="Tablero portal">
+</p>
+
+**Mis Citas**
+
+En esta sección, podrá ver todas las citas programadas. Al hacer clic en “Ir a videoconsulta”, accederá al enlace de la teleconsulta, que estará activo únicamente durante el horario establecido para su cita.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/0fa6b67b-a9c4-4338-a0d9-785a7d0e3463" width="50%" alt="Chat portal">
+</p>
+
+**Chat**
+
+La aplicación dispone de un sistema de mensajería instantánea que le permite interactuar directamente con los profesionales de la salud
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/cdb015c4-3cc6-4f7c-8836-69c351e72a70" width="50%" alt="Mensajes portal">
 </p>
 
 ## **Documentación de Referencia**
