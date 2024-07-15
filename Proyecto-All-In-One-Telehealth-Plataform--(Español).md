@@ -567,15 +567,50 @@ Para descargar o generar una copia en PDF de su receta, haga clic en el botón �
 </p>
 
 ## Farmacia
+**Acceso stock de Farmacia**
+Para acceder al stock de farmacia, seleccionar inventario y luego “Gerencia”, una vez haciendo clic visualizara el listado de medicamentos dados de alta y con sus stock respectivos.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/dc278451-f8d9-4f65-85ce-da725f8fb782" width="45%" alt="stock farmacia">
+</p>
+
+Se visualiza todo el listaado de medicamentos y en la parte inferior esta para poder añadir medicamentos.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/336c30ad-179e-4198-9983-158de576cc2b" width="45%" alt="Farmacia añadir medicamentos">
+</p>
+
+**Añadir Medicamento**
+Para incorporar un nuevo medicamento al sistema, es necesario completar toda la información relacionada con el mismo, incluyendo el nombre del fármaco entre otros detalles. Una vez que haya rellenado todos los campos, haga clic en “Añadir” para registrar el medicamento.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/95326898-4ac2-42a1-8348-5598fca98ed1" width="45%" alt="PDF prescripción">
+</p>
+
+**Añadir Stock**
 
 
-
+<p align="center">
+<img src="![image](https://github.com/user-attachments/assets/c1776d40-e23d-40f8-9a71-a223c07f1dc3)" width="45%" alt="PDF prescripción">
+</p>
 
 
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/331f4247-4d5c-48b8-8ef4-3fce08b5a1ec" width="45%" alt="PDF prescripción">
+<img src="https://github.com/user-attachments/assets/a2ef8a78-dfbf-4e5a-8869-3ad5a64f475c" width="45%" alt="PDF prescripción">
 </p>
+
+
+https://github.com/user-attachments/assets/d0b6da9d-c5fd-4475-a24c-7c812e8f1240
+
+Añadir Stock de Medicamentos
+
+Para incrementar el stock, seleccione primero el medicamento al cual desea añadir unidades. Al hacer clic, aparecerá una ventana emergente con los campos necesarios para actualizar la información. Complete los datos requeridos y, luego, haga clic en “Añadir” para confirmar la adición del stock al sistema
+
+<p align="center">
+<img src="![image](https://github.com/user-attachments/assets/adaff3f2-a472-40ed-9f30-a692cdabe900)" width="45%" alt="Añadir stock">
+</p>
+
 
 
 
