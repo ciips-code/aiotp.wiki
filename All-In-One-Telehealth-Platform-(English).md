@@ -2,8 +2,9 @@
 
 - [Introduction](#Introduction)
 - [Open Source Components. Definition and advantages](#Open-Source-Components.-Definition-and-advantages)
+- [Chosen solutions](#Chosen-solutions)
 - [Privacy Policy](#Privacy-Policy)
-- [Security and Encryption](#Security-nd-Encryption)
+- [Security and Encryption](#Security-and-Encryption)
 - [Standards and Best Practices](#Standards-and-Best-Practices)
 - [All In One Telehealth Platform- technical choices](#All-In-One-Telehealth-Platform-technical-choices)
 - [Architecture](#Architecture)
@@ -40,6 +41,14 @@ Open source components are software whose source code is publicly available and 
 Open source solutions allow for greater customization and adaptability to the specific needs of each country. Developers can modify and adjust the source code to adapt the solutions to local requirements, which facilitates the implementation of healthcare systems that fit the particularities and specific requirements.
 In addition, the open source approach encourages collaboration and contribution from the developer community. Experts from various fields can work together to improve and expand the functionality of the solutions, correct errors, and share best practices. This leads to continuous improvement of the solutions and to a higher quality of healthcare provided.
 Another important benefit of using open source solutions is transparency and security. When the source codes are available, specialists can analyze them, identify vulnerabilities and perform security audits. This provides greater confidence in the integrity and security of the data and systems used in healthcare.
+
+## **Chosen Solutions**
+
+The **“All In One Telehealth Platform”** is based on OpenEMR and Jitsi Meet as open-source solutions.
+
+* OpenEMR is widely used for electronic medical records, offering a comprehensive solution for managing medical records and scheduling appointments. Additionally, it allows customization according to the specific requirements of each country. 
+* Jitsi Meet is relevant for telehealth, enabling online medical consultations, medical conferences, and remote collaboration among healthcare professionals. 
+Both solutions are user-friendly, scalable, and secure for medical environments. The choice of these solutions is based on their integration, widespread adoption, and trust in their functionality and security. Implementing this platform with open-source components enhances flexibility, adaptability, transparency, and collaboration, improving healthcare and promoting equitable access to health services in America.
 
 ## **Privacy Policy**
 
