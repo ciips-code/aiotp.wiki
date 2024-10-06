@@ -20,8 +20,8 @@
   - [Add patient](#Add-patient)
   - [Professional agenda](#Professional-agenda)
   - [Patient appointment](#Patient-appointment)
-  - [Farmacy](#Farmacy)
   - [Prescription](#Prescription)
+  - [Farmacy](#Farmacy)
   - [Adding clinical notes](#Adding-clinical-notes)
   - [Telehealth visit](#Telehealth-visit)
 
@@ -524,17 +524,22 @@ Entering the appointment you can register in the different forms available as ap
 
 ### **Prescription**
 
-
+To issue a new prescription, simply click on “Prescriptions”.
 <p align="center"> 
-<img src="" width="50%" alt="Add medication">
+<img src="https://github.com/user-attachments/assets/347a3067-2da6-42fd-88c7-72d554596cd3" width="50%" alt="Add medication">
 </p>
 
-<p align="center"> 
-<img src="" width="50%" alt="Add medication">
-</p>
+In this section, you will be able to view and manage all prescriptions associated with your patient profile. This includes the ability to edit existing prescriptions or add new ones as needed. To create a new prescription, first select the drug from the list. Then, fill in all required fields with the relevant information. Once this process is complete, click “Save” to finalize and issue the prescription.
 
 <p align="center"> 
-<img src="" width="50%" alt="Add medication">
+<img src="https://github.com/user-attachments/assets/0176baaa-1086-4a14-82f4-47fdd3173583" width="50%" alt="Add medication">
+</p>
+
+To download or generate a PDF copy of your recipe, click the “Download PDF” button. If you prefer to print the recipe, you can choose to generate an HTML version by clicking “Generate for Print”
+
+
+<p align="center"> 
+<img src="https://github.com/user-attachments/assets/47d31777-2e28-4362-85ff-2c6419117b64" width="50%" alt="Add medication">
 </p>
 
 <p align="center"> 
