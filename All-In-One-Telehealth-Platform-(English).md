@@ -18,8 +18,10 @@
 - [Using the system](#Using-the-system)
   - [Patient finder](#Patient-finder)
   - [Add patient](#Add-patient)
-  - [Professional`s agenda](#Professional`s-agenda)
+  - [Professional agenda](#Professional-agenda)
   - [Patient appointment](#Patient-appointment)
+  - [Farmacy](#Farmacy)
+  - [Prescription](#Prescription)
   - [Adding clinical notes](#Adding-clinical-notes)
   - [Telehealth visit](#Telehealth-visit)
 
@@ -518,6 +520,62 @@ Entering the appointment you can register in the different forms available as ap
 
 <p align="center"> 
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/d572c6b9-17c0-41eb-a98b-fd8df6009492" width="50%" alt="NCDs Form">
+</p>
+
+### **Prescription**
+
+
+<p align="center"> 
+<img src="" width="50%" alt="Add medication">
+</p>
+
+<p align="center"> 
+<img src="" width="50%" alt="Add medication">
+</p>
+
+<p align="center"> 
+<img src="" width="50%" alt="Add medication">
+</p>
+
+<p align="center"> 
+<img src="" width="50%" alt="Add medication">
+</p>
+
+
+
+
+
+### **Farmacy**
+**Access Pharmacy Stock** To access the pharmacy stock, select inventory and then “Management”. Once you click, you will see the list of registered medicines and their respective stocks.
+
+<p align="center"> 
+<img src="https://github.com/user-attachments/assets/62fe00a7-fc43-4592-b3dd-6d6b9fc65abc" width="50%" alt="Farmacy Inventary">
+</p>
+
+The entire list of medications is displayed, and at the bottom, there is an option to add medications.
+
+<p align="center"> 
+<img src="https://github.com/user-attachments/assets/8d4d5d4c-0441-4e0c-aad9-2bbc0d0e3307" width="50%" alt="Add drug">
+</p>
+
+**Add Medication**
+
+To add a new medication to the system, you must complete all the information related to it, including the name of the drug among other details. Once you have filled out all the fields, click on “Add” to register the medication.
+
+<p align="center"> 
+<img src="https://github.com/user-attachments/assets/97918d2c-5b9b-4475-a1f2-f6dae1adefde" width="50%" alt="Add medication">
+</p>
+
+**Adding Stock of Medications**
+
+First, select the medication you want to add units to to increase the stock. When you click on it, a pop-up window will appear with the necessary fields to update the information. Fill in the required data and then click “Add” to confirm the addition of the stock to the system.
+
+<p align="center"> 
+<img src="https://github.com/user-attachments/assets/24c11821-0545-4ab3-a701-1bea47608101" width="50%" alt="Add medication">
+</p>
+
+<p align="center"> 
+<img src="https://github.com/user-attachments/assets/ef5b07a1-ecb9-44c4-9438-2b4233f6631d" width="50%" alt="Add medication">
 </p>
 
 ## **Telehealth visit**
