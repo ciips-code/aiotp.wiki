@@ -575,7 +575,7 @@ Para acceder al stock de farmacia, seleccionar inventario y luego “Gerencia”
 <img src="https://github.com/user-attachments/assets/dc278451-f8d9-4f65-85ce-da725f8fb782" width="55%" alt="stock farmacia">
 </p>
 
-Se visualiza todo el listaado de medicamentos y en la parte inferior esta para poder añadir medicamentos.
+Se visualiza todo el listaado de medicamentos y en la parte inferior se encuentra la opción para añadir medicamentos.
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/336c30ad-179e-4198-9983-158de576cc2b" width="55%" alt="Farmacia añadir medicamentos">
