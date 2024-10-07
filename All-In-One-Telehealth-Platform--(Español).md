@@ -15,6 +15,7 @@
   - [Submódulo frontend](#Submódulo-frontend)
   - [Submódulo backend](#Submódulo-backend)
 - [Despliegue de OpenEMR](#Despliegue-de-OpenEMR)
+- [Módulo de integración FHIR personalizado de OpenEMR](#Módulo-de-integración-FHIR-personalizado-de-OpenEMR)
 - [Manual de Usuario](#Manual-de-Usuario)
   - [Buscador de pacientes](#Buscador-de-pacientes)
   - [Alta de pacientes](#Alta-de-pacientes)
@@ -312,6 +313,7 @@ sudo cp /opt/ops/telesalud/jitsi-docker/resources/watermark.png
 ```
 Luego de estos pasos ya se encuentra levantado el módulo de telesalud. Puede comprobarlo utilizando Postman con los ejemplos:
 (https://documenter.getpostman.com/view/2176254/2s847HPYG1).
+
 ### **Despliegue de OpenEMR**
 Primero, se crea un esquema de base de datos, un usuario y se le asignan permisos al usuario para usar el esquema. Por simplicidad, en esta guía se utiliza ‘openemr’ como nombre de esquema y usuario, y ‘abc123’ como contraseña. Se recomienda utilizar una contraseña fuerte en el despliegue de producción.
 ```
@@ -406,6 +408,57 @@ Por último, se debe comprobar que la configuración de Nginx sea correcta con e
 sudo /etc/init.d/nginx reload
 ```
 Con estos pasos ya se encuentra desplegado el módulo de openemr. Puede comprobarlo navegando hacia el dominio configurado para tal caso.
+
+# Módulo de integración FHIR personalizado de OpenEMR
+
+## Descripción general
+El módulo personalizado para OpenEMR está diseñado para permitir una integración perfecta con un servidor FHIR externo, lo que permite la transformación y sincronización de registros clínicos. Este módulo se centra en convertir los datos de OpenEMR en recursos compatibles con FHIR y proporciona funcionalidad para interactuar con la operación `$apply` de FHIR en PlanDefinitions.
+
+## Características clave
+
+### 1. Conectividad FHIR
+- El módulo establece una conexión con un servidor FHIR externo mediante API RESTful. Esto permite a OpenEMR enviar y recibir recursos FHIR, lo que garantiza la interoperabilidad con otros sistemas que siguen el estándar FHIR R4.
+
+### 2. Transformación de datos
+- Los registros OpenEMR, como los datos demográficos de los pacientes, las condiciones clínicas y los procedimientos, se transforman en los recursos FHIR correspondientes. Las asignaciones de recursos principales incluyen:
+- **Paciente**: asigna los datos de pacientes de OpenEMR al recurso `Paciente` de FHIR.
+- **Condición**: asigna diagnósticos y condiciones clínicas de OpenEMR al recurso `Condición` de FHIR.
+- **Procedimiento**: convierte procedimientos de OpenEMR en el recurso `Procedimiento` de FHIR.
+- La transformación se maneja a través de un conjunto de reglas de asignación de datos personalizadas, lo que garantiza el cumplimiento del esquema de FHIR.
+
+### 3. Carga de recursos de FHIR
+- Después de la transformación, los recursos de FHIR se cargan automáticamente al servidor FHIR conectado.
+- El módulo admite la creación y actualización de recursos en el servidor FHIR a través del método HTTP `PUT`.
+
+### 4. Operación `$apply`
+- El módulo es capaz de ejecutar la operación `$apply` de FHIR, específicamente dirigida a PlanDefinitions. Los usuarios pueden seleccionar un conjunto preconfigurado de PlanDefinitions desde la interfaz de OpenEMR.
+- La operación `$r5.apply` permite que el sistema ejecute protocolos clínicos, planes de atención y flujos de trabajo según lo definido por los recursos PlanDefinition en el servidor FHIR. Esta operación garantiza que las vías clínicas y los flujos de trabajo de apoyo a la toma de decisiones se apliquen según reglas predefinidas.
+
+## Instrucciones de instalación
+
+Para instalar y configurar el módulo de integración FHIR personalizado de OpenEMR, siga estos pasos:
+
+1. **Clonar el repositorio**:
+Clonar el repositorio del módulo en el directorio del módulo personalizado de OpenEMR:
+```bash
+git clone https://github.com/ciips-code/openemr-cdss-smart.git /path/to/openemr/interface/modules/custom_modules/openemr-cdss-smart
+```
+2. **Iniciar sesión en OpenEMR**
+- Abra su navegador web y navegue hasta su instancia de OpenEMR.
+- Inicie sesión con sus credenciales.
+
+3. **Instalar y habilitar el módulo**
+- Una vez que haya iniciado sesión, vaya a **Administración** > **Administrar módulos**.
+- Ubique el módulo recién clonado en la lista de módulos y haga clic en **Instalar**.
+- Después de la instalación, habilite el módulo seleccionando **Habilitar**.
+
+4. **Configurar parámetros del módulo**
+- Vaya a **Administración** > **Globales** > **Módulos**.
+- Busque el módulo Integración de FHIR en la lista y configure los siguientes parámetros:
+- URL del servidor de FHIR
+- Credenciales de autenticación (OAuth 2.0, claves API, etc.)
+- Otras opciones de configuración, como la asignación de recursos y la configuración de PlanDefinition.
+---
 
 ## **Manual de usuario**
 En la siguiente sección se dispone de toda la información necesaria para utilizar la plataforma “All In One Telehealth Platform” de manera efectiva. 
