@@ -27,7 +27,7 @@
   - [Ordenes](#Ordenes)
   - [Farmacia](#Farmacia)
   - [Teleconsulta](#Teleconsulta)
-  - [Smart Guidelines] (#Smart-Guidelines)
+  - [Smart Guidelines](#Smart-Guidelines)
 - [Documentación de Referencia](#Documentación-de-Referencia)
 
 ## **Introducción**
