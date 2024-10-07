@@ -383,7 +383,7 @@ To search for a patient on the platform, follow these steps:
 * Select the desired patient from the list of results to access their data.
 
 <p align="center"> 
-<img src="https://github.com/ciips-code/aiotp/assets/94637812/10893d9a-a079-4e97-a7d0-68215dd93554" width="50%" alt="Patient fidnder">
+<img src="https://github.com/ciips-code/aiotp/assets/94637812/10893d9a-a079-4e97-a7d0-68215dd93554" width="40%" alt="Patient fidnder">
 </p>
 
 ### **Add patient**
@@ -542,13 +542,6 @@ To download or generate a PDF copy of your recipe, click the “Download PDF” 
 <img src="https://github.com/user-attachments/assets/47d31777-2e28-4362-85ff-2c6419117b64" width="50%" alt="Add medication">
 </p>
 
-<p align="center"> 
-<img src="" width="50%" alt="Add medication">
-</p>
-
-
-
-
 
 ### **Farmacy**
 **Access Pharmacy Stock** To access the pharmacy stock, select inventory and then “Management”. Once you click, you will see the list of registered medicines and their respective stocks.
@@ -560,7 +553,7 @@ To download or generate a PDF copy of your recipe, click the “Download PDF” 
 The entire list of medications is displayed, and at the bottom, there is an option to add medications.
 
 <p align="center"> 
-<img src="https://github.com/user-attachments/assets/8d4d5d4c-0441-4e0c-aad9-2bbc0d0e3307" width="50%" alt="Add drug">
+<img src="https://github.com/user-attachments/assets/8d4d5d4c-0441-4e0c-aad9-2bbc0d0e3307" width="60%" alt="Add drug">
 </p>
 
 **Add Medication**
@@ -576,7 +569,7 @@ To add a new medication to the system, you must complete all the information rel
 First, select the medication you want to add units to to increase the stock. When you click on it, a pop-up window will appear with the necessary fields to update the information. Fill in the required data and then click “Add” to confirm the addition of the stock to the system.
 
 <p align="center"> 
-<img src="https://github.com/user-attachments/assets/24c11821-0545-4ab3-a701-1bea47608101" width="50%" alt="Add medication">
+<img src="https://github.com/user-attachments/assets/24c11821-0545-4ab3-a701-1bea47608101" width="65%" alt="Add medication">
 </p>
 
 <p align="center"> 
@@ -640,9 +633,3 @@ When accessing the patient's Clinical Record, a Telehealth visit meeting will ha
 <p align="center"> 
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/cc0d6764-a134-48cd-aef4-5524c2afe75a" width="50%" alt="Visit History">
 </p>
-
-
-```
-```
-```
-
