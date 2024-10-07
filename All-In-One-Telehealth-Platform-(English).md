@@ -687,32 +687,27 @@ When accessing the patient's Clinical Record, a Telehealth visit meeting will ha
 ## Smart Guidelines
 Access the “Administrative” section and then “Global” to configure Smart Guidelines. Then, go to the “CDSS Custom Module”. Fill in the “PlanDefinition Identifiers (comma separated)” field and check the “Automatically mark pending procedure orders as in progress” option.
 
-
 <p align="center"> 
-<img src="" width="50%" alt="Visit History">
+<img src="https://github.com/user-attachments/assets/167fef4d-94fc-4e54-95ca-87ae2b83e02f" width="50%" alt="cdss">
 </p>
 
-<p align="center"> 
-<img src="" width="50%" alt="Visit History">
-</p>
+**CDSS System**
+
+To access the Decision Support System, click on the CDS button. You will then see the plan selection; select the desired plan and then click “Run”. Here you will be able to view the recommendations associated with the patient based on their age, sex, and recorded problems.
 
 <p align="center"> 
-<img src="" width="50%" alt="Visit History">
+<img src="https://github.com/user-attachments/assets/7096a7a7-a368-4d74-94b4-b5f141c4d961" width="50%" alt="smart CDSS">
+<img src="https://github.com/user-attachments/assets/51e230be-2d3b-457c-8061-b83cc80355d6" width="50%" alt="Smart CDSS">
+<img src="https://github.com/user-attachments/assets/1ad3f44d-9be4-4e7b-b8fb-5e951a38452d" width="50%" alt="Details screening">
 </p>
 
-<p align="center"> 
-<img src="" width="50%" alt="Visit History">
-</p>
+## References
 
-<p align="center"> 
-<img src="" width="50%" alt="Visit History">
-</p>
-
-<p align="center"> 
-<img src="" width="50%" alt="Visit History">
-</p>
-
-<p align="center"> 
-<img src="" width="50%" alt="Visit History">
-</p>
-
+https://nginx.org/en/docs/
+https://dev.mysql.com/doc/
+https://github.com/ciips-code/
+https://github.com/ciips-code/ciips-telesalud/
+https://jitsi.github.io/handbook/docs/devops-guide/devops-guide-quickstart/
+https://laravel.com/docs/9.x
+https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page
+https://github.com/nvm-sh/nvm
