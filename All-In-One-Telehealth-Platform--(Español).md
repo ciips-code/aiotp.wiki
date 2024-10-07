@@ -24,6 +24,7 @@
   - [Registro de evolución](#Registro-de-evolución)
   - [Farmacia](#Farmacia)
   - [Prescripciones](#Prescripciones)
+  - [Ordenes](#Ordenes)
   - [Teleconsulta](#Teleconsulta)
 - [Documentación de Referencia](#Documentación-de-Referencia)
 
@@ -567,7 +568,30 @@ Para descargar o generar una copia en PDF de su receta, haga clic en el botón �
 <img src="https://github.com/user-attachments/assets/331f4247-4d5c-48b8-8ef4-3fce08b5a1ec" width="45%" alt="PDF prescripción">
 </p>
 
+##  Ordenes
+
+Para solicitar órdenes para el paciente, debe hacer clic en “Orden de Procedimiento”. Esta opción se visualizará cuando esté asociada a la visita.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/fed569bf-3d66-4d4e-a695-49c5caf17ee0" width="45%" alt="Orden de Procedimiento">
+</p>
+
+Una vez en la sección de órdenes, utilice el buscador para seleccionar la práctica que desea solicitar. También puede hacer clic en “Diagnóstico” para asociar la práctica a un diagnóstico. Una vez finalizado, haga clic en “Guardar”.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/7df62f35-591d-4aab-95fb-2346c505593b" width="45%" alt="Orden">
+</p>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/463c6d67-c497-46ab-8789-9aff5dc00092" width="45%" alt="ordenes">
+</p>
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/e1c6cfa0-46c9-4413-8419-e76c24d9b500" width="45%" alt="Seccionar procedimiento">
+</p>
+
 ## Farmacia
+
 **Acceso stock de Farmacia**
 Para acceder al stock de farmacia, seleccionar inventario y luego “Gerencia”, una vez haciendo clic visualizara el listado de medicamentos dados de alta y con sus stock respectivos.
 
@@ -641,6 +665,45 @@ Al agendar una teleconsulta se genera un enlace de acceso. En la agenda se podr�
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/966d0e6a-56eb-46cd-a9d4-e043eb9a1f0d" width="50%" alt="Descripción de la imagen">
 </p>
+
+## Smart Guidelines
+
+Para configurar Smart Guidelines, debe acceder a la sección “Administrativo” y luego a “Globales”. Posteriormente, diríjase al “Módulo personalizado CDSS”. Complete el campo “Identificadores de PlanDefinition (separados por comas)” y marque la opción “Marcar automáticamente las órdenes de procedimiento pendientes como en curso”.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/6531d5c3-e3b4-41fe-8b41-61977dd21717" width="45%" alt="CDSS">
+</p>
+
+**Sistema CDSS**
+
+Para acceder al Sistema de Soporte a la Toma de Decisiones, haga clic en el botón de CDS. A continuación, verá la selección del plan; seleccione el plan deseado y luego haga clic en “Ejecutar”. Aquí podrá visualizar las recomendaciones asociadas al paciente según su edad, sexo y problemas registrados.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/dedae39c-f68b-4963-b1be-92f21b99c7f1" width="45%" alt="Smart CDSS">
+</p>
+
+p align="center">
+<img src="https://github.com/user-attachments/assets/0065beb3-a93c-4f30-9181-b4f7c109c6ba" width="45%" alt="CDSs seleccion">
+</p>
+
+p align="center">
+<img src="https://github.com/user-attachments/assets/f004d784-85dc-4664-8d91-4492f8bf1c25" width="45%" alt="PDF prescripción">
+</p>
+
+p align="center">
+<img src="" width="45%" alt="PDF prescripción">
+</p>
+
+p align="center">
+<img src="" width="45%" alt="PDF prescripción">
+</p>
+
+
+
+
+
+
+
 
 ## Portal de Pacientes
 **Inicio de Sesión:**
