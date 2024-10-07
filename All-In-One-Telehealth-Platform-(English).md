@@ -26,7 +26,7 @@
   - [Farmacy](#Farmacy)
   - [Telehealth visit](#Telehealth-visit)
   - [Smart Guidelines](#Smart-Guidelines)
-  - [References](#References)
+- [References](#References)
 
 
 ## **Introduction**
@@ -703,7 +703,7 @@ To access the Decision Support System, click on the CDS button. You will then se
 <img src="https://github.com/user-attachments/assets/1ad3f44d-9be4-4e7b-b8fb-5e951a38452d" width="50%" alt="Details screening">
 </p>
 
-## *References*
+## **References**
 
 * [https://nginx.org/en/docs/](https://nginx.org/en/docs/)
 * [https://dev.mysql.com/doc/](https://dev.mysql.com/doc/)
