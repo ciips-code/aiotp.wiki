@@ -683,3 +683,36 @@ When accessing the patient's Clinical Record, a Telehealth visit meeting will ha
 <p align="center"> 
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/cc0d6764-a134-48cd-aef4-5524c2afe75a" width="50%" alt="Visit History">
 </p>
+
+## Smart Guidelines
+Access the “Administrative” section and then “Global” to configure Smart Guidelines. Then, go to the “CDSS Custom Module”. Fill in the “PlanDefinition Identifiers (comma separated)” field and check the “Automatically mark pending procedure orders as in progress” option.
+
+
+<p align="center"> 
+<img src="" width="50%" alt="Visit History">
+</p>
+
+<p align="center"> 
+<img src="" width="50%" alt="Visit History">
+</p>
+
+<p align="center"> 
+<img src="" width="50%" alt="Visit History">
+</p>
+
+<p align="center"> 
+<img src="" width="50%" alt="Visit History">
+</p>
+
+<p align="center"> 
+<img src="" width="50%" alt="Visit History">
+</p>
+
+<p align="center"> 
+<img src="" width="50%" alt="Visit History">
+</p>
+
+<p align="center"> 
+<img src="" width="50%" alt="Visit History">
+</p>
+
