@@ -519,7 +519,7 @@ Para realizar un registro de evolución en la plataforma “All In One Telehealt
 * Fecha y Hora: ingresar la fecha y hora de la atención
 * Tipo de Nota Clínica: por defecto aparece “Evolución médica”, puede modificarse a “Nota de enfermería”
 * Categoría: correspondiente al tipo de atención, por defecto aparece “Consulta Médica Presencial”, puede modificarse a “Teleconsulta Programada” o “Segunda opinión”
-* **Evolución/Nota:** campo de texto libre disponible para ingresar el registro correspondiente a la atención.
+* Evolución/Nota: campo de texto libre disponible para ingresar el registro correspondiente a la atención.
 * Al finalizar el registro seleccionar “Guardar”
 La Nota Clínica queda guardada dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
 
@@ -537,14 +537,19 @@ La Nota Clínica queda guardada dentro de la visita seleccionada. En caso de ser
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/ce0f8b69-d235-4754-b0bd-4455afcbf9a1" width="50%" alt="Descripción de la imagen">
 </p>
+
 **Signos Vitales**: dentro de este formulario se pueden registrar de forma estructurada los signos vitales del paciente ingresando los valores y su estado de acuerdo con los rangos de normalidad establecidos. Una vez guardado, el registro quedará dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el formulario realizado.
+
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/ba6a4657-0311-491d-b080-fcfb2c83dfc2" width="50%" alt="Descripción de la imagen">
 </p>
+
 **Dispositivos**: dentro de este formulario se puede registrar el resultado obtenido en los dispositivos utilizados para la evaluación del paciente. Una vez guardado, el registro quedará dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el formulario realizado.
+
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/536b14a9-7545-4de1-a493-581010a77a6d" width="50%" alt="Descripción de la imagen">
 </p>
+
 **Enfermedades no transmisibles (ENT)**:  este es un formulario para registrar sobre las ENT de forma estructurada. Se compone de 4 secciones. Para acceder a cada una se debe tildar en la casilla de selección correspondiente, consecuentemente se expande el contenido y se habilitan los campos para completar (al destildar la casilla de selección, la información se comprime). El registro del formulario de ENT queda guardado dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
 
 ## Prescripciones
@@ -631,15 +636,19 @@ Para incrementar el stock, seleccione primero el medicamento al cual desea añad
 
 ### **Teleconsulta**
 Al agendar una teleconsulta se genera un enlace de acceso. En la agenda se podrá visualizar el estado del turno de los pacientes modificándose a “@ llegado” en aquellos pacientes que estén aguardando en la sala de espera virtual.
-1. Para acceder a la Teleconsulta se debe seleccionar el enlace correspondiente a “Profesional”
+
+* Para acceder a la Teleconsulta se debe seleccionar el enlace correspondiente a “Profesional”
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/bec2ee5a-5370-4ce8-97c9-4020c931c3ff" width="45%" alt="Descripción de la imagen">
 </p>
-2. Se abrirá una nueva ventana en donde transcurrirá la teleconsulta. Para ingresar se debe seleccionar “Entrar a la reunión” y habilitar el micrófono y la cámara para la plataforma. Aclaración: Luego de haber accedido se debe esperar unos minutos a que el paciente ingrese a la teleconsulta.
+
+* Se abrirá una nueva ventana en donde transcurrirá la teleconsulta. Para ingresar se debe seleccionar “Entrar a la reunión” y habilitar el micrófono y la cámara para la plataforma. Aclaración: Luego de haber accedido se debe esperar unos minutos a que el paciente ingrese a la teleconsulta.
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/5b914c2e-d793-4375-ae48-9d961005f05d" width="33%" alt="Descripción de la imagen">
 </p>
-3. Durante la Teleconsulta se habilitan distintas funcionalidades que pueden ser utilizadas:
+
+* Durante la Teleconsulta se habilitan distintas funcionalidades que pueden ser utilizadas:
+
    a. Funcionalidad de archivos adjuntos: esta opción permite compartir y enviar archivos relevantes durante la Teleconsulta, como resultados de pruebas médicas, imágenes u otros documentos necesarios para el seguimiento del paciente.
    b. Campo de evolución para registrar la atención realizada: en esta sección se puede documentar los síntomas, diagnóstico, recomendaciones y cualquier otra información relevante relacionada con la consulta.
    c. Funcionalidad de chat:  esta funcionalidad puede ser utilizada en caso de interrupciones en el audio de la videollamada.
