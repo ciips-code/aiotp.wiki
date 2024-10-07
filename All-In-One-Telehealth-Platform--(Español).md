@@ -1,13 +1,13 @@
 ## **Tabla de contenidos:**
 - [Introducción](#Introducción)
 - [Beneficios de código abierto](#Beneficios-de-código-abierto)
-- > > [Soluciones Elegidas](#Soluciones-Elegidas)
+  - [Soluciones Elegidas](#Soluciones-Elegidas)
 - [Políticas de privacidad](#Politicas-de-privacidad)
 - [Seguridad y cifrado](#Seguridad-y-cifrado)
 - [Estándares y mejores prácticas](#Estándares-y-mejores-prácticas)
 - [Arquitectura](#Arquitectura)
 - [Caracteristicas Técnicas](#Caracteristicas-Técnicas)
-- [Requisitos de Instalación](#Requisitos-de-Instalación)
+   - [Requisitos de Instalación](#Requisitos-de-Instalación)
 - [Manual de Despliegue](#Manual-de-Despliegue)
   - [Instalación de MySQL](#Instalación-de-MySQL)
   - [Instalación de NGINX + PHP-FPM + Composer](#Instalación-de-NGINX-+-PHP-FPM-+-Composer)
@@ -502,21 +502,26 @@ Para realizar un registro de evolución en la plataforma “All In One Telehealt
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/2c309391-83a4-4014-81a9-1c239947eac8" width="50%" alt="Descripción de la imagen">
 </p>
+
 * En caso de crear una nueva visita, el sistema informará si existe una visita ya agendada y dispondrá una alerta para registrar sobre la misma. En caso de que el registro corresponda a la visita ya agendada, se debe seleccionar en “cancelar” para abrirla, de lo contrario se hará clic en “Aceptar” para crear una nueva.
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/5470082a-f98e-4012-82dc-ddb05982aefc" width="33%" alt="Descripción de la imagen">
 </p>
+
 * Al ingresar a la Visita se puede registrar en los diferentes formularios disponibles según corresponda: Nota Clínica, SOAP, Signos Vitales, Dispositivos, Enfermedades no Transmisibles.
+
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/eabdc239-3cb2-436d-bbab-aba780adf372" width="50%" alt="Descripción de la imagen">
 </p>
+
 **Nota Clínica:** en este registro de evolución se deben completar los siguientes campos:
+
 * Fecha y Hora: ingresar la fecha y hora de la atención
 * Tipo de Nota Clínica: por defecto aparece “Evolución médica”, puede modificarse a “Nota de enfermería”
 * Categoría: correspondiente al tipo de atención, por defecto aparece “Consulta Médica Presencial”, puede modificarse a “Teleconsulta Programada” o “Segunda opinión”
-* Evolución/Nota: campo de texto libre disponible para ingresar el registro correspondiente a la atención
+* **Evolución/Nota:** campo de texto libre disponible para ingresar el registro correspondiente a la atención.
 * Al finalizar el registro seleccionar “Guardar”
-* La Nota Clínica queda guardada dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
+La Nota Clínica queda guardada dentro de la visita seleccionada. En caso de ser necesario, es posible modificar el registro realizado.
 
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/adb19911-d83b-4436-a7eb-403d3cd0d9ea" width="50%" alt="Descripción de la imagen">
