@@ -22,9 +22,9 @@
   - [Alta de Agenda del profesional](#Alta-de-Agenda-del-profesional)
   - [Agenda de Turno para paciente](#Agenda-de-Turno-para-paciente)
   - [Registro de evolución](#Registro-de-evolución)
-  - [Farmacia](#Farmacia)
   - [Prescripciones](#Prescripciones)
   - [Ordenes](#Ordenes)
+  - [Farmacia](#Farmacia)
   - [Teleconsulta](#Teleconsulta)
 - [Documentación de Referencia](#Documentación-de-Referencia)
 
