@@ -649,33 +649,49 @@ Al agendar una teleconsulta se genera un enlace de acceso. En la agenda se podr�
 
 * Durante la Teleconsulta se habilitan distintas funcionalidades que pueden ser utilizadas:
 
-   a. Funcionalidad de archivos adjuntos: esta opción permite compartir y enviar archivos relevantes durante la Teleconsulta, como resultados de pruebas médicas, imágenes u otros documentos necesarios para el seguimiento del paciente.
-   b. Campo de evolución para registrar la atención realizada: en esta sección se puede documentar los síntomas, diagnóstico, recomendaciones y cualquier otra información relevante relacionada con la consulta.
-   c. Funcionalidad de chat:  esta funcionalidad puede ser utilizada en caso de interrupciones en el audio de la videollamada.
+  * Funcionalidad de archivos adjuntos: esta opción permite compartir y enviar archivos relevantes durante la Teleconsulta, como resultados de pruebas médicas, imágenes u otros documentos necesarios para el seguimiento del paciente.
+
+  * Campo de evolución para registrar la atención realizada: en esta sección se puede documentar los síntomas, diagnóstico, recomendaciones y cualquier otra información relevante relacionada con la consulta.
+
+  * Funcionalidad de chat:  esta funcionalidad puede ser utilizada en caso de interrupciones en el audio de la videollamada.
+
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/8eb3b4bd-68b3-42ab-bc2d-ae5e93dc2709" width="50%" alt="Descripción de la imagen">
 </p>
-4. Intercambio de archivos mediante funcionalidad de adjuntos: en la sección derecha de la pantalla se puede visualizar los archivos que adjunta el paciente, se pueden descargar haciendo clic en el nombre.
-5. Para adjuntar y enviar un archivo al paciente se debe hacer clic en “Cargar archivo”. Se abrirá una ventana en la cual se debe seleccionar el archivo que se desea enviar desde la funcionalidad “Examinar” y luego agregar una descripción al documento elegido.
-6. Luego de agregar la descripción y seleccionar el archivo, hacer clic en “Cargar”. El paciente ya podrá visualizar el documento en el listado de archivos debajo del nombre del profesional. (Ante error de selección de archivo, se debe hacer clic en “Cancelar” y volver a comenzar)
+
+* Intercambio de archivos mediante funcionalidad de adjuntos: en la sección derecha de la pantalla se puede visualizar los archivos que adjunta el paciente, se pueden descargar haciendo clic en el nombre.
+
+* Para adjuntar y enviar un archivo al paciente se debe hacer clic en “Cargar archivo”. Se abrirá una ventana en la cual se debe seleccionar el archivo que se desea enviar desde la funcionalidad “Examinar” y luego agregar una descripción al documento elegido.
+
+* Luego de agregar la descripción y seleccionar el archivo, hacer clic en “Cargar”. El paciente ya podrá visualizar el documento en el listado de archivos debajo del nombre del profesional. (Ante error de selección de archivo, se debe hacer clic en “Cancelar” y volver a comenzar)
+
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/cd8949ab-43fc-4d6f-b295-2fa1e7d088d2" width="60%" alt="Descripción de la imagen">
 </p>
-7. Campo de evolución: se habilita un campo de texto para ingresar la evolución de la atención realizada a la teleconsulta. Al finalizar la videollamada esta información migrará de forma automática a la HCE del paciente.
-8. En la sección inferior de la pantalla se disponen diferentes botones para habilitar y deshabilitar la cámara y el micrófono, la funcionalidad de Chat y el botón para finalizar la teleconsulta.
+
+* Campo de evolución: se habilita un campo de texto para ingresar la evolución de la atención realizada a la teleconsulta. Al finalizar la videollamada esta información migrará de forma automática a la HCE del paciente.
+
+* En la sección inferior de la pantalla se disponen diferentes botones para habilitar y deshabilitar la cámara y el micrófono, la funcionalidad de Chat y el botón para finalizar la teleconsulta.
+
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/826649a4-3fd5-46b6-9205-ac6430f93cfd" width="33%" alt="Descripción de la imagen">
 </p>
-9. Funcionalidad de Chat: Al seleccionar el ícono de chat se habilita una ventana para intercambiar mensajes con el paciente.
+
+* Funcionalidad de Chat: Al seleccionar el ícono de chat se habilita una ventana para intercambiar mensajes con el paciente.
+
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/594932ac-4de7-4790-a292-a7f823f4eded" width="50%" alt="Descripción de la imagen">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/092456c9-07c8-41dc-8509-1efebe73d985" width="33%" alt="Descripción de la imagen">
 </p>
-10. Una vez finalizada la teleconsulta, se debe seleccionar el botón de finalizar la videollamada. Finalmente, después de haber completado la evolución, hacer clic en el botón "Concluir la visita de Telesalud”.
+
+* Una vez finalizada la teleconsulta, se debe seleccionar el botón de finalizar la videollamada. Finalmente, después de haber completado la evolución, hacer clic en el botón "Concluir la visita de Telesalud”.
+
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/092456c9-07c8-41dc-8509-1efebe73d985" width="33%" alt="Descripción de la imagen">
 </p>
-11. Al acceder a la Historia Clínica del paciente, se habrá generado un encuentro de Teleconsulta en el cual habrán migrado los registros realizados en la Plataforma donde se realizó la videollamada.
+
+* Al acceder a la Historia Clínica del paciente, se habrá generado un encuentro de Teleconsulta en el cual habrán migrado los registros realizados en la Plataforma donde se realizó la videollamada.
+
 <p align="center">
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/966d0e6a-56eb-46cd-a9d4-e043eb9a1f0d" width="50%" alt="Descripción de la imagen">
 </p>
@@ -685,7 +701,7 @@ Al agendar una teleconsulta se genera un enlace de acceso. En la agenda se podr�
 Para configurar Smart Guidelines, debe acceder a la sección “Administrativo” y luego a “Globales”. Posteriormente, diríjase al “Módulo personalizado CDSS”. Complete el campo “Identificadores de PlanDefinition (separados por comas)” y marque la opción “Marcar automáticamente las órdenes de procedimiento pendientes como en curso”.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/6531d5c3-e3b4-41fe-8b41-61977dd21717" width="45%" alt="CDSS">
+<img src="https://github.com/user-attachments/assets/6531d5c3-e3b4-41fe-8b41-61977dd21717" width="60%" alt="CDSS">
 </p>
 
 **Sistema CDSS**
@@ -693,30 +709,10 @@ Para configurar Smart Guidelines, debe acceder a la sección “Administrativo�
 Para acceder al Sistema de Soporte a la Toma de Decisiones, haga clic en el botón de CDS. A continuación, verá la selección del plan; seleccione el plan deseado y luego haga clic en “Ejecutar”. Aquí podrá visualizar las recomendaciones asociadas al paciente según su edad, sexo y problemas registrados.
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/dedae39c-f68b-4963-b1be-92f21b99c7f1" width="45%" alt="Smart CDSS">
-</p>
-
-p align="center">
+<img src="https://github.com/user-attachments/assets/dedae39c-f68b-4963-b1be-92f21b99c7f1" width="55%" alt="Smart CDSS">
 <img src="https://github.com/user-attachments/assets/0065beb3-a93c-4f30-9181-b4f7c109c6ba" width="45%" alt="CDSs seleccion">
+<img src="https://github.com/user-attachments/assets/f004d784-85dc-4664-8d91-4492f8bf1c25" width="45%" alt="Recomendaciones">
 </p>
-
-p align="center">
-<img src="https://github.com/user-attachments/assets/f004d784-85dc-4664-8d91-4492f8bf1c25" width="45%" alt="PDF prescripción">
-</p>
-
-p align="center">
-<img src="" width="45%" alt="PDF prescripción">
-</p>
-
-p align="center">
-<img src="" width="45%" alt="PDF prescripción">
-</p>
-
-
-
-
-
-
 
 
 ## Portal de Pacientes
@@ -781,5 +777,3 @@ La aplicación dispone de un sistema de mensajería instantánea que le permite 
 * [https://laravel.com/docs/9.x](https://laravel.com/docs/9.x)
 * [https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page](https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page)
 * [https://github.com/nvm-sh/nvm](https://github.com/nvm-sh/nvm)
-
- 
