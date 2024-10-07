@@ -831,3 +831,4 @@ La aplicación dispone de un sistema de mensajería instantánea que le permite 
 * [https://laravel.com/docs/9.x](https://laravel.com/docs/9.x)
 * [https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page](https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page)
 * [https://github.com/nvm-sh/nvm](https://github.com/nvm-sh/nvm)
+* [https://github.com/ciips-code/openemr-cdss-smart)
