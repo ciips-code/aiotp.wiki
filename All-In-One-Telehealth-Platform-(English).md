@@ -25,6 +25,8 @@
   - [Prescription](#Prescription)
   - [Farmacy](#Farmacy)
   - [Telehealth visit](#Telehealth-visit)
+  - [Smart Guidelines](#Smart-Guidelines)
+  - [References](#References)
 
 
 ## **Introduction**
@@ -701,13 +703,13 @@ To access the Decision Support System, click on the CDS button. You will then se
 <img src="https://github.com/user-attachments/assets/1ad3f44d-9be4-4e7b-b8fb-5e951a38452d" width="50%" alt="Details screening">
 </p>
 
-## References
+## *References*
 
-https://nginx.org/en/docs/
-https://dev.mysql.com/doc/
-https://github.com/ciips-code/
-https://github.com/ciips-code/ciips-telesalud/
-https://jitsi.github.io/handbook/docs/devops-guide/devops-guide-quickstart/
-https://laravel.com/docs/9.x
-https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page
-https://github.com/nvm-sh/nvm
+* [https://nginx.org/en/docs/](https://nginx.org/en/docs/)
+* [https://dev.mysql.com/doc/](https://dev.mysql.com/doc/)
+* [https://github.com/ciips-code/](https://github.com/ciips-code/)
+* [https://github.com/ciips-code/ciips-telesalud/](https://github.com/ciips-code/ciips-telesalud/)
+* [https://jitsi.github.io/handbook/docs/devops-guide/devops-guide-quickstart/](https://jitsi.github.io/handbook/docs/devops-guide/devops-guide-quickstart/)
+* [https://laravel.com/docs/9.x](https://laravel.com/docs/9.x)
+* [https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page](https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page)
+* [https://github.com/nvm-sh/nvm](https://github.com/nvm-sh/nvm)
