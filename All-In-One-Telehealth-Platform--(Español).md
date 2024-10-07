@@ -1,7 +1,7 @@
 ## **Tabla de contenidos:**
 - [Introducción](#Introducción)
 - [Beneficios de código abierto](#Beneficios-de-código-abierto)
-- [Soluciones Elegidas](#Soluciones-Elegidas)
+- > > [Soluciones Elegidas](#Soluciones-Elegidas)
 - [Políticas de privacidad](#Politicas-de-privacidad)
 - [Seguridad y cifrado](#Seguridad-y-cifrado)
 - [Estándares y mejores prácticas](#Estándares-y-mejores-prácticas)
