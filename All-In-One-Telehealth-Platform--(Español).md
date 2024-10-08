@@ -15,6 +15,7 @@
   - [Submódulo frontend](#Submódulo-frontend)
   - [Submódulo backend](#Submódulo-backend)
 - [Despliegue de OpenEMR](#Despliegue-de-OpenEMR)
+- [Interoperabilidad FHIR](#Interoperabilidad-FHIR)
 - [Módulo de integración FHIR personalizado de OpenEMR](#Módulo-de-integración-FHIR-personalizado-de-OpenEMR)
 - [Manual de Usuario](#Manual-de-Usuario)
   - [Buscador de pacientes](#Buscador-de-pacientes)
@@ -410,10 +411,29 @@ sudo /etc/init.d/nginx reload
 ```
 Con estos pasos ya se encuentra desplegado el módulo de openemr. Puede comprobarlo navegando hacia el dominio configurado para tal caso.
 
-# Módulo de integración FHIR personalizado de OpenEMR
+# **Interoperabilidad FHIR**
+
+Para mejorar la eficiencia y precisión en la gestión de datos de salud. Utilizamos el estándar FHIR (Fast Healthcare Interoperability Resources) en varios casos de uso clave:
+
+**Integración de informes de estudios diagnósticos externos**
+Recursos FHIR DocumentReference: Evaluamos y gestionamos los informes de estudios diagnósticos externos utilizando recursos FHIR DocumentReference. Esto requiere la implementación de nuevas operaciones POST y PUT para asegurar que los datos se integren de manera efectiva y segura en nuestros sistemas.
+
+**Registro de vacunación**
+Recurso FHIR Immunization: Para gestionar los registros de vacunación, utilizamos el recurso FHIR Immunization. Esto permite un seguimiento preciso y actualizado de las vacunas administradas a los pacientes. La implementación de nuevas operaciones POST y PUT es esencial para mantener la integridad y la actualidad de los registros de vacunación.
+
+**Dispensación de medicamentos**
+Recurso FHIR MedicationRequest, elemento “status”: En la gestión de la dispensación de medicamentos, utilizamos el recurso FHIR MedicationRequest, prestando especial atención al elemento “status”. Esto requiere la implementación de operaciones PUT y PATCH para actualizar el estado de las solicitudes de medicamentos de manera eficiente y precisa.
+
+Toda la documentación de los endpoints se encuentra en [swagger](https://demo.portaldepacientes.com/swagger/index.html)
+
+**# Módulo de integración FHIR personalizado de OpenEMR**
 
 ## Descripción general
 El módulo personalizado para OpenEMR está diseñado para permitir una integración perfecta con un servidor FHIR externo, lo que permite la transformación y sincronización de registros clínicos. Este módulo se centra en convertir los datos de OpenEMR en recursos compatibles con FHIR y proporciona funcionalidad para interactuar con la operación `$apply` de FHIR en PlanDefinitions.
+
+<p align="center"> 
+<img src="https://github.com/user-attachments/assets/e56f519f-68a2-4e85-b712-088fb9fefbf7" width="75%" alt="Arquitectura">
+</p>
 
 ## Características clave
 
@@ -831,4 +851,4 @@ La aplicación dispone de un sistema de mensajería instantánea que le permite 
 * [https://laravel.com/docs/9.x](https://laravel.com/docs/9.x)
 * [https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page](https://www.open-emr.org/wiki/index.php/OpenEMR_Wiki_Home_Page)
 * [https://github.com/nvm-sh/nvm](https://github.com/nvm-sh/nvm)
-* [https://github.com/ciips-code/openemr-cdss-smart)
+* [https://github.com/ciips-code/openemr-cdss-smart](https://github.com/ciips-code/openemr-cdss-smart)
