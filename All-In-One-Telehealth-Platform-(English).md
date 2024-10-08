@@ -28,6 +28,7 @@
   - [Telehealth visit](#Telehealth-visit)
   - [Immunizations](#Immunizations)
   - [Smart Guidelines](#Smart-Guidelines)
+  - [Patient Portal](#Patient-Portal)
 - [References](#References)
 
 ## **Introduction**
@@ -743,6 +744,27 @@ To access the Decision Support System, click on the CDS button. You will then se
 <img src="https://github.com/user-attachments/assets/51e230be-2d3b-457c-8061-b83cc80355d6" width="50%" alt="Smart CDSS">
 <img src="https://github.com/user-attachments/assets/1ad3f44d-9be4-4e7b-b8fb-5e951a38452d" width="50%" alt="Details screening">
 </p>
+
+## **Patient Portal**
+To access the patient portal, you must enter the corresponding module. The user's email must be associated with the patient so that the user and password necessary for access are granted.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/ca7faee2-2d33-42c6-b0fc-451399c00f5f" width="50%" alt="Access to the portal">
+</p>
+
+When you enter with the user and password, you will see the general panel. In the user name, you must click and select the patient panel option, where you will see the records of medications, problems, and allergies recorded in the patient's medical history.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/35271129-4b0e-4694-9be5-f4eea91bd1c6" width="50%" alt="Dashboard">
+<img src="https://github.com/user-attachments/assets/7d40624e-c325-4a49-a6b8-3b67a3a52112" width="50%" alt="Allergies">
+</p>
+
+**Displaying scheduled appointments**
+
+To view scheduled appointments in the Medical History, click on appointments where you will see all the appointments scheduled for the patient with date/time and the link to access the teleconsultation.
+
+<p align="center"> <img src="https://github.com/user-attachments/assets/35bbe767-eab1-49be-bedb-a7ef1b65207f" width="50%" alt="Citations"> <img src="https://github.com/user-attachments/assets/b438da3f-3d04-410c-b597-49 dbfe51476f" width="50%" alt="Schedule portal appointment"> </p>
+
 
 ## **References**
 
