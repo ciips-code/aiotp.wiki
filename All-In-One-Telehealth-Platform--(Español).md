@@ -30,6 +30,7 @@
   - [Teleconsulta](#Teleconsulta)
   - [Inmunizaciones](#Inmunizaciones)
   - [Smart Guidelines](#Smart-Guidelines)
+  - [Portal de Pacientes](#Portal de Pacientes)
 - [Documentación de Referencia](#Documentación-de-Referencia)
 
 ## **Introducción**
@@ -863,6 +864,24 @@ La aplicación dispone de un sistema de mensajería instantánea que le permite 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/cdb015c4-3cc6-4f7c-8836-69c351e72a70" width="50%" alt="Mensajes portal">
 </p>
+
+## **Portal de Pacientes**
+Para acceder al portal de pacientes, debe ingresar al módulo correspondiente. El correo electrónico del usuario debe estar asociado al paciente para que se le otorguen el usuario y la contraseña necesarios para el acceso.
+
+
+<p align="center">
+<img src="" width="50%" alt="Mensajes portal">
+</p>
+
+
+<p align="center">
+<img src="" width="50%" alt="Mensajes portal">
+</p>
+
+<p align="center">
+<img src="" width="50%" alt="Mensajes portal">
+</p>
+
 
 ## **Documentación de Referencia**
 * [https://nginx.org/en/docs/](https://nginx.org/en/docs/)
