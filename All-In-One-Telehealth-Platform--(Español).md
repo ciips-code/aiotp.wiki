@@ -868,20 +868,26 @@ La aplicación dispone de un sistema de mensajería instantánea que le permite 
 ## **Portal de Pacientes**
 Para acceder al portal de pacientes, debe ingresar al módulo correspondiente. El correo electrónico del usuario debe estar asociado al paciente para que se le otorguen el usuario y la contraseña necesarios para el acceso.
 
-
 <p align="center">
-<img src="" width="50%" alt="Mensajes portal">
+<img src="https://github.com/user-attachments/assets/ca7faee2-2d33-42c6-b0fc-451399c00f5f" width="50%" alt="Acceso al portal">
 </p>
 
+Al ingresar con el usuario y contraseña visualizara el panel general, en el nombre de usuario debe realizar un clic y seleccionar la opción de panel de paciente, donde visualizara los registros de medicamentos, problemas, Alergias registradas en la Historia Clinica del paciente.
 
 <p align="center">
-<img src="" width="50%" alt="Mensajes portal">
+<img src="https://github.com/user-attachments/assets/35271129-4b0e-4694-9be5-f4eea91bd1c6" width="50%" alt="Dashboard">
+<img src="https://github.com/user-attachments/assets/7d40624e-c325-4a49-a6b8-3b67a3a52112" width="50%" alt="Alergias">
 </p>
+
+**Visualización de citas agendadas**
+
+Para visualizar las citas agendadas en la Historia Clinica debe realizar clic en citas donde visualizara todas las citas agendadas para el paciente con fecha / hora y el link de acceso a la teleconsulta.
 
 <p align="center">
-<img src="" width="50%" alt="Mensajes portal">
+<img src="https://github.com/user-attachments/assets/35bbe767-eab1-49be-bedb-a7ef1b65207f" width="50%" alt="Citas">
+<img src="https://github.com/user-attachments/assets/b438da3f-3d04-410c-b597-49dbfe51476f" width="50%" alt="Agendar cita portal">
 </p>
-
+---
 
 ## **Documentación de Referencia**
 * [https://nginx.org/en/docs/](https://nginx.org/en/docs/)
