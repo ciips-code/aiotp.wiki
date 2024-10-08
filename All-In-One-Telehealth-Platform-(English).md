@@ -26,10 +26,9 @@
   - [Prescription](#Prescription)
   - [Farmacy](#Farmacy)
   - [Telehealth visit](#Telehealth-visit)
- --
+  - [Immunizations](#Immunizations)
   - [Smart Guidelines](#Smart-Guidelines)
 - [References](#References)
-
 
 ## **Introduction**
 
