@@ -28,6 +28,7 @@
   - [Ordenes](#Ordenes)
   - [Farmacia](#Farmacia)
   - [Teleconsulta](#Teleconsulta)
+  - [Inmunizaciones](#Inmunizaciones)
   - [Smart Guidelines](#Smart-Guidelines)
 - [Documentación de Referencia](#Documentación-de-Referencia)
 
@@ -770,7 +771,28 @@ Al agendar una teleconsulta se genera un enlace de acceso. En la agenda se podr�
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/966d0e6a-56eb-46cd-a9d4-e043eb9a1f0d" width="50%" alt="Descripción de la imagen">
 </p>
 
-## Smart Guidelines
+## **Inmunizaciones**
+
+Para visualizar las inmunizaciones del paciente, accede a la vista general. En esta sección, encontrarás el apartado de inmunizaciones, donde podrás ver los registros previos y también agregar nuevos registros.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/fe10c2d8-eba9-4ce5-b9f7-ece7e455d813" width="50%" alt="Inmunizaciones">
+</p>
+
+Para agregar registro debe realizar clic en codigo de inmunizacion donde visualizara todas las vacunas para poder registrar en la Historia Clínica. Se pueden completar todos los campos y finalmente guardar.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/8f957bbb-3e6a-4879-8ee4-d2a3126087c9" width="50%" alt="Alta de Inmunizacion">
+<img src="https://github.com/user-attachments/assets/6cf74b04-2201-4de2-87cc-f5e571fe722c" width="50%" alt="Inmunizaciones">
+</p>
+
+En la sección de documentos se puede visualizar los registros externos de inmunizaciones asociadas al paciente.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/b313a7c7-7838-4486-846c-362ef5d3b0b6" width="50%" alt="Inmunizaciones">
+</p>
+
+## **Smart Guidelines**
 
 Para configurar Smart Guidelines, debe acceder a la sección “Administrativo” y luego a “Globales”. Posteriormente, diríjase al “Módulo personalizado CDSS”. Complete el campo “Identificadores de PlanDefinition (separados por comas)” y marque la opción “Marcar automáticamente las órdenes de procedimiento pendientes como en curso”.
 
