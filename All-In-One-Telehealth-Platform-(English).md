@@ -15,6 +15,7 @@
 - [Deployment Process](#Deployment-Process)
   - [Telehealth Module Deployment](#Telehealth-Module-Deployment)
   - [OpenEMR Deployment](#OpenEMR-Deployment)
+- [Interoperability](#Interoperability)
 - [OpenEMR Custom FHIR Integration Module](#OpenEMR-Custom-FHIR-Integration-Module)
 - [Using the system](#Using-the-system)
   - [Patient finder](#Patient-finder)
@@ -25,6 +26,7 @@
   - [Prescription](#Prescription)
   - [Farmacy](#Farmacy)
   - [Telehealth visit](#Telehealth-visit)
+ --
   - [Smart Guidelines](#Smart-Guidelines)
 - [References](#References)
 
@@ -367,10 +369,31 @@ You will see the login screen. The default login credentials are:
 * Password : AdminOps2023**
 These credentials are standard for all docker installations. It is recommended to change them for protection.
 
-# OpenEMR Custom FHIR Integration Module
+# **Interoperability FHIR**
+
+To improve efficiency and accuracy in managing healthcare data, we use the Fast Healthcare Interoperability Resources (FHIR) standard in several key use cases:
+
+**Integrating external diagnostic study reports**
+FHIR DocumentReference resources: We evaluate and manage external diagnostic study reports using FHIR DocumentReference resources. This requires the implementation of new POST and PUT operations to ensure that data is effectively and securely integrated into our systems.
+
+**Vaccination record**
+FHIR Immunization resource: To manage vaccination records, we use the FHIR Immunization resource. This allows for accurate and up-to-date tracking of vaccines administered to patients. Implementing new POST and PUT operations is essential to maintaining the integrity and currency of vaccination records.
+
+
+**Medication dispensing**
+FHIR MedicationRequest resource, “status” element: In managing medication dispensing, we use the FHIR MedicationRequest resource, paying particular attention to the “status” element. This requires the implementation of PUT and PATCH operations to update the status of medication requests efficiently and accurately.
+
+All endpoint documentation is available in the [swagger](https://demo.portaldepacientes.com/swagger/index.html)
+
+
+# **OpenEMR Custom FHIR Integration Module**
 
 ## Overview
 The custom module for OpenEMR is designed to enable seamless integration with an external FHIR server, allowing for the transformation and synchronization of clinical records. This module focuses on converting OpenEMR data into FHIR-compliant resources and provides functionality to interact with FHIR's `$apply` operation on PlanDefinitions.
+
+<p align="center"> 
+<img src="https://github.com/user-attachments/assets/e56f519f-68a2-4e85-b712-088fb9fefbf7" width="75%" alt="Arquitectura">
+</p>
 
 ## Key Features
 
@@ -686,7 +709,26 @@ When accessing the patient's Clinical Record, a Telehealth visit meeting will ha
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/cc0d6764-a134-48cd-aef4-5524c2afe75a" width="50%" alt="Visit History">
 </p>
 
-## Smart Guidelines
+## ## **Immunizations**
+
+To view the patient's immunizations, go to the overview. In this section, you will find the immunizations section, where you can see previous records and also add new records.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/fe10c2d8-eba9-4ce5-b9f7-ece7e455d813" width="50%" alt="Immunizations">
+</p>
+
+To add a record, click on the immunization code where you will see all the vaccines to be able to record them in the Medical History. You can complete all the fields and finally save.
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/8f957bbb-3e6a-4879-8ee4-d2a3126087c9" width="50%" alt="Immunization Registration">
+<img src="https://github.com/user-attachments/assets/6cf74b04-2201-4de2-87cc-f5e571fe722c" width="50%" alt="Immunizations">
+</p>
+
+In the documents section you can view the external records of immunizations associated with the patient.
+
+<p align="center"> <img src="https://github.com/user-attachments/assets/b313a7c7-7838-4486-846c-362ef5d3b0b6" width="50%" alt="Immunizations"> </p>
+
+## **Smart Guidelines**
 Access the “Administrative” section and then “Global” to configure Smart Guidelines. Then, go to the “CDSS Custom Module”. Fill in the “PlanDefinition Identifiers (comma separated)” field and check the “Automatically mark pending procedure orders as in progress” option.
 
 <p align="center"> 
