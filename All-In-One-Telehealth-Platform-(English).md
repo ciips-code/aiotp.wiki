@@ -708,7 +708,7 @@ When accessing the patient's Clinical Record, a Telehealth visit meeting will ha
 <img src="https://github.com/ciips-code/aiotp/assets/94637812/cc0d6764-a134-48cd-aef4-5524c2afe75a" width="50%" alt="Visit History">
 </p>
 
-## ## **Immunizations**
+## **Immunizations**
 
 To view the patient's immunizations, go to the overview. In this section, you will find the immunizations section, where you can see previous records and also add new records.
 
