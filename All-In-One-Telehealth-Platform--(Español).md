@@ -30,7 +30,7 @@
   - [Teleconsulta](#Teleconsulta)
   - [Inmunizaciones](#Inmunizaciones)
   - [Smart Guidelines](#Smart-Guidelines)
-  - [Portal de Pacientes](#Portal de Pacientes)
+  - [Portal de Pacientes](#Portal-de-Pacientes)
 - [Documentación de Referencia](#Documentación-de-Referencia)
 
 ## **Introducción**
@@ -793,7 +793,7 @@ En la sección de documentos se puede visualizar los registros externos de inmun
 <img src="https://github.com/user-attachments/assets/b313a7c7-7838-4486-846c-362ef5d3b0b6" width="50%" alt="Inmunizaciones">
 </p>
 
-## **Smart Guidelines**
+## **Módulo de Smart Guidlines basado en HAPI FHIR**
 
 Para configurar Smart Guidelines, debe acceder a la sección “Administrativo” y luego a “Globales”. Posteriormente, diríjase al “Módulo personalizado CDSS”. Complete el campo “Identificadores de PlanDefinition (separados por comas)” y marque la opción “Marcar automáticamente las órdenes de procedimiento pendientes como en curso”.
 
