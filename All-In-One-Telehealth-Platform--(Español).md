@@ -16,7 +16,7 @@
   - [Submódulo backend](#Submódulo-backend)
 - [Despliegue de OpenEMR](#Despliegue-de-OpenEMR)
 - [Interoperabilidad FHIR](#Interoperabilidad-FHIR)
-- [Módulo de integración FHIR personalizado de OpenEMR](#Módulo-de-integración-FHIR-personalizado-de-OpenEMR)
+- [Módulo de Smart Guidlines basado en HAPI FHIR](#Módulo-de-Smart-Guidlines-basado-en-HAPI-FHIR)
 - [Manual de Usuario](#Manual-de-Usuario)
   - [Buscador de pacientes](#Buscador-de-pacientes)
   - [Alta de pacientes](#Alta-de-pacientes)
