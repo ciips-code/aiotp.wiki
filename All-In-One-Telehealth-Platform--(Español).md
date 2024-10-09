@@ -428,7 +428,7 @@ Recurso FHIR MedicationRequest, elemento “status”: En la gestión de la disp
 
 Toda la documentación de los endpoints se encuentra en [swagger](https://demo.portaldepacientes.com/swagger/index.html)
 
-# **Módulo de integración FHIR personalizado de OpenEMR**
+# **Módulo de Smart Guidlines basado en HAPI FHIR**
 
 ## Descripción general
 El módulo personalizado para OpenEMR está diseñado para permitir una integración perfecta con un servidor FHIR externo, lo que permite la transformación y sincronización de registros clínicos. Este módulo se centra en convertir los datos de OpenEMR en recursos compatibles con FHIR y proporciona funcionalidad para interactuar con la operación `$apply` de FHIR en PlanDefinitions.
