@@ -16,7 +16,7 @@
   - [Submódulo backend](#Submódulo-backend)
 - [Despliegue de OpenEMR](#Despliegue-de-OpenEMR)
 - [Interoperabilidad FHIR](#Interoperabilidad-FHIR)
-- [Módulo de Smart Guidlines basado en HAPI FHIR](#Módulo-de-Smart-Guidlines-basado-en-HAPI-FHIR)
+- [Módulo de Smart Guidelines basado en HAPI FHIR](#Módulo-de-Smart-Guidleines-basado-en-HAPI-FHIR)
 - [Manual de Usuario](#Manual-de-Usuario)
   - [Buscador de pacientes](#Buscador-de-pacientes)
   - [Alta de pacientes](#Alta-de-pacientes)
@@ -793,7 +793,7 @@ En la sección de documentos se puede visualizar los registros externos de inmun
 <img src="https://github.com/user-attachments/assets/b313a7c7-7838-4486-846c-362ef5d3b0b6" width="50%" alt="Inmunizaciones">
 </p>
 
-## **Módulo de Smart Guidlines basado en HAPI FHIR**
+## **Módulo de Smart Guidelines basado en HAPI FHIR**
 
 Para configurar Smart Guidelines, debe acceder a la sección “Administrativo” y luego a “Globales”. Posteriormente, diríjase al “Módulo personalizado CDSS”. Complete el campo “Identificadores de PlanDefinition (separados por comas)” y marque la opción “Marcar automáticamente las órdenes de procedimiento pendientes como en curso”.
 
