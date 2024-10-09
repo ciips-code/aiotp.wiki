@@ -16,7 +16,7 @@
   - [Telehealth Module Deployment](#Telehealth-Module-Deployment)
   - [OpenEMR Deployment](#OpenEMR-Deployment)
 - [Interoperability](#Interoperability)
-- [OpenEMR Custom FHIR Integration Module](#OpenEMR-Custom-FHIR-Integration-Module)
+- [Smart Guidelines module based on HAPI FHIR](#Smart-Guidelines-module-based-on-HAPI-FHIR)
 - [Using the system](#Using-the-system)
   - [Patient finder](#Patient-finder)
   - [Add patient](#Add-patient)
